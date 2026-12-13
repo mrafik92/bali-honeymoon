@@ -18,9 +18,11 @@ let td = null;
 if (!m) { errors.push("missing <script id=\"trip-data\">"); }
 else { try { td = JSON.parse(m[1]); } catch (e) { errors.push(`#trip-data not valid JSON: ${e.message}`); } }
 
-if (td) {
-  const days = td.days || [];
+// A page may carry several plans (td.plans[]); each one is checked against the
+// same rules. Pages with a single plan only have the top-level td.days.
+function checkPlan(days, regionHotel, want, label) {
   const start = td.startDate, end = td.endDate;
+  const errors = [];
 
   // ── Check 2: days.length matches date range ────────────────────────────
   if (start && end) {
@@ -48,7 +50,7 @@ if (td) {
   // ── Check 5: drive cap ─────────────────────────────────────────────────
   for (const d of days) {
     if (d.status !== "active") continue;
-    const hotel = (td.regionHotel || {})[d.region];
+    const hotel = (regionHotel || {})[d.region];
     const act = ((td.activities || {})[d.region] || []).find(a => a.id === d.activityId);
     if (!act) { errors.push(`day ${d.n}: unknown activityId ${d.activityId}`); break; }
     if ((act.drive || {})[hotel] > 60) { errors.push(`day ${d.n}: drive ${act.drive[hotel]} > 60 from ${hotel}`); break; }
@@ -69,12 +71,18 @@ if (td) {
     const r = ((td.restaurants || {})[d.region] || []).find(x => x.id === d.dinnerId);
     if (r?.tier === "splurge") splurges++;
   }
-  const want = td.splurgeCount ?? 3;
   if (Math.abs(splurges - want) > 1) errors.push(`splurge count ${splurges}, expected ~${want}`);
 
   // ── Check 8: every day has dinnerId ────────────────────────────────────
   for (const d of days) {
     if (!d.dinnerId) { errors.push(`day ${d.n}: missing dinnerId`); break; }
+  }
+  return errors.map((e) => (label ? `[${label}] ${e}` : e));
+}
+if (td) {
+  errors.push(...checkPlan(td.days || [], td.regionHotel, td.splurgeCount ?? 3, ""));
+  for (const p of Array.isArray(td.plans) ? td.plans : []) {
+    errors.push(...checkPlan(p.days || [], p.regionHotel || td.regionHotel, p.splurgeCount ?? td.splurgeCount ?? 3, `plan ${p.id}`));
   }
 }
 
@@ -113,6 +121,6 @@ if (errors.length > 0) {
   process.exit(1);
 }
 
-const summary = td ? `${(td.days || []).length} days, ${(td.days || []).filter(d => d.status === "active").length} active` : "ok";
+const summary = td ? `${(td.days || []).length} days, ${(td.days || []).filter(d => d.status === "active").length} active${Array.isArray(td.plans) ? `, ${td.plans.length} plans` : ""}` : "ok";
 console.error(`validated ${FILE}: ${summary}`);
 process.exit(0);

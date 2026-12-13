@@ -1,0 +1,4 @@
+.DS_Store
+.playwright-mcp/
+# Vault plaintext stays local; only the encrypted vault.enc.json is committed
+content/*/vault.plain.json

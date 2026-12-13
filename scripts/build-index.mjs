@@ -8,7 +8,6 @@ import { join } from "node:path";
 
 const TRIPS_DIR = "trips";
 const OUT = "index.html";
-const DEFAULT_REDIRECT_SLUG = "bali-march-2027";
 
 function extractTripData(html) {
   const m = html.match(/<script id="trip-data"[^>]*>([\s\S]*?)<\/script>/);
@@ -71,19 +70,13 @@ function renderCard(t) {
 }
 
 function renderIndex(trips) {
-  const redirectSlug = trips.find((t) => t.slug === DEFAULT_REDIRECT_SLUG)
-    ? DEFAULT_REDIRECT_SLUG
-    : trips[0]?.slug;
-  const refresh = redirectSlug
-    ? `  <meta http-equiv="refresh" content="3; url=trips/${redirectSlug}/">\n`
-    : "";
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Our Trips</title>
-${refresh}  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
   <style>
     *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
@@ -100,7 +93,6 @@ ${refresh}  <link rel="preconnect" href="https://fonts.googleapis.com">
     .trip-body{padding:20px}
     .trip-body h2{font-size:1.4rem;margin-bottom:6px}
     .trip-body p{color:#666;font-size:.95rem}
-    .redirect-note{text-align:center;margin-top:48px;color:#aaa;font-size:.85rem}
     footer{text-align:center;margin-top:64px;color:#b8865b;font-size:.9rem}
   </style>
 </head>
@@ -113,7 +105,7 @@ ${refresh}  <link rel="preconnect" href="https://fonts.googleapis.com">
     <div class="grid">
 ${trips.map(renderCard).join("\n")}
     </div>
-${redirectSlug ? `    <p class="redirect-note">Redirecting to <a href="trips/${redirectSlug}/">${redirectSlug}</a> in 3 seconds&hellip;</p>\n` : ""}    <footer>&hearts; &hearts; &hearts;</footer>
+    <footer>&hearts; &hearts; &hearts;</footer>
   </div>
 </body>
 </html>
