@@ -148,7 +148,7 @@ At least one infinity-pool villa included. Day plan validated."
 git push origin main
 ```
 
-The GitHub Action will: rebuild the root `index.html`, validate every trip page, deploy to Pages. The root page is the trip named in `site.json` (`"home"`); remove that key to get a listing of all trips instead. `_redirects` sends the home trip's old `/trips/<slug>/` address to `/` on Cloudflare. Watch the run:
+The GitHub Action will: rebuild the root `index.html`, validate every trip page, deploy to GitHub Pages, then deploy the same files to the Cloudflare Pages project `bali-just-married` (the custom domain). The root page is the trip named in `site.json` (`"home"`); remove that key to get a listing of all trips instead. `_redirects` sends the home trip's old `/trips/<slug>/` address to `/` on Cloudflare. Watch the run:
 
 ```bash
 gh run watch --exit-status
