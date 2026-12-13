@@ -1,5 +1,7 @@
 #!/usr/bin/env node
-// Generates the root index.html listing all trips/*/ subfolders.
+// Generates the root index.html.
+// If site.json names a "home" trip, the root page IS that trip's page (no listing).
+// Otherwise it is a listing of all trips/*/ subfolders.
 // Reads `#trip-data` JSON when present, falls back to scraping <title> + hero <img>.
 // Sorts by startDate ascending; falls back to folder name when startDate is missing.
 
@@ -8,6 +10,18 @@ import { join } from "node:path";
 
 const TRIPS_DIR = "trips";
 const OUT = "index.html";
+const SITE = "site.json";
+
+function homeSlug() {
+  if (!existsSync(SITE)) return null;
+  const home = JSON.parse(readFileSync(SITE, "utf8")).home;
+  if (!home) return null;
+  if (!existsSync(join(TRIPS_DIR, home, "index.html"))) {
+    console.error(`site.json: home trip "${home}" has no page under ${TRIPS_DIR}/`);
+    process.exit(1);
+  }
+  return home;
+}
 
 function extractTripData(html) {
   const m = html.match(/<script id="trip-data"[^>]*>([\s\S]*?)<\/script>/);
@@ -117,5 +131,12 @@ if (trips.length === 0) {
   console.error("no trips found under trips/*/index.html");
   process.exit(1);
 }
-writeFileSync(OUT, renderIndex(trips));
-console.error(`wrote ${OUT} with ${trips.length} trip(s): ${trips.map((t) => t.slug).join(", ")}`);
+const home = homeSlug();
+if (home) {
+  // Trip pages are self-contained, so the same file works at the site root.
+  writeFileSync(OUT, readFileSync(join(TRIPS_DIR, home, "index.html")));
+  console.error(`wrote ${OUT} as the home trip: ${home}`);
+} else {
+  writeFileSync(OUT, renderIndex(trips));
+  console.error(`wrote ${OUT} with ${trips.length} trip(s): ${trips.map((t) => t.slug).join(", ")}`);
+}

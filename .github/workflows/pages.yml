@@ -25,7 +25,7 @@ jobs:
         with:
           node-version: 20
 
-      - name: Rebuild trips index
+      - name: Rebuild the home page
         run: node scripts/build-index.mjs
 
       - name: Validate every trip page (skip legacy pages without #trip-data)
@@ -62,6 +62,7 @@ jobs:
           mkdir -p _site
           cp index.html _site/index.html
           cp -r trips _site/trips
+          if [[ -f _redirects ]]; then cp _redirects _site/_redirects; fi
           touch _site/.nojekyll
 
       - uses: actions/upload-pages-artifact@v3
