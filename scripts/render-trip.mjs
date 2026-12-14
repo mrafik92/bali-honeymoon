@@ -30,7 +30,7 @@ const stays = byId(trip.stays), places = byId(trip.places), eats = byId(trip.eat
 const cap = trip.driveCapMinutes ?? 60;
 const TIER = { cheap: "Cheap", mid: "Mid-range", splurge: "Big night" };
 const STATUS = { active: "Day out", rest: "Rest day", transfer: "Travel day" };
-const ROLE = { pick: ["The pick", ""], villa: ["Villa Week pick", " ribbon--villa"], alt: ["Alternative", " ribbon--alt"], budget: ["Saves money", " ribbon--alt"], dream: ["Dream upgrade", " ribbon--dream"] };
+const ROLE = { "yours-top": ["Top of your shortlist", " ribbon--villa"], yours: ["Your shortlist", " ribbon--alt"], pick: ["The pick", ""], villa: ["Villa Week pick", " ribbon--villa"], alt: ["Alternative", " ribbon--alt"], budget: ["Saves money", " ribbon--alt"], dream: ["Dream upgrade", " ribbon--dream"] };
 
 const plans = trip.plans.map((p) => ({ ...p, spec: specFor(trip, p), days: buildPlan(trip, p) }));
 const stayIn = (plan, regionId) => (plan.legs.find((l) => l.region === regionId) || {}).stay || null;
@@ -172,6 +172,8 @@ const outro = `<section class="chapter" data-ch="outro">
 
 const story = `<div class="story">\n${hero}\n${choose}\n${plans.map((p) => p.days.map((d) => dayCard(p, d)).join("\n")).join("\n")}\n${outro}\n</div>`;
 
+const BIG = ["no", "one", "two", "three", "four", "five", "six"][plans[0].spec.splurgeCount] || String(plans[0].spec.splurgeCount);
+
 // ── sheets ───────────────────────────────────────────────────────────────
 function stayCard(s) {
   const [label, cls] = ROLE[s.role];
@@ -221,8 +223,8 @@ ${trip.regions.map((r) => {
 
 const eatCard = (e) => `<article class="eat" id="eat-${e.id}"><h4>${h(e.name)}<span>${TIER[e.tier]} · $${h(e.usd)}</span></h4><p>${h(e.sig)}.</p><p class="muted">${h(e.note)}</p><div class="meta">${driveChips(e)}<span class="chip"><a href="${mapsUrl(e.name + " Bali")}" target="_blank" rel="noopener">Map ↗</a></span></div></article>`;
 const eatSheet = `<section class="sheet" id="eat">
-<header><p class="eyebrow">Where you eat</p><h2>Mostly warungs, three big nights</h2>
-<p>Prices are per person. Most dinners cost less than a coffee and cake at home; the three big nights are where the food budget goes.</p></header>
+<header><p class="eyebrow">Where you eat</p><h2>Mostly warungs, ${BIG} big nights</h2>
+<p>Prices are per person. Most dinners cost less than a coffee and cake at home; the ${BIG} big nights are where the food budget goes.</p></header>
 ${trip.regions.map((r) => `${regionHead(r)}<div class="grid g3">${trip.eats.filter((e) => e.region === r.id).map(eatCard).join("\n")}</div>`).join("\n")}
 </section>`;
 
