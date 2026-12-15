@@ -364,7 +364,7 @@ const js = readFileSync(join(ROOT, "templates/atlas/app.js"), "utf8");
 const json = JSON.stringify(data).replace(/</g, "\\u003c");
 const parts = {
   TITLE: h(`${trip.title} · A honeymoon atlas, June 2027`),
-  DESCRIPTION: h(`${trip.datesLong}. Two plans, every day mapped, three suitcases accounted for.`),
+  DESCRIPTION: h(`${trip.datesLong}. ${SINGLE ? "One route" : "Two plans"}, every day mapped, three suitcases accounted for.`),
   OG_IMAGE: img(trip.heroImg, 1200), DEFAULT_PLAN: plans[0].id, CSS: css + "\n/* Plans (generated) */\n" + planCss, BODY: body, TRIP_DATA_JSON: json, JS: js,
 };
 // Single pass so that text inside the content can never be mistaken for a placeholder.
