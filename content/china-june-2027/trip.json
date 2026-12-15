@@ -14,7 +14,7 @@
       "China,",
       "just married"
     ],
-    "lede": "Two weeks, three suitcases, one very big country. Scroll and the map follows you: the Bund, a village lit up on the cliffs of Wangxian Valley, the floating peaks of Zhangjiajie, three nights in a room facing the karst over the Li River, then the South China Sea."
+    "lede": "Two weeks, two suitcases, one very big country. Scroll and the map follows you: the Bund, a village lit up on the cliffs of Wangxian Valley, the floating peaks of Zhangjiajie, three nights in a room facing the karst over the Li River, then the South China Sea."
   },
   "here": {
     "name": "China",
@@ -32,14 +32,14 @@
   },
   "fxNote": "Rates used: about ¥7.1 per US dollar and €0.93 per dollar (December 2026). Shanghai, Yangshuo and Sanya hotel prices are real Trip.com totals for these June 2027 nights, read on 15 Dec 2026; Wangxian and Zhangjiajie are 2026 estimates.",
   "driveNote": "Times are door to door by taxi or private car from the hotel in each place, worked out from the road distance with a city-traffic margin. Train and flight days give the timetable instead. Hotel prices for Shanghai, Yangshuo and Sanya are Trip.com totals for the real dates; Wangxian and Zhangjiajie are estimates from 2026, so treat them as about right.",
-  "carLine": "We are 2 passengers with 3 large suitcases and 2 cabin bags, so we need a 7-seat MPV (Buick GL8 or similar) with the back row folded.",
+  "carLine": "We are 2 passengers with 2 large suitcases and 2 backpacks, so we need a car with a big boot (an SUV or a 7-seat MPV gives room to spare).",
   "footer": {
     "title": "新婚快乐 · Xīnhūn kuàilè",
     "sub": "“Happy new marriage.”"
   },
   "text": {
-    "choose": "Five stops in fourteen days, with the big cases sent ahead by courier for the four nights in the mountains. The map, the days and the budget all follow this route.",
-    "outro": "Below: every hotel and why it made the cut, the places, the halal tables, the three suitcases, the paperwork and a budget you can play with.",
+    "choose": "Five stops in fourteen days, with the suitcases sent ahead by courier for the four nights in the mountains. The map, the days and the budget all follow this route.",
+    "outro": "Below: every hotel and why it made the cut, the places, the halal tables, the two suitcases, the paperwork and a budget you can play with.",
     "stays": "Every hotel here has a car to the door or staff to carry bags. Shanghai, Yangshuo and Sanya prices are real Trip.com totals for your exact June 2027 nights, for two, taxes included, divided per night; the two mountain stops are estimates until their June 2027 rates open. Photos are illustrative, not of the property.",
     "places": "The rule I held to: a slow day after most moves, never two days out in a row, and nothing far from the hotel. The two mountain stops bend it: you sleep inside Wangxian Valley, and Zhangjiajie gets its one full day straight after the train.",
     "socialNoun": "videos to watch first",
@@ -47,7 +47,9 @@
     "eatNote": "Prices are per person. Every table here is halal, Muslim-run, or a place where a pork-free, alcohol-free meal is easy to order; each card says which. The big nights are where the food budget goes.",
     "sky": "Sunrise, sunset and the moon for each evening, with the Chinese calendar. You arrive on a waning moon; it is new on 5 June, the night after Wangxian, and the Dragon Boat Festival falls on 9 June, while you are in Yangshuo.",
     "budget": "Change a hotel and the total follows. Everything is for two people. The flights from Europe are not included; the trains and flights inside China are.",
-    "chooseTitle": "The route"
+    "chooseTitle": "The route",
+    "staysTitle": "Thirteen nights, chosen around two suitcases",
+    "description": "One route, every day mapped, two suitcases and two backpacks accounted for."
   },
   "overview": true,
   "airports": [
@@ -69,7 +71,7 @@
       "lng": 109.4122,
       "img": "photo-1548474931-a21c23cb85c3",
       "kicker": "You fly home from here",
-      "blurb": "Nothing flies direct to Europe. China Southern goes via Guangzhou on one ticket (08:00, Amsterdam 18:55 the same day), and bags check straight through. Pick a fare that shows 2 × 23 kg each; sources disagree on which fare includes it."
+      "blurb": "Nothing flies direct to Europe. China Southern goes via Guangzhou on one ticket (08:00, Amsterdam 18:55 the same day), and bags check straight through. One 23 kg bag each covers your two suitcases."
     }
   ],
   "calendar": {
@@ -298,7 +300,7 @@
       "img": "photo-1698215191113-6f879dc1b538",
       "desc": "A calm spa hotel on the North Bund with big riverside rooms.",
       "why": "The upgrade if you want space, breakfast and a spa: $1,464 for four nights.",
-      "lug": "Hotel driveway; 645 ft² rooms swallow three cases.",
+      "lug": "Hotel driveway; 645 ft² rooms swallow the luggage.",
       "watch": "Reviews mention outdated facilities and leaks.",
       "url": "https://us.trip.com/hotels/detail/?hotelId=374910&checkIn=2027-06-10&checkOut=2027-06-14&adult=2&children=0&crn=1&curr=USD"
     },
@@ -327,7 +329,7 @@
       "img": "photo-1778394859741-627f86805d8f",
       "desc": "The valley's own inn complex, halfway up the hillside with its own entrance, so you skip the main-gate queue. Rooms range from glass-fronted doubles to duplex tree houses.",
       "why": "Sleeping inside is the whole trick at Wangxian: you see the lights after the day-trippers have caught the last bus, and the valley in the morning mist with nobody in it.",
-      "lug": "Reviewers say staff carry bags and a free shuttle runs between the entrance, the inn and the rooms. There are still stairs, which is why the big cases skip this part of the trip.",
+      "lug": "Reviewers say staff carry bags and a free shuttle runs between the entrance, the inn and the rooms. There are still stairs, which is why the suitcases skip this part of the trip.",
       "watch": "The price is an estimate from 2026 guides (about ¥1,000–1,800 a night): June 2027 rates are not on Trip.com yet. Ask for the Chengyuan Building (承远楼) top floor with a balcony; one guest found the tree-house rooms bright at night with no curtains.",
       "url": "https://www.trip.com/hotels/detail/?hotelId=125413634"
     },
@@ -356,7 +358,7 @@
       "img": "photo-1743094039390-1f169eed41fa",
       "desc": "Rooms in the lit buildings on the cliff itself, the ones you photograph from the bridges.",
       "why": "The most dramatic bed in the valley, if you don't mind climbing to it.",
-      "lug": "A 15-minute climb of steps to some rooms; one reviewer had a lift to the top floor. With cabin bags only, fine.",
+      "lug": "A 15-minute climb of steps to some rooms; one reviewer had a lift to the top floor. With backpacks only, fine.",
       "watch": "Prices in guides run from about ¥700 to ¥3,000: check the exact room on Trip.com. Not every 'cliff' room hangs over the gorge.",
       "url": "https://www.trip.com/hotels/detail/?hotelId=88865816"
     },
@@ -385,7 +387,7 @@
       "img": "photo-1788980072376-624db1fa6cda",
       "desc": "A small, very well reviewed guesthouse on the hill by the Zimugang entrance, with rooms looking out at the peaks.",
       "why": "The best-rated place to sleep with the mountains outside the window, and close enough to be at the gate when it opens at 07:20.",
-      "lug": "One free station transfer per room and luggage storage; with cabin bags only, nothing to worry about.",
+      "lug": "One free station transfer per room and luggage storage; with backpacks only, nothing to worry about.",
       "watch": "Price and map pin are approximate: the 2026 listing showed about MYR 588 a night, and June 2027 rates are not out yet. Ask for a room facing the peaks when you book.",
       "url": "https://www.trip.com/hotels/detail/?hotelId=52669351"
     },
@@ -1776,7 +1778,7 @@
         ],
         [
           "16:00",
-          "Back to the room. Pack for tomorrow: the three big cases go ahead by courier, you carry cabin bags for four nights."
+          "Back to the room. Pack for tomorrow: the two suitcases go ahead by courier to Yangshuo, and you carry the backpacks for four nights."
         ],
         [
           "18:30",
@@ -1787,7 +1789,7 @@
           "The Shanghai big night."
         ]
       ],
-      "tip": "Hand the three cases to the front desk tonight or first thing tomorrow, labelled for SF Express (see the bags section)."
+      "tip": "Hand the two suitcases to the front desk tonight or first thing tomorrow, labelled for SF Express (see the bags section)."
     },
     "to-wangxian": {
       "kind": "transfer",
@@ -1800,7 +1802,7 @@
       "flow": [
         [
           "Morning",
-          "Check out and leave the two cabin bags with the concierge. The big cases have already gone by courier."
+          "Check out and leave the backpacks with the concierge. The suitcases have already gone by courier."
         ],
         [
           "12:15",
@@ -1808,7 +1810,7 @@
         ],
         [
           "15:45",
-          "Back for the cabin bags, then a taxi to Hongqiao station, 45–60 minutes."
+          "Back for the backpacks, then a taxi to Hongqiao station, 45–60 minutes."
         ],
         [
           "17:17",
@@ -1919,7 +1921,7 @@
         ],
         [
           "19:45",
-          "Check in. Two of the big cases are waiting in the room; the third is already in Sanya."
+          "Check in. Both suitcases are waiting in the room."
         ]
       ],
       "tip": "Faster, with one change: G9659 at 10:55 to Changsha South, then G309 at 14:23 (same station, 38 minutes) to Guilin North at 16:58, and you are on the balcony for sunset. D3969 starts in Chongqing, so it can run late."
@@ -1994,7 +1996,7 @@
         ],
         [
           "13:30",
-          "Car to Guilin airport (80–90 minutes) with two cases."
+          "Car to Guilin airport (80–90 minutes) with both suitcases."
         ],
         [
           "17:05",
@@ -2002,11 +2004,11 @@
         ],
         [
           "18:45",
-          "Van along the coast to Haitang Bay, 45–55 minutes."
+          "A car along the coast to Haitang Bay, 45–55 minutes."
         ],
         [
           "Evening",
-          "Check in. The third case is waiting. Dinner at the resort, then the sound of the sea."
+          "Check in. Dinner at the resort, then the sound of the sea."
         ]
       ],
       "tip": "The route flies about six days a week: check 10 June is on the schedule before booking anything else around it. The fallback is Air Guilin at 20:10."
@@ -2102,7 +2104,7 @@
       "flow": [
         [
           "05:30",
-          "Van to Sanya airport ({mins}). Ask the hotel for breakfast boxes."
+          "Car to Sanya airport ({mins}). Ask the hotel for breakfast boxes."
         ],
         [
           "08:00",
@@ -2123,7 +2125,7 @@
       "short": "The route",
       "color": "#1f7a8c",
       "tagline": "Five stops, Shanghai to Sanya",
-      "blurb": "Three nights facing the Bund, a night inside the lit cliff village of Wangxian Valley, two nights under the floating mountains of Zhangjiajie, three in the room over the Li River, and four on the South China Sea. The big cases go ahead by courier, so the trains are easy.",
+      "blurb": "Three nights facing the Bund, a night inside the lit cliff village of Wangxian Valley, two nights under the floating mountains of Zhangjiajie, three in the room over the Li River, and four on the South China Sea. The suitcases go ahead by courier, so the trains are easy.",
       "facts": [
         [
           "5",
@@ -2263,20 +2265,21 @@
           "mins": "40–60 min",
           "km": 40,
           "stops": [],
-          "price": "about $45–60 for a 7-seat van",
-          "how": "Pre-booked 7-seat van",
+          "price": "about $40–60 for a pre-booked car",
+          "how": "Pre-booked car with a big boot",
           "message": [
             "Book on Trip.com → Airport transfers (or ask the hotel), Tuesday 1 June 2027:",
             "From: Shanghai Pudong Airport (PVG), arrivals",
             "To: Pudong Shangri-La, River Wing",
-            "2 passengers, three large suitcases and 2 cabin bags: choose a 7-seat MPV (Buick GL8 or similar).",
+            "2 passengers, two large suitcases and two backpacks: a car with a big boot (an SUV or a 7-seat MPV gives room to spare).",
             "Flight: your flight (add the flight number so the driver tracks delays).",
             "",
             "For the driver (Chinese):",
-            "您好！我们是两位乘客，带三个大行李箱和两个登机箱，需要一辆7座商务车（如别克GL8）。",
+            "您好！我们是两位乘客，带两个大行李箱和两个双肩包，需要一辆后备箱宽敞的车（五座或七座均可）。",
             "从 上海浦东国际机场 到 浦东香格里拉大酒店（富城路33号）。谢谢！"
           ],
-          "overview": "Land at Pudong (PVG), van to the hotel"
+          "overview": "Land at Pudong (PVG), car to the hotel",
+          "bags": "Two suitcases and two backpacks fit any car with a big boot. Book one on Trip.com so the driver is waiting in arrivals."
         },
         "4": {
           "mode": "train",
@@ -2301,7 +2304,7 @@
           ],
           "price": "first class about ¥850 for two (2026 fares), car to the valley about ¥150–250",
           "how": "Bullet train Hongqiao → Shangrao, then the inn's car",
-          "bags": "Cabin bags only today: the three big cases left with SF Express, two for Yangshuo and one for Sanya.",
+          "bags": "Backpacks only today: the two suitcases left with SF Express for Sugar House in Yangshuo.",
           "messageLabel": "Booking notes for this day",
           "copyLabel": "Copy the notes",
           "message": [
@@ -2310,7 +2313,7 @@
             "Earlier, if Friday prayer ends in time: G1637 14:34 → 17:31, in the valley for the lights coming on.",
             "",
             "For the inn (Chinese), to send its car:",
-            "您好！我们是两位客人，6月4日入住仰仙村，各带一个登机箱。请于19:30到上饶站出站口接我们，送到望仙谷。谢谢！"
+            "您好！我们是两位客人，6月4日入住仰仙村，各带一个双肩包。请于19:30到上饶站出站口接我们，送到望仙谷。谢谢！"
           ],
           "overview": "Friday prayer, then train Hongqiao 17:17 → Shangrao 19:28, car to the valley"
         },
@@ -2337,7 +2340,7 @@
           ],
           "price": "first class about ¥1,740 for two (¥1,090 second; 2026 fares), cars about ¥300",
           "how": "Inn car to Shangrao, bullet train to Zhangjiajie West, guesthouse car",
-          "bags": "Cabin bags only, which fit the trains' 130 cm limit easily.",
+          "bags": "Backpacks only, which fit the trains' 130 cm limit easily.",
           "messageLabel": "Booking notes for this day",
           "copyLabel": "Copy the notes",
           "message": [
@@ -2346,7 +2349,7 @@
             "Fallback: G1369 15:38 → 21:55.",
             "",
             "For the guesthouse (Chinese), to use the free station transfer:",
-            "您好！我们是两位客人，6月5日入住，各带一个登机箱。请于17:30到张家界西站出站口接我们，送到花筑·逸秀云山民宿。谢谢！"
+            "您好！我们是两位客人，6月5日入住，各带一个双肩包。请于17:30到张家界西站出站口接我们，送到花筑·逸秀云山民宿。谢谢！"
           ],
           "overview": "Train Shangrao 11:29 → Zhangjiajie West 17:30"
         },
@@ -2373,7 +2376,7 @@
           ],
           "price": "first class about ¥1,090 for two (¥684 second; 2026 fares), cars about ¥400",
           "how": "Car to Zhangjiajie West, train to Guilin North, the Sugar House car",
-          "bags": "Cabin bags only; two big cases are waiting at Sugar House.",
+          "bags": "Backpacks only; both suitcases are waiting at Sugar House.",
           "messageLabel": "Booking notes for this day",
           "copyLabel": "Copy the notes",
           "message": [
@@ -2382,7 +2385,7 @@
             "Faster with one change: G9659 10:55 → Changsha South 13:45, then G309 14:23 → Guilin North 16:58.",
             "",
             "For Sugar House (Chinese), to send its car:",
-            "您好！我们是两位客人，6月7日入住，各带一个登机箱，另有两个快递行李箱已寄到酒店。请于18:30到桂林北站出站口接我们。谢谢！"
+            "您好！我们是两位客人，6月7日入住，各带一个双肩包，另有两个行李箱已快递到酒店。请于18:30到桂林北站出站口接我们。谢谢！"
           ],
           "overview": "Train Zhangjiajie West 12:02 → Guilin North 18:24, car to Yangshuo"
         },
@@ -2407,9 +2410,9 @@
               "note": "flight"
             }
           ],
-          "price": "flight about $350 for two (2026 fares) plus prepaid kilos, van from $67",
-          "how": "Sichuan Airlines Guilin → Sanya, then a 7-seat van",
-          "bags": "Two cases fly; the third is waiting in Sanya. On this route buy any extra kilos when you book: at the counter it costs 1.5% of the full fare per kg.",
+          "price": "flight about $350 for two (2026 fares), car about $50–70",
+          "how": "Sichuan Airlines Guilin → Sanya, then a car",
+          "bags": "Both suitcases fly. Economy allows 20 kg each, all bags together, so weigh them at Sugar House; extra kilos cost far less bought with the ticket than at the counter (1.5% of the full fare per kg).",
           "messageLabel": "Booking notes for this day",
           "copyLabel": "Copy the notes",
           "message": [
@@ -2418,13 +2421,14 @@
             "Fare with 20 kg checked baggage each.",
             "",
             "Book on Trip.com → Airport transfers (or ask the hotel), Thursday 10 June 2027 (about 18:45):",
+            "Book on Trip.com → Airport transfers (or ask the hotel), Thursday 10 June 2027 (about 18:45):",
             "From: Sanya Phoenix Airport (SYX), arrivals",
             "To: The Sanya EDITION, Haitang Bay",
-            "2 passengers, two large suitcases and 2 cabin bags: choose a 7-seat MPV (Buick GL8 or similar).",
+            "2 passengers, two large suitcases and two backpacks: a car with a big boot (an SUV or a 7-seat MPV gives room to spare).",
             "Flight: Sichuan Airlines 3U6322 (add the flight number so the driver tracks delays).",
             "",
             "For the driver (Chinese):",
-            "您好！我们是两位乘客，带两个大行李箱和两个登机箱，需要一辆7座商务车（如别克GL8）。",
+            "您好！我们是两位乘客，带两个大行李箱和两个双肩包，需要一辆后备箱宽敞的车（五座或七座均可）。",
             "从 三亚凤凰国际机场 到 三亚海棠湾艾迪逊酒店。谢谢！"
           ],
           "overview": "Car to Guilin airport, fly 17:05 → Sanya 18:35"
@@ -2435,61 +2439,66 @@
           "mins": "45–55 min",
           "km": 50,
           "stops": [],
-          "price": "from $67 for a 7-seat van",
-          "how": "7-seat van",
+          "price": "about $50–70 for a car",
+          "how": "Hotel car or a pre-booked car",
           "message": [
             "Book on Trip.com → Airport transfers (or ask the hotel), Monday 14 June 2027, 05:30:",
             "From: The Sanya EDITION, Haitang Bay",
             "To: Sanya Phoenix Airport (SYX), departures",
-            "2 passengers, three large suitcases and 2 cabin bags: choose a 7-seat MPV (Buick GL8 or similar).",
+            "2 passengers, two large suitcases and two backpacks: a car with a big boot (an SUV or a 7-seat MPV gives room to spare).",
             "",
             "For the driver (Chinese):",
-            "您好！我们是两位乘客，带三个大行李箱和两个登机箱，需要一辆7座商务车（如别克GL8）。",
+            "您好！我们是两位乘客，带两个大行李箱和两个双肩包，需要一辆后备箱宽敞的车（五座或七座均可）。",
             "从 三亚海棠湾艾迪逊酒店 到 三亚凤凰国际机场 出发。谢谢！"
           ],
-          "overview": "Fly home via Guangzhou, 08:00"
+          "overview": "Fly home via Guangzhou, 08:00",
+          "bags": "Weigh the suitcases the night before: 23 kg each on the flight home."
         }
       },
       "splurgeCount": 3
     }
   ],
   "bags": {
-    "intro": "Three large suitcases shape this trip more than anything else. High-speed trains in China limit each bag to 130 cm (length + width + height) and 20 kg, flights inside China give each of you 20 kg in total, and the cliff inn at Wangxian has stairs. So the big cases skip the mountains: they go ahead by courier, and you travel four nights with cabin bags.",
+    "intro": "Two suitcases and two backpacks. High-speed trains in China limit each bag to 130 cm (length + width + height) and 20 kg, and the cliff inn at Wangxian has stairs, so the suitcases skip the mountains: they go ahead by courier to Yangshuo, and you do four nights with the backpacks.",
     "rules": [
       [
         "The courier",
-        "On the last evening in Shanghai the front desk books SF Express (顺丰) for all three cases: two to Sugar House in Yangshuo, one to the EDITION in Sanya. About ¥150–200 ($21–28) per 25–30 kg case and 2–3 days in transit (an estimate: get a quote with the real weight). Email both hotels first so they expect the boxes."
+        "On the last evening in Shanghai the front desk books SF Express (顺丰) to send both suitcases to Sugar House in Yangshuo, where they wait for you on day 7. About ¥150–200 ($21–28) per 20–25 kg case and 2–3 days in transit (an estimate: get a quote with the real weight). Email Sugar House first so they expect them."
       ],
       [
         "The trains",
-        "Two train days, Shanghai → Shangrao and Shangrao → Zhangjiajie, with cabin bags only, which fit the 130 cm rule easily. Pack them for four nights: mountain clothes, rain shells, the prayer mats, chargers."
+        "Three train days, all with backpacks only, which fit the 130 cm rule easily. Pack them for four nights: mountain clothes, rain shells, the prayer mats, chargers."
       ],
       [
-        "The flights in China",
-        "Two flights with the big cases: none until Yangshuo, where two are waiting, then Guilin → Sanya. Economy allows 20 kg each, all bags together, so two cases fit; avoid Spring Airlines, which includes no checked bag."
+        "The flight in China",
+        "Only one with the suitcases: Guilin → Sanya. Economy allows 20 kg each, all bags together, so one suitcase each fits if you keep them near 20 kg. Avoid Spring Airlines, which includes no checked bag."
       ],
       [
         "The flight home",
-        "China Southern from Sanya via Guangzhou on one ticket: pick a fare that shows 2 × 23 kg each, and the third case is back with you in Sanya."
+        "China Southern from Sanya via Guangzhou on one ticket. One 23 kg bag each covers the two suitcases, so any fare with checked baggage works."
       ],
       [
         "The cars",
-        "A 7-seat MPV (Buick GL8 or similar) only on the days with the big cases: Pudong airport, then Guilin airport to Yangshuo and on to Sanya. With cabin bags, an ordinary DiDi or the inn's car is fine."
+        "Two suitcases and two backpacks fit any car with a big boot, so no van is needed: DiDi, the hotel cars and Trip.com transfers all work. On the backpack days, anything goes."
+      ],
+      [
+        "If the suitcases are small",
+        "If both are cabin-size or medium (under 130 cm in total), you could keep them with you on the trains instead. The courier is still easier with the stairs at Wangxian."
       ]
     ],
     "list": [
       {
-        "id": "hers1",
-        "who": "Hers · bag 1",
-        "title": "The everyday bag",
+        "id": "hers",
+        "who": "Hers · suitcase · courier to Yangshuo",
+        "title": "Yangshuo and the beach",
         "items": [
           [
             "Light, breathable dresses and trousers",
-            "Humid 30°C in Shanghai, Yangshuo and Sanya"
+            "Humid 30°C in Yangshuo and Sanya"
           ],
           [
-            "Modest outfit and a scarf",
-            "For the Xiaotaoyuan and Huixin mosques and the temple halls"
+            "Two outfits for the big nights",
+            "Smart casual is enough everywhere"
           ],
           [
             "Swimwear ×3 and a rash vest",
@@ -2500,41 +2509,14 @@
             ""
           ],
           [
-            "Goes by courier to Yangshuo",
-            "Pack the mountain things in the cabin bags instead"
-          ]
-        ]
-      },
-      {
-        "id": "hers2",
-        "who": "Hers · bag 2 · courier to Sanya",
-        "title": "The evenings bag",
-        "items": [
-          [
-            "Two outfits for the big nights",
-            "Smart casual is enough everywhere"
-          ],
-          [
             "A light cardigan or wrap",
             "Strong air conditioning in restaurants and on planes"
-          ],
-          [
-            "Spare shoes",
-            ""
-          ],
-          [
-            "Space for souvenirs",
-            "Tea and silk from Shanghai"
-          ],
-          [
-            "Nothing you need before the beach",
-            "It leaves Shanghai on day 3 and waits in Sanya"
           ]
         ]
       },
       {
         "id": "his",
-        "who": "His · bag · courier to Yangshuo",
+        "who": "His · suitcase · courier to Yangshuo",
         "title": "The practical bag",
         "items": [
           [
@@ -2546,26 +2528,26 @@
             "Chinese sockets take flat two-pin and angled three-pin plugs"
           ],
           [
-            "A power bank with the 3C mark",
-            "Chinese domestic flights refuse power banks without it; keep it in the cabin bag"
-          ],
-          [
-            "Passports in a dry bag",
-            "Never in the courier boxes: every ticket in China is checked against them"
-          ],
-          [
-            "Spare clothes for the Yangshuo days",
+            "Spare shoes",
             ""
+          ],
+          [
+            "Space for souvenirs",
+            "Tea and silk from Shanghai"
+          ],
+          [
+            "Nothing you need in the mountains",
+            "It leaves Shanghai on day 3 and waits in Yangshuo"
           ]
         ]
       },
       {
-        "id": "cabin",
-        "who": "The two cabin bags",
-        "title": "Four nights in the mountains",
+        "id": "backpacks",
+        "who": "The two backpacks",
+        "title": "With you all the way",
         "items": [
           [
-            "Clothes for four days",
+            "Four days of clothes",
             "Hotels do laundry; Zhangjiajie is cooler on the ridges"
           ],
           [
@@ -2577,8 +2559,12 @@
             "Afternoon storms are common in early June"
           ],
           [
-            "Passports, chargers, the power bank",
-            ""
+            "Passports, the power bank with the 3C mark, chargers, medicines",
+            "Never in the courier boxes; Chinese flights refuse power banks without the 3C mark"
+          ],
+          [
+            "Modest outfit, a scarf and the prayer mats",
+            "For Xiaotaoyuan on day 4 and Huixin in Sanya"
           ],
           [
             "Halal snacks from Shanghai",
@@ -2587,7 +2573,7 @@
         ]
       }
     ],
-    "cube": "Courier day is day 3. Before you hand anything over, take out the passports, the power bank, medicines and four days of clothes. The front desk writes the waybills; keep the tracking numbers on your phone."
+    "cube": "Courier day is day 3. Before you hand the suitcases over, move the passports, the power bank, medicines and four days of clothes into the backpacks. The front desk writes the waybills; keep the tracking numbers on your phone."
   },
   "ready": {
     "checklist": [
@@ -2602,7 +2588,7 @@
           [
             "flights",
             "Book the long-haul as an open jaw on Trip.com 'Multi-city'",
-            "Amsterdam → Shanghai, Sanya → Amsterdam (via Guangzhou). Pick a fare with 2 × 23 kg each if you can"
+            "Amsterdam → Shanghai, Sanya → Amsterdam (via Guangzhou). One 23 kg bag each covers the two suitcases"
           ],
           [
             "view-room",
@@ -2612,7 +2598,7 @@
           [
             "hotels",
             "Book the other hotels on free-cancellation rates",
-            "Ask for the River Wing at the Pudong Shangri-La in writing. Email Sugar House and the EDITION that courier boxes will arrive before you"
+            "Ask for the River Wing at the Pudong Shangri-La in writing. Email Sugar House that two suitcases will arrive by courier before you"
           ]
         ]
       },
@@ -2622,7 +2608,7 @@
           [
             "domestic",
             "Book the flights inside China",
-            "Only one now: Guilin → Sanya on Thursday 10 June. A fare that shows 20 kg checked baggage each, and prepaid kilos if the cases are heavy"
+            "Only one now: Guilin → Sanya on Thursday 10 June. A fare that shows 20 kg checked baggage each; prepaid kilos only if a suitcase is heavier"
           ],
           [
             "pay",
@@ -2839,15 +2825,15 @@
       "lines": [
         {
           "group": "Getting around",
-          "label": "Two flights in China, extra kilos",
-          "usd": 400,
-          "note": "Guilin–Sanya for two at 2026 fares, with some prepaid kilos"
+          "label": "The flight in China",
+          "usd": 360,
+          "note": "Guilin–Sanya for two at 2026 fares; two suitcases fit the 20 kg each"
         },
         {
           "group": "Getting around",
           "label": "Trains, cars and the courier",
-          "usd": 1080,
-          "note": "Three train days in first class (about $520 for two), the cars around them, the airport vans, Shanghai taxis and about $76 to courier the three cases"
+          "usd": 1000,
+          "note": "Three train days in first class (about $520 for two), the cars around them, airport transfers, Shanghai taxis and about $50 to courier the two suitcases"
         },
         {
           "group": "Experiences",

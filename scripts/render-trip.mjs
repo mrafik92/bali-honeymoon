@@ -242,7 +242,7 @@ const nightsLine = (r) => plans.map((p) => { const l = p.legs.find((x) => x.regi
 const regionHead = (r) => `<div class="region-head"><h3>${h(r.name)}</h3><span>${h(r.tagline)}</span>${nightsLine(r)}</div>`;
 
 const staysSheet = `<section class="sheet" id="stays">
-<header><p class="eyebrow">Where you sleep</p><h2>Thirteen nights, chosen around three suitcases</h2>
+<header><p class="eyebrow">Where you sleep</p><h2>${h(T_.staysTitle || "Thirteen nights, chosen around three suitcases")}</h2>
 <p>${h(T_.stays || "Every stay here has a car to the door and people to carry bags. Prices are per night for two in 2026 money; June 2027 rates are only now being published. Photos are illustrative, not of the property.")}</p></header>
 ${trip.regions.map((r) => `${regionHead(r)}
 <div class="banner"><img src="${img(r.img, 1400)}" alt="" loading="lazy" decoding="async"><blockquote>“${h(r.quote.text)}”<cite>${h(r.quote.source)}</cite></blockquote></div>
@@ -386,7 +386,7 @@ const js = readFileSync(join(ROOT, "templates/atlas/app.js"), "utf8");
 const json = JSON.stringify(data).replace(/</g, "\\u003c");
 const parts = {
   TITLE: h(`${trip.title} · A honeymoon atlas, June 2027`),
-  DESCRIPTION: h(`${trip.datesLong}. ${SINGLE ? "One route" : "Two plans"}, every day mapped, three suitcases accounted for.`),
+  DESCRIPTION: h(`${trip.datesLong}. ${T_.description || `${SINGLE ? "One route" : "Two plans"}, every day mapped, three suitcases accounted for.`}`),
   OG_IMAGE: img(trip.heroImg, 1200), DEFAULT_PLAN: plans[0].id, CSS: css + "\n/* Plans (generated) */\n" + planCss, BODY: body, TRIP_DATA_JSON: json, JS: js,
 };
 // Single pass so that text inside the content can never be mistaken for a placeholder.
