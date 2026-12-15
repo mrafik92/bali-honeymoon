@@ -164,6 +164,20 @@ body[data-ch="intro"]:not(.explore) .here { display: flex; }
 .opt h3 { font-size: 1.2rem; display: flex; justify-content: space-between; gap: 10px; align-items: baseline; }
 .opt h3 small { font: 600 0.72rem var(--sans); color: var(--c, var(--clay)); letter-spacing: 0.08em; text-transform: uppercase; white-space: nowrap; }
 .opt p { font-size: 0.86rem; color: #45554d; margin: 4px 0 10px; }
+.ov { margin-top: 16px; }
+.ov h4 { font: 600 0.72rem var(--sans); letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); margin-bottom: 4px; }
+.ov ol { list-style: none; }
+.ov a { display: grid; grid-template-columns: 4.4em 1.5em 1fr; gap: 6px; align-items: baseline; padding: 7px 6px; text-decoration: none; font-size: 0.84rem; color: #3d4c45; border-radius: 10px; }
+.ov a:hover { background: rgba(0, 0, 0, 0.04); }
+.ov-d { font-size: 0.76rem; color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.ov-i { text-align: center; }
+.ov-move { border-left: 2px dashed color-mix(in srgb, var(--plan, var(--clay)) 45%, transparent); margin-left: 2.2em; }
+.ov-move a { grid-template-columns: 3.4em 1.5em 1fr; padding-left: 8px; }
+.ov-stay a { grid-template-columns: 4.4em 1fr auto; align-items: center; background: color-mix(in srgb, var(--plan, var(--clay)) 9%, #fff); padding: 9px 10px; margin: 2px 0; }
+.ov-stay .ov-d { color: var(--plan, var(--clay)); font-weight: 600; }
+.ov-stay b { font: 500 1.02rem var(--serif); color: var(--ink); }
+.ov-stay small { display: block; font-size: 0.76rem; color: var(--muted); line-height: 1.3; }
+.ov-n { font-size: 0.72rem; font-weight: 600; letter-spacing: 0.04em; color: var(--plan, var(--clay)); white-space: nowrap; }
 .facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
 .facts div { background: var(--sand); border-radius: 10px; padding: 7px 4px; text-align: center; }
 .facts b { display: block; font: 500 1.05rem/1.1 var(--serif); }
@@ -449,6 +463,7 @@ body[data-plan="villa"] .only-grand { display: none !important; }
 <p>One move only. A week in a private-pool villa in the Kedewatan rice fields for about $100 a night, then six nights on the coast. About $900 less than the Grand Tour.</p>
 <div class="facts"><div><b>2</b><span>stays</span></div><div><b>1</b><span>move</span></div><div><b>5</b><span>days out</span></div><div><b>7</b><span>villa nights</span></div></div>
 </button>
+
 </div>
 </section>
 <section class="chapter only-grand" data-ch="day" data-plan="grand" data-day="1" id="grand-day-1">

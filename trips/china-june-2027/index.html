@@ -164,6 +164,20 @@ body[data-ch="intro"]:not(.explore) .here { display: flex; }
 .opt h3 { font-size: 1.2rem; display: flex; justify-content: space-between; gap: 10px; align-items: baseline; }
 .opt h3 small { font: 600 0.72rem var(--sans); color: var(--c, var(--clay)); letter-spacing: 0.08em; text-transform: uppercase; white-space: nowrap; }
 .opt p { font-size: 0.86rem; color: #45554d; margin: 4px 0 10px; }
+.ov { margin-top: 16px; }
+.ov h4 { font: 600 0.72rem var(--sans); letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); margin-bottom: 4px; }
+.ov ol { list-style: none; }
+.ov a { display: grid; grid-template-columns: 4.4em 1.5em 1fr; gap: 6px; align-items: baseline; padding: 7px 6px; text-decoration: none; font-size: 0.84rem; color: #3d4c45; border-radius: 10px; }
+.ov a:hover { background: rgba(0, 0, 0, 0.04); }
+.ov-d { font-size: 0.76rem; color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.ov-i { text-align: center; }
+.ov-move { border-left: 2px dashed color-mix(in srgb, var(--plan, var(--clay)) 45%, transparent); margin-left: 2.2em; }
+.ov-move a { grid-template-columns: 3.4em 1.5em 1fr; padding-left: 8px; }
+.ov-stay a { grid-template-columns: 4.4em 1fr auto; align-items: center; background: color-mix(in srgb, var(--plan, var(--clay)) 9%, #fff); padding: 9px 10px; margin: 2px 0; }
+.ov-stay .ov-d { color: var(--plan, var(--clay)); font-weight: 600; }
+.ov-stay b { font: 500 1.02rem var(--serif); color: var(--ink); }
+.ov-stay small { display: block; font-size: 0.76rem; color: var(--muted); line-height: 1.3; }
+.ov-n { font-size: 0.72rem; font-weight: 600; letter-spacing: 0.04em; color: var(--plan, var(--clay)); white-space: nowrap; }
 .facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
 .facts div { background: var(--sand); border-radius: 10px; padding: 7px 4px; text-align: center; }
 .facts b { display: block; font: 500 1.05rem/1.1 var(--serif); }
@@ -441,6 +455,7 @@ footer.end p { opacity: 0.75; font-size: 0.84rem; margin-top: 10px; }
 <p>Three nights facing the Bund, a night inside the lit cliff village of Wangxian Valley, two nights under the floating mountains of Zhangjiajie, three in the room over the Li River, and four on the South China Sea. The big cases go ahead by courier, so the trains are easy.</p>
 <div class="facts"><div><b>5</b><span>hotels</span></div><div><b>3</b><span>train days</span></div><div><b>1</b><span>flight in China</span></div><div><b>3</b><span>big dinners</span></div></div>
 </button>
+<div class="ov only-coast"><h4>Day by day</h4><ol><li class="ov-move"><a href="#coast-day-1"><span class="ov-d">Tue 1</span><span class="ov-i" aria-hidden="true">✈️</span><span class="ov-t">Land at Pudong (PVG), van to the hotel</span></a></li><li class="ov-stay"><a href="#coast-day-1"><span class="ov-d">1–4 Jun</span><span class="ov-t"><b>Shanghai</b><small>Pudong Shangri-La</small></span><span class="ov-n">3 nights</span></a></li><li class="ov-move"><a href="#coast-day-4"><span class="ov-d">Fri 4</span><span class="ov-i" aria-hidden="true">🚄</span><span class="ov-t">Friday prayer, then train Hongqiao 17:17 → Shangrao 19:28, car to the valley</span></a></li><li class="ov-stay"><a href="#coast-day-4"><span class="ov-d">4–5 Jun</span><span class="ov-t"><b>Wangxian Valley</b><small>Yangxian Village</small></span><span class="ov-n">1 night</span></a></li><li class="ov-move"><a href="#coast-day-5"><span class="ov-d">Sat 5</span><span class="ov-i" aria-hidden="true">🚄</span><span class="ov-t">Train Shangrao 11:29 → Zhangjiajie West 17:30</span></a></li><li class="ov-stay"><a href="#coast-day-5"><span class="ov-d">5–7 Jun</span><span class="ov-t"><b>Zhangjiajie</b><small>Avatar Hilltop</small></span><span class="ov-n">2 nights</span></a></li><li class="ov-move"><a href="#coast-day-7"><span class="ov-d">Mon 7</span><span class="ov-i" aria-hidden="true">🚄</span><span class="ov-t">Train Zhangjiajie West 12:02 → Guilin North 18:24, car to Yangshuo</span></a></li><li class="ov-stay"><a href="#coast-day-7"><span class="ov-d">7–10 Jun</span><span class="ov-t"><b>Yangshuo</b><small>Sugar House</small></span><span class="ov-n">3 nights</span></a></li><li class="ov-move"><a href="#coast-day-10"><span class="ov-d">Thu 10</span><span class="ov-i" aria-hidden="true">✈️</span><span class="ov-t">Car to Guilin airport, fly 17:05 → Sanya 18:35</span></a></li><li class="ov-stay"><a href="#coast-day-10"><span class="ov-d">10–14 Jun</span><span class="ov-t"><b>Sanya</b><small>Sanya EDITION</small></span><span class="ov-n">4 nights</span></a></li><li class="ov-move"><a href="#coast-day-14"><span class="ov-d">Mon 14</span><span class="ov-i" aria-hidden="true">✈️</span><span class="ov-t">Fly home via Guangzhou, 08:00</span></a></li></ol></div>
 </div>
 </section>
 <section class="chapter only-coast" data-ch="day" data-plan="coast" data-day="1" id="coast-day-1">

@@ -49,6 +49,7 @@
     "budget": "Change a hotel and the total follows. Everything is for two people. The flights from Europe are not included; the trains and flights inside China are.",
     "chooseTitle": "The route"
   },
+  "overview": true,
   "airports": [
     {
       "id": "pvg",
@@ -2274,7 +2275,8 @@
             "For the driver (Chinese):",
             "您好！我们是两位乘客，带三个大行李箱和两个登机箱，需要一辆7座商务车（如别克GL8）。",
             "从 上海浦东国际机场 到 浦东香格里拉大酒店（富城路33号）。谢谢！"
-          ]
+          ],
+          "overview": "Land at Pudong (PVG), van to the hotel"
         },
         "4": {
           "mode": "train",
@@ -2309,7 +2311,8 @@
             "",
             "For the inn (Chinese), to send its car:",
             "您好！我们是两位客人，6月4日入住仰仙村，各带一个登机箱。请于19:30到上饶站出站口接我们，送到望仙谷。谢谢！"
-          ]
+          ],
+          "overview": "Friday prayer, then train Hongqiao 17:17 → Shangrao 19:28, car to the valley"
         },
         "5": {
           "mode": "train",
@@ -2344,7 +2347,8 @@
             "",
             "For the guesthouse (Chinese), to use the free station transfer:",
             "您好！我们是两位客人，6月5日入住，各带一个登机箱。请于17:30到张家界西站出站口接我们，送到花筑·逸秀云山民宿。谢谢！"
-          ]
+          ],
+          "overview": "Train Shangrao 11:29 → Zhangjiajie West 17:30"
         },
         "7": {
           "mode": "train",
@@ -2379,7 +2383,8 @@
             "",
             "For Sugar House (Chinese), to send its car:",
             "您好！我们是两位客人，6月7日入住，各带一个登机箱，另有两个快递行李箱已寄到酒店。请于18:30到桂林北站出站口接我们。谢谢！"
-          ]
+          ],
+          "overview": "Train Zhangjiajie West 12:02 → Guilin North 18:24, car to Yangshuo"
         },
         "10": {
           "mode": "flight",
@@ -2421,7 +2426,8 @@
             "For the driver (Chinese):",
             "您好！我们是两位乘客，带两个大行李箱和两个登机箱，需要一辆7座商务车（如别克GL8）。",
             "从 三亚凤凰国际机场 到 三亚海棠湾艾迪逊酒店。谢谢！"
-          ]
+          ],
+          "overview": "Car to Guilin airport, fly 17:05 → Sanya 18:35"
         },
         "14": {
           "mode": "car",
@@ -2440,7 +2446,8 @@
             "For the driver (Chinese):",
             "您好！我们是两位乘客，带三个大行李箱和两个登机箱，需要一辆7座商务车（如别克GL8）。",
             "从 三亚海棠湾艾迪逊酒店 到 三亚凤凰国际机场 出发。谢谢！"
-          ]
+          ],
+          "overview": "Fly home via Guangzhou, 08:00"
         }
       },
       "splurgeCount": 3

@@ -171,6 +171,27 @@ const hero = `<section class="chapter chapter--hero" id="top" data-ch="intro">
 </div>
 </section>`;
 
+// Day-by-day overview under the plan card (trip.overview: true): every move with how and when,
+// and every stay with its dates, city, hotel and nights. Each line jumps to its day card.
+const ovDate = (iso, addDays = 0) => { const d = dt(iso); d.setUTCDate(d.getUTCDate() + addDays); return d; };
+const ovShort = (d) => `${DOW[d.getUTCDay()].slice(0, 3)} ${d.getUTCDate()}`;
+function overview(p) {
+  const rows = [];
+  const lastN = p.days.length;
+  p.days.forEach((d, i) => {
+    if (d.status === "transfer" && d.transfer) {
+      const t = d.transfer, icon = d.n === 1 || d.n === lastN ? "✈️" : MODE_ICON[t.mode || "car"];
+      rows.push(`<li class="ov-move"><a href="#${p.id}-day-${d.n}"><span class="ov-d">${h(ovShort(ovDate(d.date)))}</span><span class="ov-i" aria-hidden="true">${icon}</span><span class="ov-t">${h(t.overview || t.how)}</span></a></li>`);
+    }
+    const leg = p.legs.find((l) => l.region === d.region);
+    if (d.n === lastN || (i > 0 && p.days[i - 1].region === d.region)) return;
+    const a = ovDate(d.date), b = ovDate(d.date, leg.nights);
+    const range = a.getUTCMonth() === b.getUTCMonth() ? `${a.getUTCDate()}–${b.getUTCDate()} ${MON[b.getUTCMonth()].slice(0, 3)}` : `${a.getUTCDate()} ${MON[a.getUTCMonth()].slice(0, 3)} – ${b.getUTCDate()} ${MON[b.getUTCMonth()].slice(0, 3)}`;
+    rows.push(`<li class="ov-stay"><a href="#${p.id}-day-${d.n}"><span class="ov-d">${h(range)}</span><span class="ov-t"><b>${h(regions[d.region].name)}</b><small>${h(stays[leg.stay].short)}</small></span><span class="ov-n">${leg.nights} night${leg.nights === 1 ? "" : "s"}</span></a></li>`);
+  });
+  return `<div class="ov only-${p.id}"><h4>Day by day</h4><ol>${rows.join("")}</ol></div>`;
+}
+
 const choose = `<section class="chapter" id="choose" data-ch="choose">
 <div class="card choose">
 <p class="eyebrow">${h(trip.datesLong)}</p>
@@ -181,6 +202,7 @@ ${plans.map((p, i) => `<button class="opt" type="button" data-set-plan="${p.id}"
 <p>${h(p.blurb)}</p>
 <div class="facts">${p.facts.map(([v, l]) => `<div><b>${h(v)}</b><span>${h(l)}</span></div>`).join("")}</div>
 </button>`).join("\n")}
+${trip.overview ? plans.map(overview).join("\n") : ""}
 </div>
 </section>`;
 
