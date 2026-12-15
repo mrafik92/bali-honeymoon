@@ -13,13 +13,18 @@
   };
   const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
   const isWide = () => innerWidth >= 900;
+  // Phones and tablets get a lighter map: no 3D terrain mesh and a capped pixel ratio.
+  const LITE = !isWide() || matchMedia("(pointer: coarse)").matches;
   const planById = (id) => T.plans.find((p) => p.id === id) || T.plans[0];
   const qsPlan = new URLSearchParams(location.search).get("plan");
   let plan = planById(qsPlan || store.get("plan", T.plans[0].id));
   let currentDay = 0;      // 0 = before day 1
   let currentCh = "intro";
   let map = null, mapReady = false;
-  const markers = { stays: {}, air: null, bags: null };
+  const markers = { stays: {}, air: null, airs: {}, bags: null };
+  const PLACE = T.place || "Bali";
+  // One airport, or one per plan end (T.airports + plan.arrive / plan.depart)
+  const airportFor = (id) => (T.airports && id && T.airports[id]) || T.airport;
 
   function toast(msg) {
     const t = $(".toast"); if (!t) return;
@@ -102,7 +107,7 @@
 
   function camPadding() {
     if (document.body.classList.contains("explore")) return { top: 110, bottom: 60, left: 40, right: 40 };
-    return isWide() ? { top: 90, bottom: 110, left: Math.min(innerWidth * 0.045, 70) + 500, right: 60 } : { top: 80, bottom: Math.round(innerHeight * 0.5), left: 30, right: 30 };
+    return isWide() ? { top: 90, bottom: 110, left: Math.min(innerWidth * 0.045, 70) + 500, right: 60 } : { top: 76, bottom: Math.round(innerHeight * 0.46), left: 24, right: 24 }; // phones: the map window above the card
   }
   function flyToCoords(coords, opts = {}) {
     if (!mapReady || !coords || !coords.length) return;
@@ -138,6 +143,7 @@
     if (!mapReady) return;
     const f = planFeatures(currentDay);
     setSource("route-all", f.all); setSource("route-done", f.done);
+    if (map.getLayer("route-line")) map.setPaintProperty("route-line", "line-color", plan.color || "#c5603a");
     const inPlan = new Set(plan.stayIds);
     const explore = document.body.classList.contains("explore");
     for (const [id, m] of Object.entries(markers.stays)) {
@@ -147,6 +153,7 @@
       el.classList.toggle("is-off", !primary && !explore);
       el.style.zIndex = primary ? 3 : 1;
     }
+    if (T.airports) for (const [id, m] of Object.entries(markers.airs)) m.getElement().classList.toggle("is-off", !explore && id !== plan.arrive && id !== plan.depart);
   }
 
   let bagAnim = 0;
@@ -168,7 +175,7 @@
       bagAnim = requestAnimationFrame(step);
     } else {
       const s = T.stays[day.stayId];
-      const at = day.n === plan.days.length ? T.airport : s;
+      const at = day.n === plan.days.length ? airportFor(plan.depart) : s;
       if (at) markers.bags.setLngLat([at.lng, at.lat]);
     }
   }
@@ -190,10 +197,16 @@
   }
 
   const noPad = { top: 0, bottom: 0, left: 0, right: 0 };
+  // On phones the globe sits in the space under the hero text, a little behind the buttons.
+  function heroTop() {
+    const h = document.querySelector(".hero");
+    const bottom = h ? h.offsetTop + h.offsetHeight : innerHeight * 0.62;
+    return Math.round(Math.max(innerHeight * 0.4, Math.min(innerHeight * 0.66, bottom - 60)));
+  }
   function introCam() {
     const wide = isWide();
-    return { center: [T.airport.lng + 4, -6], zoom: wide ? Math.min(2.9, Math.log2(innerHeight / 205)) : Math.log2(innerWidth / 142), pitch: 0, bearing: 0,
-      padding: wide ? { top: 40, bottom: 0, left: Math.round(innerWidth * 0.44), right: 0 } : { top: Math.round(innerHeight * 0.62), bottom: 0, left: 0, right: 0 } };
+    return { center: T.introCenter || [T.airport.lng + 4, -6], zoom: wide ? Math.min(2.9, Math.log2(innerHeight / 205)) : Math.log2(innerWidth / 142), pitch: 0, bearing: 0,
+      padding: wide ? { top: 40, bottom: 0, left: Math.round(innerWidth * 0.44), right: 0 } : { top: heroTop(), bottom: 0, left: 0, right: 0 } };
   }
   function focusChapter(ch, day) {
     if (!mapReady || document.body.classList.contains("explore")) return;
@@ -204,12 +217,12 @@
     } else if (ch === "choose" || ch === "outro") {
       showDayOnMap(ch === "outro" ? plan.days[plan.days.length - 1] : null);
       if (ch === "choose") setSource("route-done", planFeatures(99).done);
-      flyToCoords(T.bounds, { pitch: 42, bearing: ch === "outro" ? 18 : -12, maxZoom: 9.6, duration: 3400 });
+      flyToCoords(T.bounds, LITE ? { pitch: 18, bearing: 0, maxZoom: 9.6, margin: 0.05, duration: 3000 } : { pitch: 42, bearing: ch === "outro" ? 18 : -12, maxZoom: 9.6, duration: 3400 });
     } else if (day) {
       showDayOnMap(day);
       const r = route(day.leg);
       const coords = day.status === "transfer" && r ? r : day.focus;
-      flyToCoords(coords, { bearing: day.bearing, pitch: day.status === "transfer" ? 48 : 60, maxZoom: day.status === "rest" ? 12.8 : 12.2, zoom: 12.8 });
+      flyToCoords(coords, { bearing: day.bearing, pitch: day.pitch ?? (day.status === "transfer" ? 48 : 60), maxZoom: day.status === "rest" ? 12.8 : 12.2, zoom: 12.8 });
     }
   }
 
@@ -218,7 +231,7 @@
     try {
       map = new maplibregl.Map({
         container: "map", style: mapStyle(), center: introCam().center, zoom: introCam().zoom,
-        pitch: 0, maxPitch: 75, attributionControl: { compact: true }, scrollZoom: false, dragRotate: true, cooperativeGestures: false,
+        pitch: 0, maxPitch: 75, attributionControl: { compact: true }, pixelRatio: Math.min(devicePixelRatio || 1, LITE ? 1.5 : 2), scrollZoom: false, dragRotate: true, cooperativeGestures: false,
       });
     } catch (e) { document.body.classList.add("no-map"); return; }
     if (!isWide() || matchMedia("(pointer: coarse)").matches) { map.dragPan.disable(); map.touchZoomRotate.disable(); }
@@ -226,12 +239,12 @@
     map.on("error", () => { /* tile hiccups are not fatal */ });
     map.on("load", () => {
       mapReady = true;
-      try { map.setTerrain({ source: "dem", exaggeration: 1.45 }); } catch { /* flat is fine */ }
+      if (!LITE) try { map.setTerrain({ source: "dem", exaggeration: 1.45 }); } catch { /* flat is fine */ }
       const empty = fc([]);
       for (const id of ["route-all", "route-done", "route-trip", "today", "pois"]) map.addSource(id, { type: "geojson", data: empty });
       map.addLayer({ id: "route-ghost", type: "line", source: "route-all", layout: { "line-cap": "round", "line-join": "round" }, paint: { "line-color": "#ffffff", "line-width": 2.2, "line-opacity": 0.7, "line-dasharray": [0.6, 2.2] } });
       map.addLayer({ id: "route-glow", type: "line", source: "route-done", layout: { "line-cap": "round", "line-join": "round" }, paint: { "line-color": "#e6a23c", "line-width": 11, "line-opacity": 0.32, "line-blur": 5 } });
-      map.addLayer({ id: "route-line", type: "line", source: "route-done", layout: { "line-cap": "round", "line-join": "round" }, paint: { "line-color": "#c5603a", "line-width": 3.6 } });
+      map.addLayer({ id: "route-line", type: "line", source: "route-done", layout: { "line-cap": "round", "line-join": "round" }, paint: { "line-color": plan.color || "#c5603a", "line-width": 3.6 } });
       map.addLayer({ id: "route-trip-line", type: "line", source: "route-trip", layout: { "line-cap": "round" }, paint: { "line-color": "#17352d", "line-width": 2.6, "line-dasharray": [1.4, 1.6], "line-opacity": 0.9 } });
       const dot = (id, source, filter, color, r) => map.addLayer({ id, type: "circle", source, filter, paint: { "circle-radius": r, "circle-color": color, "circle-stroke-color": "#fff", "circle-stroke-width": 2 } });
       const label = (id, source, filter, size) => map.addLayer({ id, type: "symbol", source, filter, layout: { "text-field": ["get", "name"], "text-font": ["Noto Sans Bold"], "text-size": size, "text-offset": [0, 1.1], "text-anchor": "top", "text-max-width": 9, "text-optional": true }, paint: { "text-color": "#10201c", "text-halo-color": "rgba(251,246,236,0.95)", "text-halo-width": 1.6 } });
@@ -250,18 +263,22 @@
         map.on("mouseleave", l, () => (map.getCanvas().style.cursor = ""));
       }
       // Airport + stays + the travelling suitcases
-      const air = pinEl("pin--air", "✈", T.airport.short);
-      air.addEventListener("click", () => openPopup([T.airport.lng, T.airport.lat], T.airport));
-      markers.air = new maplibregl.Marker({ element: air, anchor: "left", offset: [-14, 0] }).setLngLat([T.airport.lng, T.airport.lat]).addTo(map);
+      for (const [id, a] of Object.entries(T.airports || { main: T.airport })) {
+        const air = pinEl("pin--air", "✈", a.short);
+        air.addEventListener("click", () => openPopup([a.lng, a.lat], a));
+        markers.airs[id] = new maplibregl.Marker({ element: air, anchor: "left", offset: [-14, 0] }).setLngLat([a.lng, a.lat]).addTo(map);
+        markers.air = markers.air || markers.airs[id];
+      }
       for (const [id, s] of Object.entries(T.stays)) {
         const el = pinEl(s.kind === "villa" ? "pin--villa" : "", s.kind === "villa" ? "⌂" : "♥", s.short);
         el.addEventListener("click", () => openPopup([s.lng, s.lat], s));
         markers.stays[id] = new maplibregl.Marker({ element: el, anchor: "left", offset: [-14, 0] }).setLngLat([s.lng, s.lat]).addTo(map);
       }
-      const here = document.createElement("div"); here.className = "here"; here.innerHTML = "<i></i><span>Bali</span>";
-      new maplibregl.Marker({ element: here, anchor: "center" }).setLngLat([115.19, -8.41]).addTo(map);
+      const here = document.createElement("div"); here.className = "here"; here.innerHTML = `<i></i><span>${(T.here && T.here.name) || PLACE}</span>`;
+      new maplibregl.Marker({ element: here, anchor: "center" }).setLngLat(T.here ? [T.here.lng, T.here.lat] : [115.19, -8.41]).addTo(map);
       const bags = document.createElement("div"); bags.className = "bags-on-map"; bags.textContent = "🧳"; bags.classList.add("is-off");
-      markers.bags = new maplibregl.Marker({ element: bags, anchor: "bottom", offset: [0, -16] }).setLngLat([T.airport.lng, T.airport.lat]).addTo(map);
+      const start = airportFor(plan.arrive);
+      markers.bags = new maplibregl.Marker({ element: bags, anchor: "bottom", offset: [0, -16] }).setLngLat([start.lng, start.lat]).addTo(map);
       refreshMapForPlan();
       focusChapter(currentCh, plan.days[currentDay - 1]);
     });
@@ -380,7 +397,7 @@
   function tickCountdown() {
     const box = $(".count"); if (!box) return;
     const ms = Date.parse(T.startDate + "T00:00:00+08:00") - Date.now();
-    if (ms <= 0) { box.innerHTML = `<div><b>♥</b><span>You are in Bali</span></div>`; return; }
+    if (ms <= 0) { box.innerHTML = `<div><b>♥</b><span>You are in ${PLACE}</span></div>`; return; }
     const d = Math.floor(ms / 864e5), h = Math.floor(ms / 36e5) % 24, m = Math.floor(ms / 6e4) % 60;
     box.innerHTML = `<div><b>${d}</b><span>days</span></div><div><b>${h}</b><span>hours</span></div><div><b>${m}</b><span>minutes</span></div>`;
   }
@@ -402,7 +419,7 @@
 
   // ── budget ─────────────────────────────────────────────────────────────
   let currency = store.get("cur", "USD");
-  const SYM = { USD: "$", EUR: "€", IDR: "Rp " };
+  const SYM = { USD: "$", EUR: "€", IDR: "Rp ", CNY: "¥", HKD: "HK$" };
   function money(usd) {
     const v = usd * (T.fx[currency] || 1);
     if (currency === "IDR") return SYM.IDR + (Math.round(v / 1e5) / 10).toLocaleString("en", { maximumFractionDigits: 1 }) + "m";
@@ -441,7 +458,7 @@
     const ymd = (iso, add = 0) => { const d = new Date(Date.parse(iso) + add * 864e5); return d.toISOString().slice(0, 10).replace(/-/g, ""); };
     const stamp = new Date().toISOString().replace(/[-:]/g, "").slice(0, 15) + "Z";
     const ev = plan.days.map((d) => ["BEGIN:VEVENT", `UID:${T.tripSlug}-${plan.id}-${d.n}@honeymoon`, `DTSTAMP:${stamp}`, `DTSTART;VALUE=DATE:${ymd(d.date)}`, `DTEND;VALUE=DATE:${ymd(d.date, 1)}`,
-      `SUMMARY:${esc(`Bali day ${d.n} · ${d.title}`)}`, `LOCATION:${esc(d.where)}`, `DESCRIPTION:${esc(d.summary)}`, "TRANSP:TRANSPARENT", "END:VEVENT"].join("\r\n"));
+      `SUMMARY:${esc(`${PLACE} day ${d.n} · ${d.title}`)}`, `LOCATION:${esc(d.where)}`, `DESCRIPTION:${esc(d.summary)}`, "TRANSP:TRANSPARENT", "END:VEVENT"].join("\r\n"));
     const ics = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//honeymoon//atlas//EN", "CALSCALE:GREGORIAN", `X-WR-CALNAME:${esc(T.title)}`, ...ev, "END:VCALENDAR"].join("\r\n");
     const a = document.createElement("a");
     a.href = URL.createObjectURL(new Blob([ics], { type: "text/calendar" }));

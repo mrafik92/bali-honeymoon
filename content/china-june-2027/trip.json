@@ -1,0 +1,3641 @@
+{
+  "slug": "china-june-2027",
+  "title": "China, Just Married",
+  "place": "China",
+  "datesLong": "June 1 – 14, 2027 · 14 days, 13 nights",
+  "startDate": "2027-06-01",
+  "endDate": "2027-06-14",
+  "seed": 11,
+  "driveCapMinutes": 150,
+  "heroImg": "photo-1773318901379-aac92fdf5611",
+  "hero": {
+    "eyebrow": "A honeymoon atlas · June 2027",
+    "h1": [
+      "China,",
+      "just married"
+    ],
+    "lede": "Two weeks, three suitcases, one very big country. Scroll and the map follows you: imperial Beijing or riverside Shanghai first, then three nights in a room facing the karst peaks over the Li River, then the Bund or the South China Sea."
+  },
+  "here": {
+    "name": "China",
+    "lng": 108.6,
+    "lat": 33.2
+  },
+  "introCenter": [
+    112.5,
+    22.5
+  ],
+  "fx": {
+    "USD": 1,
+    "EUR": 0.927,
+    "CNY": 7.1
+  },
+  "fxNote": "Rates used: about ¥7.1 per US dollar and €0.93 per dollar (December 2026). Hotel prices are real Trip.com totals for these exact June 2027 nights, read on 15 Dec 2026.",
+  "driveNote": "Times are door to door by taxi or private car, from the hotel in each plan, worked out from the road distance with a city-traffic margin. The Hangzhou day is by bullet train. Hotel prices are Trip.com totals for the real dates; everything else is a 2026 price, so treat it as about right.",
+  "carLine": "We are 2 passengers with 3 large suitcases and 2 cabin bags, so we need a 7-seat MPV (Buick GL8 or similar) with the back row folded.",
+  "footer": {
+    "title": "新婚快乐 · Xīnhūn kuàilè",
+    "sub": "“Happy new marriage.”"
+  },
+  "text": {
+    "choose": "Both plans spend the same three nights in the room with the view over the Li River. Pick one and the map, the days and the budget follow. You can switch at any time from the top bar.",
+    "outro": "Below: every hotel and why it made the cut, the places, the halal tables, the three suitcases, the paperwork and a budget you can play with.",
+    "stays": "Every hotel here has a car to the door, a lift or ground-floor rooms, and people to carry bags. Prices are real Trip.com totals for your exact June 2027 nights, for two, taxes included, divided per night. Photos are illustrative, not of the property.",
+    "places": "The rule I held to: never two days out in a row, a rest day after every move, and nothing further than two and a half hours from the hotel. Only the Great Wall, Hangzhou and the water town come close.",
+    "socialNoun": "videos to watch first",
+    "eatTitle": "Halal and pork-free",
+    "eatNote": "Prices are per person. Every table here is halal, Muslim-run, or a place where a pork-free, alcohol-free meal is easy to order; each card says which. The big nights are where the food budget goes.",
+    "sky": "Sunrise, sunset and the moon for each evening, with the Chinese calendar. You arrive on a waning moon; it is new on 5 June, and the Dragon Boat Festival falls on 9 June, while you are in Yangshuo.",
+    "budget": "Change a hotel and the total follows. Everything is for two people. The flights from Europe are not included; the flights inside China are."
+  },
+  "airports": [
+    {
+      "id": "pek",
+      "name": "Beijing Capital International Airport (PEK)",
+      "short": "PEK",
+      "lat": 40.0799,
+      "lng": 116.6031,
+      "img": "photo-1634449498145-0cdd86e132b9",
+      "kicker": "Plan A lands here",
+      "blurb": "KLM flies here nonstop from Amsterdam. Use the e-channels if your passport qualifies, then look for the driver holding your name."
+    },
+    {
+      "id": "pvg",
+      "name": "Shanghai Pudong International Airport (PVG)",
+      "short": "PVG",
+      "lat": 31.1443,
+      "lng": 121.8083,
+      "img": "photo-1758092886075-073b8ec24860",
+      "kicker": "Plan A leaves, Plan B lands",
+      "blurb": "China Eastern and KLM fly nonstop to Amsterdam, about 12 hours. The Pudong Shangri-La is 40–60 minutes away by car."
+    },
+    {
+      "id": "syx",
+      "name": "Sanya Phoenix International Airport (SYX)",
+      "short": "SYX",
+      "lat": 18.3029,
+      "lng": 109.4122,
+      "img": "photo-1548474931-a21c23cb85c3",
+      "kicker": "Plan B leaves from here",
+      "blurb": "Nothing flies direct to Europe. China Southern goes via Guangzhou on one ticket (08:00, Amsterdam 18:55 the same day), and bags check straight through. Pick a fare that shows 2 × 23 kg each; sources disagree on which fare includes it."
+    }
+  ],
+  "calendar": {
+    "2027-06-01": {
+      "label": "Children's Day",
+      "note": "Families are out in the parks. Nothing closes."
+    },
+    "2027-06-04": {
+      "label": "A quiet day in Beijing",
+      "note": "Plan A: around 4 June, Tiananmen Square reservations have closed in past years and checkpoints appear. The day is planned well away from the square."
+    },
+    "2027-06-05": {
+      "label": "New moon",
+      "note": "New moon at 11:41 Beijing time. Dark skies over the karst from 7 to 9 June."
+    },
+    "2027-06-07": {
+      "label": "Gaokao begins",
+      "note": "The national university exam usually runs 7–8 June (2027 dates to be confirmed in January). Expect quiet zones and traffic control near schools, not much else."
+    },
+    "2027-06-09": {
+      "label": "Dragon Boat Festival",
+      "note": "Duanwu, a one-day public holiday. Eat zongzi (sticky rice in bamboo leaves; ask for the date or bean filling, not pork). In Yangshuo the lit bamboo-raft dragon may parade at Yulong Bridge that night."
+    }
+  },
+  "regions": [
+    {
+      "id": "beijing",
+      "name": "Beijing",
+      "tagline": "Palaces, hutongs and the Wall",
+      "img": "photo-1608037521277-154cd1b89191",
+      "intro": "Six hundred years of capital. You stay on Chang'an Avenue, a walk from the Forbidden City's east gate, with two big days out (the palace, then the Wall) and slow days of lakes, hutongs and courtyard tea in between.",
+      "weather": "31°C by day, 20°C at night, dry and sunny (222 hours of sun in June). Afternoon thunderstorms build on some days, so the big outings start early.",
+      "quote": {
+        "text": "不到长城非好汉 — If you have not climbed the Great Wall, you are not a true hero.",
+        "source": "Mao Zedong, 'Mount Liupan' (1935), now a proverb",
+        "url": "https://en.wikipedia.org/wiki/Liupan_Mountains"
+      },
+      "restIdeas": [
+        "Row a boat on Beihai lake",
+        "Rickshaw through the Shichahai hutongs",
+        "Friday prayer at Dongsi Mosque",
+        "Temple of Heaven at dawn"
+      ]
+    },
+    {
+      "id": "yangshuo",
+      "name": "Yangshuo",
+      "tagline": "The room with the view",
+      "img": "photo-1779437651162-f1e4d269dd63",
+      "intro": "Limestone peaks rising straight out of rice fields and two green rivers, the Li and the Yulong. This is the scenery on the 20-yuan note, and the reason for the trip: three nights in a room whose balcony faces it.",
+      "weather": "30°C by day, 24°C at night. June is the wettest month (about 18 rain days), usually as heavy afternoon showers. Mist on the peaks is part of the look; river trips can pause after a downpour, so the plan keeps a spare morning.",
+      "quote": {
+        "text": "江作青羅帶，山如碧玉篸 — The river is a green silk sash; the hills are hairpins of jade.",
+        "source": "Han Yu, Tang dynasty, c. 822",
+        "url": "https://zh.wikisource.org/wiki/送桂州嚴大夫"
+      },
+      "restIdeas": [
+        "Breakfast on the balcony at sunrise",
+        "A bamboo raft from the hotel's own pier",
+        "Impression Liu Sanjie on the river at night",
+        "Massage while the afternoon storm rolls over the peaks"
+      ]
+    },
+    {
+      "id": "shanghai",
+      "name": "Shanghai",
+      "tagline": "The Bund, the river, the lights",
+      "img": "photo-1627484986972-e544190b8abb",
+      "intro": "China's most glamorous city, seen from the best seat in town: a river-view room looking straight across the Huangpu at the Bund. Evenings are for the lights; one day goes to Hangzhou's West Lake by bullet train.",
+      "weather": "29°C by day, 22°C at night, humid. The plum rains usually start around 19 June, after you leave, though in some years (2025) they arrive early in the month.",
+      "quote": {
+        "text": "Shanghai struck me as a magical place, a self-generating fantasy that left the real world far behind.",
+        "source": "J. G. Ballard, Miracles of Life (2008)",
+        "url": "https://en.wikiquote.org/wiki/Shanghai"
+      },
+      "restIdeas": [
+        "Ferry across the river for ¥2",
+        "Tea at the Huxinting pavilion",
+        "A tuina massage side by side",
+        "Huangpu cruise at sunset"
+      ]
+    },
+    {
+      "id": "sanya",
+      "name": "Sanya",
+      "tagline": "The South China Sea",
+      "img": "photo-1781274647510-33e3fa5fe1c8",
+      "intro": "China's tropical island coast, on the same latitude as Hawaii: warm turquoise water, palms, and resorts that cost half what they would in Bali. Plan B ends here with four nights on the beach.",
+      "weather": "32°C by day, 27°C at night, sea 29–30°C, UV 12. Short afternoon storms on about half the days. The typhoon season is mainly July–October, but one hit in mid-June 2025, so keep the boat days flexible.",
+      "quote": {
+        "text": "九死南荒吾不恨，兹游奇绝冠平生 — I regret nothing of nine deaths in the far south: this journey was the most wondrous of my life.",
+        "source": "Su Dongpo, sailing home from exile on Hainan, 1100",
+        "url": "https://cn-poetry.com/su-shi-poems/crossing-strait.html"
+      },
+      "restIdeas": [
+        "Spa through the afternoon storm",
+        "Sunset at Luhuitou, the deer's hill",
+        "The CDF duty-free mall on a hot afternoon",
+        "Coconuts on Sanya Bay's palm walk"
+      ]
+    }
+  ],
+  "stays": [
+    {
+      "id": "nuo",
+      "region": "beijing",
+      "role": "pick",
+      "kind": "hotel",
+      "name": "Beijing Hotel NUO",
+      "short": "Hotel NUO",
+      "area": "33 East Chang'an Avenue, Wangfujing",
+      "lat": 39.9088,
+      "lng": 116.41024,
+      "price": [
+        235,
+        235
+      ],
+      "priceFor": "Heritage King with a balcony over Chang'an Avenue, room only",
+      "rating": "Trip.com 9.1 from 3,968 reviews",
+      "feats": [
+        "Balcony over Chang'an Avenue",
+        "Walk to the Forbidden City",
+        "Metro next door",
+        "Free cancellation to 1 June"
+      ],
+      "img": "photo-1577706881850-bf7c7d8906a5",
+      "desc": "The grand old Beijing Hotel, restored as NUO: a domed lobby, balconies on the capital's main avenue, and the Forbidden City's east side a 15-minute walk away.",
+      "why": "Everything in Beijing that matters is close: the palace, Jingshan, Wangfujing and the Dongsi Mosque. $1,409 for six nights with free cancellation.",
+      "lug": "A proper driveway on Chang'an Avenue, bell staff and big lifts. The easiest arrival in Beijing for three cases.",
+      "watch": "Some reviewers find the rooms dated and the soundproofing thin; ask for a high floor. Breakfast is extra ($27).",
+      "url": "https://us.trip.com/hotels/detail/?hotelId=419961&checkIn=2027-06-01&checkOut=2027-06-07&adult=2&children=0&crn=1&curr=USD"
+    },
+    {
+      "id": "puxuan",
+      "region": "beijing",
+      "role": "dream",
+      "kind": "hotel",
+      "name": "The PuXuan Hotel and Spa",
+      "short": "PuXuan",
+      "area": "1 Wangfujing Street, by the Forbidden City's north-east corner",
+      "lat": 39.92398,
+      "lng": 116.41029,
+      "price": [
+        433,
+        433
+      ],
+      "priceFor": "Grand Deluxe with a Forbidden City or Jingshan view",
+      "rating": "Trip.com 9.5 from 2,967 reviews",
+      "feats": [
+        "Forbidden City view",
+        "Floors 5–8",
+        "Calm, modern rooms",
+        "Free cancellation to 31 May"
+      ],
+      "img": "photo-1768137533440-25531ffc8456",
+      "desc": "The only hotel in this list where you wake up to the palace roofs. Quiet, Oriental-modern rooms high above the Wangfujing end of the moat.",
+      "why": "If one splurge goes on Beijing, this is it: the view down onto the yellow roofs at dusk. $2,599 for six nights.",
+      "lug": "No on-site parking: a reviewer describes steps and a path from the street. Ask the hotel where a van with three cases can stop.",
+      "watch": "Above your usual budget, and breakfast is $49 each extra.",
+      "url": "https://us.trip.com/hotels/detail/?hotelId=28704027&checkIn=2027-06-01&checkOut=2027-06-07&adult=2&children=0&crn=1&curr=USD"
+    },
+    {
+      "id": "manxin",
+      "region": "beijing",
+      "role": "budget",
+      "kind": "hotel",
+      "name": "Manxin Mansion Tiananmen Forbidden City",
+      "short": "Manxin Mansion",
+      "area": "Zhide North Lane, by the Forbidden City's Donghua Gate",
+      "lat": 39.91854,
+      "lng": 116.40483,
+      "price": [
+        188,
+        188
+      ],
+      "priceFor": "City-view double with a partial Forbidden City view",
+      "rating": "Trip.com 9.7 from 2,780 reviews",
+      "feats": [
+        "Partial palace view",
+        "Steps from Donghua Gate",
+        "Staff carry luggage",
+        "Free cancellation to 29 May"
+      ],
+      "img": "photo-1681690519070-9b9705419080",
+      "desc": "A small, very well reviewed hotel in a lane right by the palace's east gate.",
+      "why": "The closest you can sleep to the Forbidden City for under $200 a night.",
+      "lug": "Temporary parking outside the lane; staff help with bags. The room is 301 ft², tight for three big cases.",
+      "watch": "Small rooms and some management complaints. Far from the metro.",
+      "url": "https://us.trip.com/hotels/detail/?hotelId=129961293&checkIn=2027-06-01&checkOut=2027-06-07&adult=2&children=0&crn=1&curr=USD"
+    },
+    {
+      "id": "peninsula-bj",
+      "region": "beijing",
+      "role": "alt",
+      "kind": "hotel",
+      "name": "The Peninsula Beijing",
+      "short": "Peninsula Beijing",
+      "area": "Jinyu Hutong, Wangfujing",
+      "lat": 39.91535,
+      "lng": 116.41643,
+      "price": [
+        487,
+        487
+      ],
+      "priceFor": "Superior Suite (city view)",
+      "rating": "Trip.com 9.5 from 2,799 reviews",
+      "feats": [
+        "All-suite rooms",
+        "Walk-in closets",
+        "Valet parking",
+        "Free cancellation to 31 May"
+      ],
+      "img": "photo-1772764058009-e6cb2203d773",
+      "desc": "Classic grand hotel with suite-sized rooms and a famous breakfast, around the corner from NUO.",
+      "why": "The comfort choice if you want space more than a view.",
+      "lug": "Grand porte-cochère and valet: no bag worries at all.",
+      "watch": "Every room looks at the city, some at office buildings. $2,922 for six nights.",
+      "url": "https://us.trip.com/hotels/detail/?hotelId=374792&checkIn=2027-06-01&checkOut=2027-06-07&adult=2&children=0&crn=1&curr=USD"
+    },
+    {
+      "id": "sugar",
+      "region": "yangshuo",
+      "role": "pick",
+      "kind": "hotel",
+      "name": "Yangshuo Sugar House (Alila)",
+      "short": "Sugar House",
+      "area": "Dongling Road, on the Li River, 3.5 miles from West Street",
+      "lat": 24.78164,
+      "lng": 110.5186,
+      "price": [
+        321,
+        350
+      ],
+      "priceFor": "Sugar House Deluxe Retreat King, floors 4–5: balcony and bathtub facing the peaks across the Li River",
+      "rating": "Trip.com 9.6 from 1,808 reviews",
+      "feats": [
+        "Balcony over the Li River",
+        "Pool facing the karst peaks",
+        "Raft from the hotel pier",
+        "Breakfast and activities included"
+      ],
+      "img": "photo-1788406708449-157667b64fc2",
+      "desc": "A 1960s sugar mill turned into one of China's most admired hotels, on the bank of the Li River with the peaks lined up across the water. The top-floor rooms have the view from the bed and the bath.",
+      "why": "The scenic room you asked for. Reviewers single out 'the view from the highest floor of the main building'. $1,050 for three nights with breakfast, yoga, a photo session and the art tour.",
+      "lug": "Car to the lobby, free parking and a lift; the luggage area in the room is 'very spacious'. Airport pick-up offered.",
+      "watch": "This rate is effectively non-refundable (you can cancel only within 30 minutes of booking). Truck noise from the highway reaches some rooms: ask for the river side of the main building, floor 4 or 5.",
+      "url": "https://us.trip.com/hotels/detail/?hotelId=6865753&checkIn=2027-06-07&checkOut=2027-06-10&adult=2&children=0&crn=1&curr=USD"
+    },
+    {
+      "id": "syyf",
+      "region": "yangshuo",
+      "role": "alt",
+      "kind": "hotel",
+      "name": "SYYF Shiyuyuanfang Galley Hotel",
+      "short": "SYYF",
+      "area": "Zhudouzhai village, Ten-Mile Gallery, on the Yulong River",
+      "lat": 24.7356,
+      "lng": 110.48528,
+      "price": [
+        150,
+        259
+      ],
+      "priceFor": "270° Panoramic Suite King with Yulong River view, balcony and bathtub, floors 4–5",
+      "rating": "Trip.com 9.8 from 4,140 reviews",
+      "feats": [
+        "270° glass walls",
+        "Yulong River view",
+        "Afternoon tea in the room",
+        "Free cancellation to check-in day"
+      ],
+      "img": "photo-1563336832-316dd7cb7df6",
+      "desc": "Floor-to-ceiling glass on three sides over the quieter Yulong valley, with tea brought to the room in the afternoon.",
+      "why": "The flexible version of the scenic room: $776 for three nights with breakfast, free to cancel until noon on 7 June.",
+      "lug": "Lift, a step-free entrance, parking and airport pick-up.",
+      "watch": "A few guests say the photos oversell it; service can be uneven.",
+      "url": "https://us.trip.com/hotels/detail/?hotelId=117009174&checkIn=2027-06-07&checkOut=2027-06-10&adult=2&children=0&crn=1&curr=USD"
+    },
+    {
+      "id": "ls",
+      "region": "yangshuo",
+      "role": "alt",
+      "kind": "hotel",
+      "name": "LS Hotel (Liangsu)",
+      "short": "LS Hotel",
+      "area": "Jiwodu village on the Yulong River",
+      "lat": 24.72936,
+      "lng": 110.49782,
+      "price": [
+        188,
+        287
+      ],
+      "priceFor": "Peninsula Panorama Suite with balcony, Building 8, river view, 947 ft²",
+      "rating": "Trip.com 9.6 from 4,176 reviews",
+      "feats": [
+        "180–270° river views",
+        "Big balcony suite",
+        "Free shuttle",
+        "Free cancellation to 6 June"
+      ],
+      "img": "photo-1551650045-fc958c7b0452",
+      "desc": "A whole peninsula of glass-walled rooms on a bend of the Yulong, famous on Chinese social media for its panoramic suites.",
+      "why": "The biggest view room for the money: $862 for three nights with breakfast and afternoon tea, refundable.",
+      "lug": "Lift, parking and a shuttle; a group with 'lots of luggage' reported no trouble.",
+      "watch": "Big windows mean little privacy, and some rooms allow smoking. Service is uneven.",
+      "url": "https://us.trip.com/hotels/detail/?hotelId=67310293&checkIn=2027-06-07&checkOut=2027-06-10&adult=2&children=0&crn=1&curr=USD"
+    },
+    {
+      "id": "soooan",
+      "region": "yangshuo",
+      "role": "alt",
+      "kind": "hotel",
+      "name": "SOOOAN Hidden Luxury Resort",
+      "short": "SOOOAN",
+      "area": "Jima village, Yulong River",
+      "lat": 24.7615,
+      "lng": 110.45147,
+      "price": [
+        162,
+        252
+      ],
+      "priceFor": "Moon View room, floor 6: 180° river view with a private hot spring",
+      "rating": "Trip.com 9.9 from 839 reviews",
+      "feats": [
+        "Private hot spring",
+        "180° river view",
+        "Rooftop terrace",
+        "Free minibar"
+      ],
+      "img": "photo-1650098602264-7fcc4e5ec721",
+      "desc": "Opened in 2025: a rooftop over the Yulong, a big lawn and pool, and rooms with their own hot spring tub.",
+      "why": "The highest-rated stay in Yangshuo, and 'the view room looked exactly like the pictures'. $756 for three nights with breakfast.",
+      "lug": "Lift, parking, airport pick-up and one free transfer within 6 km.",
+      "watch": "Non-refundable rate. Families come for the deer feeding, so it can be lively.",
+      "url": "https://us.trip.com/hotels/detail/?hotelId=129929716&checkIn=2027-06-07&checkOut=2027-06-10&adult=2&children=0&crn=1&curr=USD"
+    },
+    {
+      "id": "jue",
+      "region": "yangshuo",
+      "role": "budget",
+      "kind": "hotel",
+      "name": "Guilin·Jue Hotel",
+      "short": "Jue Hotel",
+      "area": "Gongnong Bridge, Ten-Mile Gallery",
+      "lat": 24.73125,
+      "lng": 110.49172,
+      "price": [
+        143,
+        263
+      ],
+      "priceFor": "Yueye 180° Scenic Suite, Ten-Mile Gallery and Yulong River view, floor 5",
+      "rating": "Trip.com 9.8 from 2,153 reviews",
+      "feats": [
+        "180° river view suite",
+        "Sky Mirror rooftop",
+        "Free cancellation",
+        "Breakfast and tea"
+      ],
+      "img": "photo-1593132012394-05a248857b8c",
+      "desc": "A new smart hotel by Gongnong Bridge with a rooftop 'sky mirror' terrace.",
+      "why": "Saves money: $430 for three nights in a river-view suite, with breakfast and free cancellation.",
+      "lug": "Lift, step-free entrance, parking and a shuttle.",
+      "watch": "Book a room with 'river view' in its name: one guest's 'mountain view' room faced the courtyard.",
+      "url": "https://us.trip.com/hotels/detail/?hotelId=123352169&checkIn=2027-06-07&checkOut=2027-06-10&adult=2&children=0&crn=1&curr=USD"
+    },
+    {
+      "id": "kayumanis",
+      "region": "yangshuo",
+      "role": "dream",
+      "kind": "villa",
+      "name": "Kayumanis Yangshuo private villa & spa",
+      "short": "Kayumanis",
+      "area": "Fenglou village, between Big Banyan Tree and Moon Hill",
+      "lat": 24.73202,
+      "lng": 110.46869,
+      "price": [
+        386,
+        386
+      ],
+      "priceFor": "Private-pool villa with a mountain view",
+      "rating": "Trip.com 9.7 from 649 reviews",
+      "feats": [
+        "Private pool villa",
+        "Butler",
+        "Mountain view",
+        "Spa"
+      ],
+      "img": "photo-1613152184920-bc1c4ab7fd1d",
+      "desc": "Walled pool villas with a butler, under the peaks rather than on the river.",
+      "why": "The honeymoon-villa version of Yangshuo: $1,158 for three nights.",
+      "lug": "Parking is off-site; ask the butler to meet you with a buggy for the cases.",
+      "watch": "Mountain view, not river. Non-refundable rate.",
+      "url": "https://us.trip.com/hotels/detail/?hotelId=29352523&checkIn=2027-06-07&checkOut=2027-06-10&adult=2&children=0&crn=1&curr=USD"
+    },
+    {
+      "id": "pudong-sl",
+      "region": "shanghai",
+      "role": "pick",
+      "kind": "hotel",
+      "name": "Pudong Shangri-La, Shanghai",
+      "short": "Pudong Shangri-La",
+      "area": "Lujiazui riverfront, Pudong",
+      "lat": 31.23577,
+      "lng": 121.49935,
+      "price": [
+        279,
+        309
+      ],
+      "priceFor": "River Wing Deluxe Bund King: a full view across the Huangpu to the Bund",
+      "rating": "Trip.com 9.4 from 13,317 reviews",
+      "feats": [
+        "Bund view from bed",
+        "Riverside promenade",
+        "Big breakfast",
+        "Free cancellation"
+      ],
+      "img": "photo-1614221330834-9399e5631af3",
+      "desc": "A big, reliable riverfront hotel whose River Wing looks straight across the water at the whole Bund. At night the room is the light show.",
+      "why": "A second room with a view, at $279 a night for Plan A's four nights ($1,115) or $309 for Plan B's six ($1,856), both with free cancellation.",
+      "lug": "Big driveway, bell service, lifts. Pudong airport is 40–60 minutes.",
+      "watch": "Ask for the River Wing in writing: the Tower Wing rooms do not face the Bund. Facilities are ageing; breakfast is $38 each extra.",
+      "url": "https://us.trip.com/hotels/detail/?hotelId=373052&checkIn=2027-06-10&checkOut=2027-06-14&adult=2&children=0&crn=1&curr=USD"
+    },
+    {
+      "id": "indigo",
+      "region": "shanghai",
+      "role": "budget",
+      "kind": "hotel",
+      "name": "Hotel Indigo Shanghai on the Bund",
+      "short": "Indigo on the Bund",
+      "area": "Shiliupu, south end of the Bund",
+      "lat": 31.22643,
+      "lng": 121.49994,
+      "price": [
+        230,
+        239
+      ],
+      "priceFor": "Indigo River-view Queen: the Lujiazui skyline across the river, floors 8–28",
+      "rating": "Trip.com 9.2 from 4,933 reviews",
+      "feats": [
+        "Skyline view",
+        "Walk to the Bund",
+        "Next to the cruise pier",
+        "River-view breakfast"
+      ],
+      "img": "photo-1529458026081-439a0f7715b6",
+      "desc": "On the Bund side, looking at the towers instead of the old waterfront.",
+      "why": "Saves money and puts you on foot to the Bund and the Shiliupu cruise pier.",
+      "lug": "Hotel driveway on Zhongshan East 2nd Road.",
+      "watch": "The cheapest rate is non-refundable; free cancellation costs slightly more. Some dated rooms.",
+      "url": "https://us.trip.com/hotels/detail/?hotelId=346405&checkIn=2027-06-10&checkOut=2027-06-14&adult=2&children=0&crn=1&curr=USD"
+    },
+    {
+      "id": "jinmao",
+      "region": "shanghai",
+      "role": "alt",
+      "kind": "hotel",
+      "name": "Grand Hyatt Shanghai (Jin Mao Tower)",
+      "short": "Grand Hyatt",
+      "area": "Floors 58–79 of the Jin Mao Tower, Lujiazui",
+      "lat": 31.23515,
+      "lng": 121.50608,
+      "price": [
+        278,
+        278
+      ],
+      "priceFor": "Grand River-view King on floors 58–79",
+      "rating": "Trip.com 9.4 from 19,341 reviews",
+      "feats": [
+        "River view from floor 58+",
+        "Express lifts",
+        "Night views",
+        "Free cancellation to 8 June"
+      ],
+      "img": "photo-1535356795203-50b2eb73f96c",
+      "desc": "Sleep above the clouds, sometimes literally, with the river and the Bund far below.",
+      "why": "The same price as the Shangri-La, but the view is from the sky rather than the riverbank.",
+      "lug": "Porte-cochère; a bellman escorts you to the express lift to the 54th-floor lobby.",
+      "watch": "Check-in can be slow; on a low-cloud day the view disappears.",
+      "url": "https://us.trip.com/hotels/detail/?hotelId=346403&checkIn=2027-06-10&checkOut=2027-06-14&adult=2&children=0&crn=1&curr=USD"
+    },
+    {
+      "id": "banyan-bund",
+      "region": "shanghai",
+      "role": "dream",
+      "kind": "hotel",
+      "name": "Banyan Tree Shanghai On The Bund",
+      "short": "Banyan Tree Bund",
+      "area": "North Bund, Hongkou",
+      "lat": 31.24986,
+      "lng": 121.50665,
+      "price": [
+        362,
+        366
+      ],
+      "priceFor": "Deluxe Riverside King, 645 ft², with breakfast",
+      "rating": "Trip.com 9.3 from 5,215 reviews",
+      "feats": [
+        "Floor-to-ceiling river view",
+        "Spa hotel",
+        "Breakfast included",
+        "Free cancellation"
+      ],
+      "img": "photo-1698215191113-6f879dc1b538",
+      "desc": "A calm spa hotel on the North Bund with big riverside rooms.",
+      "why": "The upgrade if you want space, breakfast and a spa: $1,464 for four nights.",
+      "lug": "Hotel driveway; 645 ft² rooms swallow three cases.",
+      "watch": "Reviews mention outdated facilities and leaks.",
+      "url": "https://us.trip.com/hotels/detail/?hotelId=374910&checkIn=2027-06-10&checkOut=2027-06-14&adult=2&children=0&crn=1&curr=USD"
+    },
+    {
+      "id": "edition",
+      "region": "sanya",
+      "role": "pick",
+      "kind": "hotel",
+      "name": "The Sanya EDITION",
+      "short": "Sanya EDITION",
+      "area": "Haitang Bay",
+      "lat": 18.3642,
+      "lng": 109.74962,
+      "price": [
+        328,
+        343
+      ],
+      "priceFor": "Ocean View King with a balcony and bathtub, with breakfast",
+      "rating": "Trip.com 9.6 from 16,911 reviews",
+      "feats": [
+        "Ocean-view balcony",
+        "Soaking tub",
+        "Huge lagoon pools",
+        "Breakfast included"
+      ],
+      "img": "photo-1745864408618-18078432af21",
+      "desc": "A design-led resort of white terraces and pools on Haitang Bay, with balconies big enough for breakfast facing the sea.",
+      "why": "The beach finale and a third room with a view: $1,371 for four nights with breakfast, refundable until 11 May. Wuzhizhou Island is 10–20 minutes away and Atlantis, for the big night, is next door.",
+      "lug": "Resort driveway and bell service, lifts to every floor.",
+      "watch": "Haitang Bay has strong surf: swim in the pools, or take a taxi to calm Yalong Bay (30 minutes). Some reviews mention a slow front desk.",
+      "url": "https://us.trip.com/hotels/detail/?hotelId=6007926&checkIn=2027-06-10&checkOut=2027-06-14&adult=2&children=0&crn=1&curr=USD"
+    },
+    {
+      "id": "sheraton-yalong",
+      "region": "sanya",
+      "role": "budget",
+      "kind": "hotel",
+      "name": "Sheraton Sanya Yalong Bay Resort",
+      "short": "Sheraton Yalong Bay",
+      "area": "Yalong Bay beachfront",
+      "lat": 18.22771,
+      "lng": 109.63299,
+      "price": [
+        209,
+        209
+      ],
+      "priceFor": "Deluxe Sea-view King with balcony, breakfast and one dinner included",
+      "rating": "Trip.com 9.5 from 24,691 reviews",
+      "feats": [
+        "Calm swimming beach",
+        "Sea-view balcony",
+        "Breakfast and a dinner",
+        "Free cancellation"
+      ],
+      "img": "photo-1774686163891-3fba12a6c63a",
+      "desc": "A big, well-loved resort on Yalong Bay, Sanya's calmest swimming beach.",
+      "why": "Saves money and has the best sea for swimming: $835 for four nights with breakfast and a dinner.",
+      "lug": "Classic resort driveway, a few steps from the beach.",
+      "watch": "Ageing rooms; some 'sea view' rooms look sideways. Ask for a full sea view.",
+      "url": "https://us.trip.com/hotels/detail/?hotelId=345080&checkIn=2027-06-10&checkOut=2027-06-14&adult=2&children=0&crn=1&curr=USD"
+    },
+    {
+      "id": "banyan-sanya",
+      "region": "sanya",
+      "role": "dream",
+      "kind": "villa",
+      "name": "Banyan Tree Sanya",
+      "short": "Banyan Tree Sanya",
+      "area": "Luhuitou peninsula, Sanya Bay",
+      "lat": 18.21839,
+      "lng": 109.49772,
+      "price": [
+        409,
+        438
+      ],
+      "priceFor": "Lagoon Pool Villa with private pool, breakfast and sunset drinks",
+      "rating": "Trip.com 9.7 from 2,380 reviews",
+      "feats": [
+        "Private pool villa",
+        "Private beach",
+        "Sunsets over Sanya Bay",
+        "Free cancellation to 3 June"
+      ],
+      "img": "photo-1613977257365-aaae5a9817ff",
+      "desc": "An all-villa resort in tropical gardens on its own calm bay, facing west for the sunset.",
+      "why": "The honeymoon villa: $1,753 for four nights with breakfast and free cancellation.",
+      "lug": "Free parking and buggies; ground-floor villas, no stairs.",
+      "watch": "The villa faces the lagoon, not the sea; the sea-view pool villas are $1,164 a night.",
+      "url": "https://us.trip.com/hotels/detail/?hotelId=346772&checkIn=2027-06-10&checkOut=2027-06-14&adult=2&children=0&crn=1&curr=USD"
+    },
+    {
+      "id": "rosewood-sanya",
+      "region": "sanya",
+      "role": "alt",
+      "kind": "hotel",
+      "name": "Rosewood Sanya",
+      "short": "Rosewood",
+      "area": "Haitang Bay",
+      "lat": 18.31982,
+      "lng": 109.73174,
+      "price": [
+        343,
+        343
+      ],
+      "priceFor": "Ocean View King with balcony and bathtub",
+      "rating": "Trip.com 9.6 from 13,485 reviews",
+      "feats": [
+        "Infinity pool",
+        "Panoramic sea balcony",
+        "Butler touches",
+        "Flat walk to the beach"
+      ],
+      "img": "photo-1782329556342-b711a1e83764",
+      "desc": "Quiet luxury on Haitang Bay with an infinity pool that runs into the horizon.",
+      "why": "Same price as the EDITION, calmer in style.",
+      "lug": "Resort driveway and an easy flat walk to the beach.",
+      "watch": "No free-cancellation rate for these dates, and the breakfast may cover one person only: check before booking.",
+      "url": "https://us.trip.com/hotels/detail/?hotelId=8627044&checkIn=2027-06-10&checkOut=2027-06-14&adult=2&children=0&crn=1&curr=USD"
+    }
+  ],
+  "places": [
+    {
+      "id": "forbidden-city",
+      "region": "beijing",
+      "score": 10,
+      "name": "Forbidden City, then sunset from Jingshan",
+      "short": "Forbidden City",
+      "lat": 39.91743,
+      "lng": 116.39078,
+      "img": "photo-1768137533466-afefbea1a602",
+      "vibe": "Six centuries of red walls and gold roofs, then the view over all of it at golden hour.",
+      "desc": "Walk in through the Meridian Gate at opening and north through the great halls and the quieter side courtyards. Rest at the hotel through the heat, then cross to Jingshan Park and climb to Wanchun Pavilion for the view straight down the palace's central axis at sunset.",
+      "cost": "¥60 each, plus ¥10 each for the Treasure and Clock galleries; Jingshan ¥2",
+      "best": "Palace 08:30–12:30; Jingshan from 18:45 (sunset 19:40)",
+      "dur": "4 hours, plus an hour at sunset",
+      "tip": "The palace is closed on Mondays. At Jingshan take the gentle paved path from the East Gate and claim the north railing of the pavilion.",
+      "book": "Real-name tickets with your passport on the official Palace Museum site or WeChat mini-program, released at 20:00 seven days ahead; they can sell out in minutes. Trip.com resells them from about $24",
+      "maps": "Forbidden City Meridian Gate Beijing",
+      "drive": {
+        "nuo": [
+          6,
+          10
+        ]
+      }
+    },
+    {
+      "id": "mutianyu",
+      "region": "beijing",
+      "score": 9,
+      "name": "The Great Wall at Mutianyu",
+      "short": "Mutianyu",
+      "lat": 40.43442,
+      "lng": 116.56346,
+      "img": "photo-1571822325911-c01620a65e86",
+      "vibe": "Watchtowers marching over forested ridges, a chairlift up and a toboggan down.",
+      "desc": "The best section for a couple: restored, green and photogenic, with 22 watchtowers on 2.25 km and an easy way up and down. Be at the gate when it opens, ride the chairlift, walk east to towers 20–23 where it empties out, and toboggan down before the afternoon storms.",
+      "cost": "Entry ¥40, shuttle ¥15, chairlift-up and toboggan-down ¥140 each; Trip.com private car with tickets from $41 each",
+      "best": "On the wall at 07:30; leave the hotel 06:15",
+      "dur": "8–9 hours door to door",
+      "tip": "Chairlift and toboggan tickets use the Slide gate, cable-car tickets the North gate; they cannot be swapped. Night visits run only in July and August.",
+      "book": "Real-name tickets open 15 days ahead (bring the passport you booked with). Book the private car on Trip.com 1–3 days ahead",
+      "maps": "Mutianyu Great Wall",
+      "drive": {
+        "nuo": [
+          75,
+          110
+        ]
+      }
+    },
+    {
+      "id": "summer-palace",
+      "region": "beijing",
+      "score": 7,
+      "name": "The Summer Palace by boat",
+      "short": "Summer Palace",
+      "lat": 39.99783,
+      "lng": 116.26798,
+      "img": "photo-1776659960314-01038329100b",
+      "vibe": "The emperor's lake retreat: willows, painted corridors and a breezy boat ride.",
+      "desc": "Walk the 728 m painted Long Corridor, climb Longevity Hill, then cross Kunming Lake by ferry or in your own little boat to the Seventeen-Arch Bridge. The coolest big sight in Beijing in June.",
+      "cost": "Through ticket ¥60–80 each; ferry ¥20",
+      "best": "08:00–12:00",
+      "dur": "3–4 hours",
+      "tip": "Enter by the North Palace Gate and walk downhill all morning, ending with the boat.",
+      "book": "Real-name ticket the day before on Trip.com or the official mini-program",
+      "maps": "Summer Palace North Palace Gate Beijing",
+      "drive": {
+        "nuo": [
+          24,
+          35
+        ]
+      }
+    },
+    {
+      "id": "hutong-rickshaw",
+      "region": "beijing",
+      "score": 6,
+      "name": "Shichahai hutongs by rickshaw, then Houhai at dusk",
+      "short": "Shichahai",
+      "lat": 39.93761,
+      "lng": 116.38718,
+      "img": "photo-1630468713741-e1fc85d0abbe",
+      "vibe": "Old Beijing alleys, a courtyard home and lantern-lit lakes.",
+      "desc": "A licensed rickshaw puller takes you through the lanes around Qianhai and Houhai, past Prince Gong's Mansion, Yinding Bridge and the Drum Tower, with a courtyard tea stop. Then walk the lakeshore as the lights come on.",
+      "cost": "About ¥100–200 for the ride; Trip.com packages with a courtyard visit cost more",
+      "best": "16:30 to sunset",
+      "dur": "2.5–3.5 hours",
+      "tip": "Use a licensed package or stand: pullers who approach you at Yinding Bridge quote one price and charge another.",
+      "book": "Book the Trip.com package 1–2 days ahead",
+      "maps": "Yinding Bridge Shichahai Beijing",
+      "gentle": true,
+      "drive": {
+        "nuo": [
+          9,
+          14
+        ]
+      }
+    },
+    {
+      "id": "beihai",
+      "region": "beijing",
+      "score": 6,
+      "name": "Beihai Park: a rowboat around the White Dagoba",
+      "short": "Beihai Park",
+      "lat": 39.9264,
+      "lng": 116.38246,
+      "img": "photo-1661951440818-83a009fa3249",
+      "vibe": "An imperial lake garden. Row under willows and the first lotus.",
+      "desc": "A Liao-to-Qing imperial garden just north-west of the palace, ringed by pavilions and the Nine-Dragon Screen. Renting a little boat for an hour in the late afternoon is the most romantic low-effort thing in Beijing.",
+      "cost": "¥10–20 each; boats extra",
+      "best": "16:00–18:30",
+      "dur": "1.5–2.5 hours",
+      "tip": "Leave by the North Gate and you are on Qianhai for dinner or the hutongs.",
+      "book": "At the gate with your passport",
+      "maps": "Beihai Park South Gate Beijing",
+      "gentle": true,
+      "drive": {
+        "nuo": [
+          9,
+          13
+        ]
+      }
+    },
+    {
+      "id": "temple-of-heaven",
+      "region": "beijing",
+      "score": 6,
+      "name": "Temple of Heaven at dawn",
+      "short": "Temple of Heaven",
+      "lat": 39.88225,
+      "lng": 116.40662,
+      "img": "photo-1584872589930-e99fe5bf4408",
+      "vibe": "Tai chi, fan dancers and the blue-roofed Hall of Prayer in soft early light.",
+      "desc": "The park opens at 06:00 and fills with locals doing tai chi, singing and playing cards under the cypresses. Walk until the halls open at 08:00, see the Hall of Prayer for Good Harvests before the groups, then go back to bed.",
+      "cost": "¥34 each combined ticket",
+      "best": "06:00–09:00",
+      "dur": "2–3 hours",
+      "tip": "Enter by the East Gate, where the morning crowd gathers.",
+      "book": "Real-name ticket the day before on the official mini-program or Trip.com",
+      "maps": "Temple of Heaven East Gate Beijing",
+      "gentle": true,
+      "drive": {
+        "nuo": [
+          7,
+          12
+        ]
+      }
+    },
+    {
+      "id": "dongsi-mosque",
+      "region": "beijing",
+      "score": 5,
+      "name": "Friday prayer at Dongsi Mosque",
+      "short": "Dongsi Mosque",
+      "lat": 39.92188,
+      "lng": 116.41076,
+      "img": "photo-1764866915273-ea87cf57526d",
+      "vibe": "A Ming-era mosque in Chinese temple style, ten minutes from the hotel.",
+      "desc": "One of Beijing's oldest mosques (founded 1447), with a prayer hall under a Chinese tiled roof. Friday prayer is in Chinese and Arabic, one block from Dongsi metro. Niujie Mosque, the city's oldest, is closed for restoration, but the halal snack shops on Ox Street outside are open.",
+      "cost": "Free",
+      "best": "Friday, Jumu'ah around 13:00 (ask the mosque for the khutbah time)",
+      "dur": "1–2 hours",
+      "tip": "Dress modestly; women should bring a scarf. Ask the gatekeeper before visiting outside prayer times.",
+      "book": "No booking",
+      "maps": "Dongsi Mosque Beijing",
+      "gentle": true,
+      "drive": {
+        "nuo": [
+          4,
+          7
+        ]
+      }
+    },
+    {
+      "id": "li-river-xingping",
+      "region": "yangshuo",
+      "score": 10,
+      "name": "The Li River at Xingping: raft, the 20-yuan view and the old town",
+      "short": "Xingping",
+      "lat": 24.91909,
+      "lng": 110.52155,
+      "img": "photo-1759268911811-d43d545bcece",
+      "vibe": "The most famous river scenery in China, and lunch in a riverside old town.",
+      "desc": "Take a raft from Xingping's Chaobanshan pier up to Nine Horses Fresco Hill and back, past the reflection printed on the back of the 20-yuan note. Then walk to the 20-yuan photo spot and wander Xingping's stone lanes.",
+      "cost": "Raft ¥140 each, and a couple pays 60% for the two empty seats; car for the day about $70–100",
+      "best": "On the water before 09:00",
+      "dur": "Full day, back by mid-afternoon",
+      "tip": "Li River 'bamboo' rafts are electric pontoons. Buy only on the official 漓江水上游览平台 WeChat mini-program or at the pier, and carry your physical passport.",
+      "book": "Book 3–5 days ahead. In flood season piers can close after heavy rain; if they do, swap with the Yulong raft",
+      "maps": "Xingping Li River",
+      "drive": {
+        "sugar": [
+          45,
+          60
+        ]
+      }
+    },
+    {
+      "id": "yulong-raft",
+      "region": "yangshuo",
+      "score": 8,
+      "name": "Yulong River bamboo raft, Jinlong Bridge to Jiuxian",
+      "short": "Yulong raft",
+      "lat": 24.81886,
+      "lng": 110.38875,
+      "img": "photo-1565335020574-97793209ef94",
+      "vibe": "Two of you on a hand-poled bamboo raft, sliding over little weirs between rice fields and peaks.",
+      "desc": "The Yulong is the small, quiet river: no motors, every raft poled by hand, two seats per raft. The long run from Jinlong Bridge to Jiuxian takes about 90 minutes over nine weirs and passes the Ming-era Yulong Bridge.",
+      "cost": "About ¥320 per two-seat raft",
+      "best": "First rafts around 08:00, or late afternoon",
+      "dur": "Half a day with transfers",
+      "tip": "Book by the Chinese names of both piers (金龙桥 to 旧县) and ask the hotel to arrange the car at the end pier.",
+      "book": "Tickets open the evening before at about 20:00 and sell out in minutes; otherwise queue at the pier window at 07:30. Suspended after heavy rain",
+      "maps": "Jinlong Bridge Yulong River Yangshuo",
+      "drive": {
+        "sugar": [
+          27,
+          39
+        ]
+      }
+    },
+    {
+      "id": "impression",
+      "region": "yangshuo",
+      "score": 6,
+      "name": "Impression Liu Sanjie on the Li River",
+      "short": "Impression Liu Sanjie",
+      "lat": 24.76816,
+      "lng": 110.50203,
+      "img": "photo-1771878891185-e4d70eec511b",
+      "vibe": "Zhang Yimou's show on the water, with twelve floodlit peaks as the stage set.",
+      "desc": "Hundreds of fishermen-performers, lights on the peaks and Zhuang folk songs, 70–90 minutes on the river itself. It is five minutes from Sugar House.",
+      "cost": "From ¥268 (B2) to ¥628 (A2 covered seats); Trip.com from $36",
+      "best": "19:30 show",
+      "dur": "1.5 hours",
+      "tip": "In June pay for the covered A2 Presidential seats so a shower cannot spoil it.",
+      "book": "Book 3–5 days ahead for the covered seats",
+      "maps": "Impression Liu Sanjie Yangshuo",
+      "gentle": true,
+      "drive": {
+        "sugar": [
+          11,
+          17
+        ]
+      }
+    },
+    {
+      "id": "dragon-parade",
+      "region": "yangshuo",
+      "score": 6,
+      "name": "Golden Dragon Parade at Yulong Bridge (festival night)",
+      "short": "Dragon Parade",
+      "lat": 24.8121,
+      "lng": 110.39394,
+      "img": "photo-1767583755845-4e92644f6684",
+      "vibe": "A glowing dragon of lit bamboo rafts snakes under a Ming bridge, with drums and fireworks.",
+      "desc": "Dozens of rafts lashed nose to tail form a dragon that cruises the Yulong at night, a listed folk tradition that ran special Dragon Boat Festival shows in 2025. On 9 June 2027 it is likely but not confirmed.",
+      "cost": "Free from the riverbank; ¥108 bridge seats; ¥358 for two to ride alongside",
+      "best": "From about 19:20",
+      "dur": "1 hour",
+      "tip": "Leave a few minutes before the end: the taxi queue afterwards can take 30 minutes or more.",
+      "book": "Check the June 2027 schedule two weeks out; seats sold out days ahead in 2025",
+      "maps": "Yulong Bridge Yangshuo",
+      "gentle": true,
+      "drive": {
+        "sugar": [
+          28,
+          40
+        ]
+      }
+    },
+    {
+      "id": "xianggong",
+      "region": "yangshuo",
+      "score": 5,
+      "name": "Xianggong Hill sunrise",
+      "short": "Xianggong Hill",
+      "lat": 24.92583,
+      "lng": 110.47904,
+      "img": "photo-1742604623517-860562cc46ac",
+      "vibe": "Dawn mist in a horseshoe bend of the Li River, the classic Guilin photograph.",
+      "desc": "A 15-minute climb to platforms above the river bend near Xingping. Pairs with the Xingping day if the forecast shows breaks in the cloud.",
+      "cost": "¥60 each, plus a driver",
+      "best": "Sunrise about 05:50; leave 04:30",
+      "dur": "3–4 hours",
+      "tip": "Decide the night before from the forecast. Misty mornings can be the best ones.",
+      "book": "Ticket at the gate; book a driver the day before",
+      "maps": "Xianggong Hill Xingping",
+      "gentle": true,
+      "drive": {
+        "sugar": [
+          50,
+          70
+        ]
+      }
+    },
+    {
+      "id": "ebike",
+      "region": "yangshuo",
+      "score": 5,
+      "name": "E-bike the Ten-Mile Gallery to Moon Hill",
+      "short": "Moon Hill",
+      "lat": 24.72455,
+      "lng": 110.4724,
+      "img": "photo-1477756346836-1f5564b9de71",
+      "vibe": "A lazy loop through villages and paddies to a hill with a hole through it.",
+      "desc": "Flat village lanes along the Yulong to Gongnong Bridge, then the Ten-Mile Gallery road to Moon Hill, whose arch frames the valley.",
+      "cost": "E-bike ¥60–100 a day; Moon Hill ¥15–20",
+      "best": "Early morning or after 16:00",
+      "dur": "3–5 hours",
+      "tip": "Skip the 800-step climb if the steps are wet: the arch photographs well from the road.",
+      "book": "Walk-in rental; check Moon Hill is open",
+      "maps": "Moon Hill Yangshuo",
+      "gentle": true,
+      "drive": {
+        "sugar": [
+          19,
+          27
+        ]
+      }
+    },
+    {
+      "id": "hangzhou",
+      "region": "shanghai",
+      "score": 9,
+      "name": "Hangzhou day: West Lake by boat, the Su Causeway and Dragon Well tea",
+      "short": "Hangzhou",
+      "lat": 30.24392,
+      "lng": 120.13407,
+      "img": "photo-1782585209731-1f7eb422e734",
+      "vibe": "Willows, arched bridges and misty hills: the most painted lake in China, 50 minutes away by bullet train.",
+      "desc": "Bullet train from Hongqiao to Hangzhou East, then a boat across West Lake to the island of Three Pools Mirroring the Moon, a walk along the Su Causeway between lotus ponds, a halal lunch at Dongyishun near Hefang Street, and an afternoon tasting Dragon Well tea in the terraced village of Meijiawu.",
+      "cost": "First class return about ¥240 each; boat ¥55–90; tea tasting about $11 on Trip.com",
+      "best": "Train around 08:00, back around 17:30",
+      "dur": "A full day, 2–2.5 hours door to door each way",
+      "tip": "Do the lake and one more thing, not three. Lingyin Temple is now free but needs a passport time slot booked 7 days ahead.",
+      "book": "Trains on Trip.com, open about 15 days ahead; weekend trains sell out",
+      "maps": "West Lake Hangzhou",
+      "icon": "🚄",
+      "mode": "train",
+      "route": [
+        [
+          120.2126,
+          30.2906
+        ],
+        [
+          120.13407,
+          30.24392
+        ]
+      ],
+      "drive": {
+        "pudong-sl": [
+          120,
+          165
+        ]
+      }
+    },
+    {
+      "id": "wuzhen",
+      "region": "shanghai",
+      "score": 8,
+      "name": "Wuzhen West by night",
+      "short": "Wuzhen",
+      "lat": 30.75697,
+      "lng": 120.47913,
+      "img": "photo-1719639905634-3542e1e2ec07",
+      "vibe": "The most cinematic water town in China: lantern-lit canals and stone bridges.",
+      "desc": "Xizha is the restored half of Wuzhen: canals, arched bridges, dye workshops and waterside inns, at its best after dark when the eaves light up and reflect in the water.",
+      "cost": "Ticket ¥150 each, boat ¥60; Trip.com 12-hour private car from $169",
+      "best": "Leave 12:30, stay until after dark",
+      "dur": "10–12 hours",
+      "tip": "Start the car clock at lunchtime so you spend the hot afternoon on the road and the cool lit evening in town. Buy boat rides only at the official window.",
+      "book": "Book the car several days ahead on Trip.com",
+      "maps": "Wuzhen Xizha",
+      "drive": {
+        "pudong-sl": [
+          120,
+          165
+        ]
+      }
+    },
+    {
+      "id": "zhujiajiao",
+      "region": "shanghai",
+      "score": 7,
+      "name": "Zhujiajiao water town",
+      "short": "Zhujiajiao",
+      "lat": 31.11278,
+      "lng": 121.05028,
+      "img": "photo-1755560319293-498faea159b8",
+      "vibe": "Shanghai's own canal town: stone bridges, rowing boats and lived-in lanes.",
+      "desc": "The closest water town, free to enter, centred on the five-arched Fangsheng Bridge. Hire a whole boat for two from the official pier.",
+      "cost": "Free; boat ¥120–150",
+      "best": "Weekday 08:30, or late afternoon into the lanterns",
+      "dur": "4–5 hours",
+      "tip": "Metro Line 17 to Zhujiajiao, or a car.",
+      "book": "No booking needed",
+      "maps": "Zhujiajiao Fangsheng Bridge",
+      "drive": {
+        "pudong-sl": [
+          50,
+          70
+        ]
+      }
+    },
+    {
+      "id": "huangpu-cruise",
+      "region": "shanghai",
+      "score": 6,
+      "name": "Huangpu cruise at sunset",
+      "short": "Huangpu cruise",
+      "lat": 31.22936,
+      "lng": 121.49407,
+      "img": "photo-1668252983508-939de9d13d26",
+      "vibe": "Daylight to neon in 45 minutes, from the open top deck.",
+      "desc": "The Bund-to-Lujiazui loop from Shiliupu pier, timed so you go out in golden light and come back in the full illuminations.",
+      "cost": "¥120–150; Trip.com from $17",
+      "best": "Board 18:30–19:00 (sunset about 18:55)",
+      "dur": "1 hour, plus 30 minutes early",
+      "tip": "Pay the ¥30–50 extra for the open upper deck.",
+      "book": "Book a day or two ahead",
+      "maps": "Shiliupu Wharf Shanghai",
+      "gentle": true,
+      "drive": {
+        "pudong-sl": [
+          10,
+          16
+        ]
+      }
+    },
+    {
+      "id": "bund-night",
+      "region": "shanghai",
+      "score": 6,
+      "name": "The Bund after dark",
+      "short": "The Bund",
+      "lat": 31.24108,
+      "lng": 121.48458,
+      "img": "photo-1769969899087-45e5b5f05c9b",
+      "vibe": "The riverside promenade under the lights, from Shiliupu to Waibaidu Bridge.",
+      "desc": "Take the ¥2 ferry across from Lujiazui and walk the promenade north while Pudong glows across the water. The Fairmont Peace Hotel's Old Jazz Band plays 1930s standards nightly; the bar serves mocktails.",
+      "cost": "Free; ferry ¥2",
+      "best": "19:00–21:30, while the lights are on",
+      "dur": "2–3 hours",
+      "tip": "Waibaidu Bridge at the north end is the best photo spot looking back at both banks.",
+      "book": "None",
+      "maps": "Waibaidu Bridge Shanghai",
+      "gentle": true,
+      "drive": {
+        "pudong-sl": [
+          11,
+          17
+        ]
+      }
+    },
+    {
+      "id": "yu-garden",
+      "region": "shanghai",
+      "score": 6,
+      "name": "Xiaotaoyuan Mosque, then Yu Garden by lantern light",
+      "short": "Yu Garden",
+      "lat": 31.22893,
+      "lng": 121.48798,
+      "img": "photo-1764777447121-b80eee46f829",
+      "vibe": "Friday prayer in the Old City, tea on the zigzag bridge, then a Ming garden lit after dark.",
+      "desc": "Xiaotaoyuan, Shanghai's main mosque, is a ten-minute walk from Yu Garden. After prayer and a halal lunch nearby, take tea at the Huxinting pavilion and join the garden's evening tour with light shows in the rockeries and halls.",
+      "cost": "Night tour ¥150–218; teahouse package about $28 on Trip.com",
+      "best": "Prayer around 13:00; tea 17:00; night tour from 18:30",
+      "dur": "Afternoon into evening",
+      "tip": "The night tour runs Tue, Wed, Fri, Sat and Sun only.",
+      "book": "Night-tour slots on the 'Shanghai Yuyuan' WeChat account, a few days ahead",
+      "maps": "Yu Garden South Gate Shanghai",
+      "gentle": true,
+      "drive": {
+        "pudong-sl": [
+          10,
+          15
+        ]
+      }
+    },
+    {
+      "id": "concession-walk",
+      "region": "shanghai",
+      "score": 6,
+      "name": "Former French Concession walk",
+      "short": "French Concession",
+      "lat": 31.20626,
+      "lng": 121.43373,
+      "img": "photo-1756737399017-8a8492bba3cb",
+      "vibe": "Plane-tree avenues, Art Deco villas and long coffee stops.",
+      "desc": "From the wedge-shaped Wukang Mansion along Wukang Road and Anfu Road, then a taxi to Fuxing Park.",
+      "cost": "Free; coffee",
+      "best": "Before 11:00",
+      "dur": "2–3 hours",
+      "tip": "Walk Wukang and Anfu, then take a taxi: the full route is 4 km in June humidity.",
+      "book": "None",
+      "maps": "Wukang Mansion Shanghai",
+      "gentle": true,
+      "drive": {
+        "pudong-sl": [
+          15,
+          23
+        ]
+      }
+    },
+    {
+      "id": "massage",
+      "region": "shanghai",
+      "score": 5,
+      "name": "Tuina massage side by side",
+      "short": "Tuina massage",
+      "lat": 31.23768,
+      "lng": 121.4753,
+      "img": "photo-1765153743332-949b8d623d92",
+      "vibe": "An hour of Chinese massage and tea after walking in the heat.",
+      "desc": "Professional meridian massage with English service near East Nanjing Road. Ask for a two-bed room.",
+      "cost": "About $31 each on Trip.com",
+      "best": "Mid-afternoon",
+      "dur": "1–1.5 hours",
+      "tip": "Say 'qīng yìdiǎn' (lighter, please) if it gets too firm.",
+      "book": "Book on Trip.com the day before",
+      "maps": "East Nanjing Road Shanghai",
+      "gentle": true,
+      "drive": {
+        "pudong-sl": [
+          10,
+          15
+        ]
+      }
+    },
+    {
+      "id": "shanghai-tower",
+      "region": "shanghai",
+      "score": 5,
+      "name": "Shanghai Tower at sunset",
+      "short": "Shanghai Tower",
+      "lat": 31.2355,
+      "lng": 121.501,
+      "img": "photo-1474181487882-5abf3f0ba6c2",
+      "vibe": "The city from 546 m as the river turns gold.",
+      "desc": "China's highest observation deck, on floor 118, a five-minute walk from the hotel.",
+      "cost": "¥180–199; Trip.com from $25",
+      "best": "18:00 slot",
+      "dur": "1–1.5 hours",
+      "tip": "Check the cloud forecast that morning; if the top is in cloud, skip it.",
+      "book": "Book 1–2 days ahead",
+      "maps": "Shanghai Tower",
+      "gentle": true,
+      "drive": {
+        "pudong-sl": [
+          4,
+          6
+        ]
+      }
+    },
+    {
+      "id": "wuzhizhou",
+      "region": "sanya",
+      "score": 9,
+      "name": "Wuzhizhou Island: snorkel or a first dive",
+      "short": "Wuzhizhou Island",
+      "lat": 18.31152,
+      "lng": 109.76183,
+      "img": "photo-1507525428034-b723cf961d3e",
+      "vibe": "A coral island with 25–30 m visibility, the clearest water around Sanya.",
+      "desc": "A 15-minute boat from Houhai pier, ten minutes from the EDITION. Snorkel or try a guided dive in the morning while the sea is calm, then a slow lunch on the island's beach and the afternoon boat back.",
+      "cost": "Entry with the boat ¥144 each; try-dive about ¥350–650",
+      "best": "On a boat by 08:30",
+      "dur": "6–8 hours",
+      "tip": "The last boat back leaves at 17:30. Boats stop in rough seas, so check that morning.",
+      "book": "Entry on the day; book the dive the evening before",
+      "maps": "Wuzhizhou Island Sanya",
+      "drive": {
+        "edition": [
+          17,
+          25
+        ]
+      }
+    },
+    {
+      "id": "nanshan",
+      "region": "sanya",
+      "score": 7,
+      "name": "Nanshan's sea Guanyin, then Tianya Haijiao",
+      "short": "Nanshan",
+      "lat": 18.29233,
+      "lng": 109.20858,
+      "img": "photo-1720029028667-6b5a027970f0",
+      "vibe": "A 108 m white goddess standing in the sea, then the rocks called the Ends of the Earth.",
+      "desc": "The Nanshan park ends at the three-faced Guanyin of the South Sea, out on a causeway over the water. On the way back, stop at Tianya Haijiao, the granite boulders where couples promise to love each other until the sky ends and the sea runs dry.",
+      "cost": "Nanshan ¥108 + ¥30 park bus; Tianya Haijiao free with a booked slot",
+      "best": "At the 08:00 opening",
+      "dur": "A full day, 2–2.5 hours of driving",
+      "tip": "Cover shoulders and knees in the temple halls; the causeway has no shade at midday.",
+      "book": "Passport tickets on the day; Tianya slot on WeChat the day before",
+      "maps": "Nanshan Cultural Tourism Zone Sanya",
+      "drive": {
+        "edition": [
+          65,
+          90
+        ]
+      }
+    },
+    {
+      "id": "forest-park",
+      "region": "sanya",
+      "score": 7,
+      "name": "Yalong Bay Tropical Paradise Forest Park",
+      "short": "Forest Park",
+      "lat": 18.25306,
+      "lng": 109.63962,
+      "img": "photo-1600623305065-140c9031f631",
+      "vibe": "A jungle ridge, a swaying rope bridge and the whole sweep of Yalong Bay below.",
+      "desc": "The forest above Yalong Bay where the romantic comedy If You Are the One II was filmed. A shuttle climbs through the rainforest to the suspension bridge and lookouts.",
+      "cost": "¥158 with the shuttle",
+      "best": "08:00–11:30",
+      "dur": "2.5–3.5 hours",
+      "tip": "Take the first shuttle to the top and walk down.",
+      "book": "On the day",
+      "maps": "Yalong Bay Tropical Paradise Forest Park",
+      "drive": {
+        "edition": [
+          55,
+          75
+        ]
+      }
+    },
+    {
+      "id": "yacht",
+      "region": "sanya",
+      "score": 7,
+      "name": "Private sunset yacht in Sanya Bay",
+      "short": "Sunset yacht",
+      "lat": 18.22682,
+      "lng": 109.50944,
+      "img": "photo-1622219969983-45589eae5637",
+      "vibe": "Just the two of you on deck, the sun dropping into the sea behind Phoenix Island.",
+      "desc": "Sanya Bay faces west. A private three-hour charter on an 80 ft yacht from the yacht harbour, out for the 19:17 sunset and back in to the lights.",
+      "cost": "From $209 for the whole boat on Trip.com",
+      "best": "16:30–19:45",
+      "dur": "3 hours on the water",
+      "tip": "Ask for fresh coconuts and juice instead of the usual beer and bubbly, and ask the skipper to head west towards the open bay.",
+      "book": "Book 2–4 days ahead; free cancellation until three days before. Cancelled in strong wind",
+      "maps": "Sanya Yacht Harbour",
+      "gentle": true,
+      "drive": {
+        "edition": [
+          40,
+          60
+        ]
+      }
+    },
+    {
+      "id": "luhuitou",
+      "region": "sanya",
+      "score": 6,
+      "name": "Sunset at Luhuitou, the deer's hill",
+      "short": "Luhuitou",
+      "lat": 18.22715,
+      "lng": 109.49628,
+      "img": "photo-1559494007-9f5847c49d94",
+      "vibe": "A love legend and a golden-hour view over the whole of Sanya Bay.",
+      "desc": "A Li hunter chased a deer to this cliff; she turned into a girl and they fell in love, which is why Sanya is the 'Deer City'. The view from the 275 m summit takes in the bay, Phoenix Island and the city lights.",
+      "cost": "About ¥42",
+      "best": "Up by 18:15 for the 19:17 sunset",
+      "dur": "1.5–2 hours",
+      "tip": "The sunset is on the west-facing terraces, not by the deer statue.",
+      "book": "At the gate",
+      "maps": "Luhuitou Park Sanya",
+      "gentle": true,
+      "drive": {
+        "edition": [
+          50,
+          70
+        ]
+      }
+    },
+    {
+      "id": "huixin-mosque",
+      "region": "sanya",
+      "score": 5,
+      "name": "Friday prayer in Huixin, Sanya's Muslim village",
+      "short": "Huixin village",
+      "lat": 18.2855,
+      "lng": 109.472,
+      "img": "photo-1787668400530-88eb13bd729c",
+      "vibe": "Sanya's Utsul Muslim quarter, with its mosques and beef-noodle shops.",
+      "desc": "About 9,000 Utsul Muslims live in Huixin and Huihui villages near the airport, with four to six mosques. Friday prayer at the South Mosque, then beef rice noodles nearby.",
+      "cost": "Free",
+      "best": "Friday around 13:00",
+      "dur": "2 hours",
+      "tip": "Signs no longer say 清真 (halal); ask '是回族开的吗？' (is this Hui-run?).",
+      "book": "No booking",
+      "maps": "Huixin Village Sanya",
+      "gentle": true,
+      "drive": {
+        "edition": [
+          45,
+          65
+        ]
+      }
+    },
+    {
+      "id": "binglanggu",
+      "region": "sanya",
+      "score": 5,
+      "name": "Binglanggu: Li and Miao villages",
+      "short": "Binglanggu",
+      "lat": 18.4012,
+      "lng": 109.65949,
+      "img": "photo-1758684701294-8af1d7bcddd5",
+      "vibe": "Betel-palm valleys, Li brocade looms and the last tattooed Li grandmothers.",
+      "desc": "Hainan's best introduction to its Li and Miao peoples: thatched boat-houses, UNESCO-listed brocade weaving and a museum of the Li women's facial tattoos.",
+      "cost": "¥80 + ¥35 shuttle",
+      "best": "09:00–13:00",
+      "dur": "About 4 hours",
+      "tip": "Hire a park guide: the stories are the point.",
+      "book": "On the day",
+      "maps": "Binglanggu Li and Miao Cultural Park",
+      "gentle": true,
+      "drive": {
+        "edition": [
+          35,
+          50
+        ]
+      }
+    }
+  ],
+  "eats": [
+    {
+      "id": "hongbinlou",
+      "region": "beijing",
+      "tier": "splurge",
+      "name": "Hongbinlou, Zhanlanguan Road",
+      "lat": 39.9266,
+      "lng": 116.33748,
+      "usd": "25–45",
+      "sig": "Beijing's grand halal restaurant: braised oxtail, 'sweet as honey' lamb and a whole-lamb banquet",
+      "note": "Halal-certified (清真), in Beijing since 1955. No alcohol needed or pushed. Book a private room by phone or Dianping and confirm dinner hours. Show the driver: 鸿宾楼（展览路店）",
+      "drive": {
+        "nuo": [
+          12,
+          18
+        ]
+      }
+    },
+    {
+      "id": "ziguangyuan",
+      "region": "beijing",
+      "tier": "mid",
+      "name": "Ziguangyuan, Xizhimen",
+      "lat": 39.93771,
+      "lng": 116.35819,
+      "usd": "11–15",
+      "sig": "Halal Peking duck carved at the table, with braised beef strips and yogurt",
+      "note": "Halal (清真) chain since 1912: the way to eat Peking duck halal. Walk in or take a Dianping queue number. Show the driver: 紫光园（西直门店）",
+      "drive": {
+        "nuo": [
+          13,
+          19
+        ]
+      }
+    },
+    {
+      "id": "donglaishun",
+      "region": "beijing",
+      "tier": "mid",
+      "name": "Donglaishun, Wangfujing APM 5F",
+      "lat": 39.91177,
+      "lng": 116.40565,
+      "usd": "14–18",
+      "sig": "Copper-pot lamb hotpot with hand-sliced lamb and sesame buns",
+      "note": "Halal-certified (清真) since 1903. A 10-minute walk from Hotel NUO, so it is the easy night. Walk in; queue number at peak. In Chinese: 东来顺（王府井APM总店）",
+      "drive": {
+        "nuo": [
+          4,
+          7
+        ]
+      }
+    },
+    {
+      "id": "jubaoyuan",
+      "region": "beijing",
+      "tier": "mid",
+      "name": "Jubaoyuan, Niujie",
+      "lat": 39.88536,
+      "lng": 116.3571,
+      "usd": "14–20",
+      "sig": "Hand-cut fresh lamb hotpot, the most famous in the Muslim quarter",
+      "note": "Halal (清真), started as a Niujie halal butcher. No reservations and long queues: take an online number early. English menu. Show the driver: 聚宝源（牛街总店）",
+      "drive": {
+        "nuo": [
+          11,
+          17
+        ]
+      }
+    },
+    {
+      "id": "niujie-snacks",
+      "region": "beijing",
+      "tier": "cheap",
+      "name": "Niujie (Ox Street) halal snack crawl",
+      "lat": 39.88495,
+      "lng": 116.35747,
+      "usd": "4–8",
+      "sig": "Beef-and-leek baozi at Hongji, rice cakes at Baiji, beef shaobing and royal cheese at Nailao Wei",
+      "note": "Beijing's Hui Muslim quarter: every stall is 清真. The mosque itself is closed for restoration, but the street is open.",
+      "drive": {
+        "nuo": [
+          12,
+          18
+        ]
+      }
+    },
+    {
+      "id": "hantengri",
+      "region": "beijing",
+      "tier": "mid",
+      "name": "Hantengri, Xinjiang Office",
+      "lat": 39.93207,
+      "lng": 116.327,
+      "usd": "14",
+      "sig": "Xinjiang lamb skewers, big-plate chicken and polo pilaf",
+      "note": "Halal restaurant of the Xinjiang government office in Beijing. Open 17:00–22:00; book or come early. Show the driver: 新疆驻京办 汗腾格里餐厅.",
+      "drive": {
+        "nuo": [
+          14,
+          21
+        ]
+      }
+    },
+    {
+      "id": "sugar-house",
+      "region": "yangshuo",
+      "tier": "splurge",
+      "name": "Sugar House restaurant",
+      "lat": 24.78457,
+      "lng": 110.5137,
+      "usd": "30–60",
+      "sig": "Guangxi cooking by the Li River in the old sugar mill: fresh noodles, river fish, chicken and beef",
+      "note": "Pork-free on request, not halal. Message the hotel ahead with the phrase card and ask for a pork-free, alcohol-free set menu, river fish steamed without beer.",
+      "drive": {
+        "sugar": [
+          3,
+          6
+        ]
+      }
+    },
+    {
+      "id": "alieya",
+      "region": "yangshuo",
+      "tier": "cheap",
+      "name": "Alieya North-West Halal",
+      "lat": 24.77,
+      "lng": 110.479,
+      "usd": "8–15",
+      "sig": "Hand-grabbed lamb, lamb skewers and hand-pulled noodles",
+      "note": "Halal (清真), north-west Hui cooking, by the Yangshuo Opera House. Only one recent source, so check it on Dianping or Amap first. Show the driver: 阿力叶西北手抓清真餐厅.",
+      "drive": {
+        "sugar": [
+          15,
+          22
+        ]
+      }
+    },
+    {
+      "id": "lanzhou-pantao",
+      "region": "yangshuo",
+      "tier": "cheap",
+      "name": "Halal Lanzhou noodles, Pantao Road",
+      "lat": 24.77692,
+      "lng": 110.48544,
+      "usd": "2–4",
+      "sig": "Beef lamian pulled to order",
+      "note": "Muslim-run (清真), by the old bus station near West Street. Check it is open that day. Show the driver: 清真兰州拉面.",
+      "drive": {
+        "sugar": [
+          16,
+          23
+        ]
+      }
+    },
+    {
+      "id": "baiji-guilin",
+      "region": "yangshuo",
+      "tier": "cheap",
+      "name": "Baiji Muslim Wonton, Guilin",
+      "lat": 25.27575,
+      "lng": 110.28315,
+      "usd": "3",
+      "sig": "Beef wontons and hot-and-sour rice noodles, Guilin style but halal",
+      "note": "Hui-run (清真), next to Guilin's Chongshan Road Mosque. A lunch stop on the drive from the airport, not a dinner trip. Show the driver: 桂林崇善路 白记清真馄饨.",
+      "drive": {
+        "sugar": [
+          75,
+          105
+        ]
+      }
+    },
+    {
+      "id": "tajine",
+      "region": "shanghai",
+      "tier": "splurge",
+      "name": "Tajine, on the Bund",
+      "lat": 31.23469,
+      "lng": 121.48672,
+      "usd": "35–55",
+      "sig": "Moroccan tagines, couscous and pastilla by a Bund window",
+      "note": "Listed as halal-certified, but it serves alcohol: ask to see the certificate. Call to confirm hours before booking a window table.",
+      "drive": {
+        "pudong-sl": [
+          9,
+          14
+        ]
+      }
+    },
+    {
+      "id": "efes",
+      "region": "shanghai",
+      "tier": "mid",
+      "name": "Efes Turkish, Lujiazui",
+      "lat": 31.23311,
+      "lng": 121.51341,
+      "usd": "30–40",
+      "sig": "Charcoal kebabs, pide, meze and baklava",
+      "note": "Turkish owner and chef; halal meat confirmed by the staff. Serves alcohol. Ten minutes from the hotel; book for dinner. Show the driver: 艾菲斯土耳其餐厅（陆家嘴）",
+      "drive": {
+        "pudong-sl": [
+          5,
+          9
+        ]
+      }
+    },
+    {
+      "id": "hong-chang-xing",
+      "region": "shanghai",
+      "tier": "mid",
+      "name": "Hong Chang Xing, North Guangxi Road",
+      "lat": 31.2364,
+      "lng": 121.473,
+      "usd": "15–18",
+      "sig": "Clear-broth mutton hotpot and lamb skewers, since 1891",
+      "note": "Halal-certified (清真) by the China Islamic Association. Dinner 17:00–21:00; busy at 18:00. Show the driver: 洪长兴（广西北路店）",
+      "drive": {
+        "pudong-sl": [
+          11,
+          16
+        ]
+      }
+    },
+    {
+      "id": "qing-mei-ju",
+      "region": "shanghai",
+      "tier": "cheap",
+      "name": "Qing Mei Ju, Huanghe Road",
+      "lat": 31.2375,
+      "lng": 121.4655,
+      "usd": "12–15",
+      "sig": "Hui home cooking: mutton hotpot, big mutton-and-egg dumplings, braised beef",
+      "note": "Halal (清真), by People's Square. Walk in. Show the driver: 清梅居（黄河路）",
+      "drive": {
+        "pudong-sl": [
+          11,
+          17
+        ]
+      }
+    },
+    {
+      "id": "shangri-la-dining",
+      "region": "shanghai",
+      "tier": "splurge",
+      "name": "Gui Hua Lou, Pudong Shangri-La",
+      "lat": 31.23764,
+      "lng": 121.4943,
+      "usd": "60–120",
+      "sig": "Huaiyang and Cantonese cooking in your own hotel",
+      "note": "Not halal-certified. The fallback big night: email the hotel 1–2 weeks ahead for a pork-free, alcohol-free menu with no lard or Shaoxing wine.",
+      "drive": {
+        "pudong-sl": [
+          5,
+          8
+        ]
+      }
+    },
+    {
+      "id": "onboard",
+      "region": "sanya",
+      "tier": "cheap",
+      "name": "On the plane home",
+      "lat": 18.3642,
+      "lng": 109.74962,
+      "usd": "0",
+      "sig": "Order the Muslim meal (MOML) when you book the flight",
+      "note": "",
+      "hidden": true,
+      "drive": {
+        "edition": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "onboard-sh",
+      "region": "shanghai",
+      "tier": "cheap",
+      "name": "On the plane home",
+      "lat": 31.23577,
+      "lng": 121.49935,
+      "usd": "0",
+      "sig": "Order the Muslim meal (MOML) when you book the flight",
+      "note": "",
+      "hidden": true,
+      "drive": {
+        "pudong-sl": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "early-sugar",
+      "region": "shanghai",
+      "tier": "cheap",
+      "name": "An early dinner at Sugar House",
+      "lat": 24.78457,
+      "lng": 110.5137,
+      "usd": "0",
+      "sig": "Before the 17:30 airport car; if you find a midday flight, eat at Efes in Lujiazui instead",
+      "note": "",
+      "hidden": true,
+      "drive": {
+        "pudong-sl": [
+          1210,
+          1685
+        ]
+      }
+    },
+    {
+      "id": "wuzhen-dinner",
+      "region": "shanghai",
+      "tier": "cheap",
+      "name": "Dinner in Wuzhen",
+      "lat": 30.75697,
+      "lng": 120.47913,
+      "usd": "0",
+      "sig": "Steamed fish, rice and greens at a canal-side inn, with the phrase card: no pork, no lard, no Shaoxing wine. Or pack halal snacks from Shanghai",
+      "note": "",
+      "hidden": true,
+      "drive": {
+        "pudong-sl": [
+          120,
+          165
+        ]
+      }
+    },
+    {
+      "id": "late-supper",
+      "region": "yangshuo",
+      "tier": "cheap",
+      "name": "A late supper at Sugar House",
+      "lat": 24.78457,
+      "lng": 110.5137,
+      "usd": "0",
+      "sig": "You arrive around 22:00. Ask the hotel to keep a pork-free supper or room service ready, or eat halal at Pudong before the flight",
+      "note": "",
+      "hidden": true,
+      "drive": {
+        "sugar": [
+          3,
+          6
+        ]
+      }
+    },
+    {
+      "id": "huixin-noodles",
+      "region": "sanya",
+      "tier": "cheap",
+      "name": "Li's Rice Noodles, Huixin village",
+      "lat": 18.2855,
+      "lng": 109.472,
+      "usd": "2–4",
+      "sig": "Beef rice noodles and sweet oil cakes in Sanya's Muslim quarter",
+      "note": "Likely Muslim-run (ask: 是回族开的吗？). Breakfast and lunch; by the South Mosque. Show the driver: 回新村李家米粉.",
+      "drive": {
+        "edition": [
+          45,
+          65
+        ]
+      }
+    },
+    {
+      "id": "first-market",
+      "region": "sanya",
+      "tier": "cheap",
+      "name": "First Market seafood",
+      "lat": 18.2403,
+      "lng": 109.50457,
+      "usd": "15–30",
+      "sig": "Pick your fish at the stalls and have it steamed next door: grouper, scallops, prawns",
+      "note": "Pork-free is easy, not halal-certified. Ask for 清蒸/白灼 (steamed/boiled) and 不要猪油 (no lard). Agree the price per jin first. Show the driver: 三亚第一市场.",
+      "drive": {
+        "edition": [
+          40,
+          60
+        ]
+      }
+    },
+    {
+      "id": "pizza-republica",
+      "region": "sanya",
+      "tier": "cheap",
+      "name": "Pizza Republica, Dadonghai",
+      "lat": 18.22706,
+      "lng": 109.5181,
+      "usd": "10–15",
+      "sig": "Pizza and lasagne with halal meat",
+      "note": "Described as halal (2021 source): phone first, +86 189 0750 1521.",
+      "drive": {
+        "edition": [
+          40,
+          60
+        ]
+      }
+    },
+    {
+      "id": "bu-zai-ke",
+      "region": "sanya",
+      "tier": "mid",
+      "name": "Bu Zai Ke sea-view seafood",
+      "lat": 18.223,
+      "lng": 109.5145,
+      "usd": "28–40",
+      "sig": "Sea-urchin tofu, steamed grouper, pineapple fried rice",
+      "note": "Pork-free is easy, not halal. Arrive by 18:00 for a window at sunset. Show the driver: 不仔客海鲜.",
+      "drive": {
+        "edition": [
+          45,
+          60
+        ]
+      }
+    },
+    {
+      "id": "edition-dinner",
+      "region": "sanya",
+      "tier": "mid",
+      "name": "Dinner at the EDITION",
+      "lat": 18.3642,
+      "lng": 109.74962,
+      "usd": "35–60",
+      "sig": "Seafood and grills by the pool",
+      "note": "Ask the hotel for a pork-free, alcohol-free menu when you book; a five-star kitchen can do it.",
+      "drive": {
+        "edition": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "ossiano",
+      "region": "sanya",
+      "tier": "splurge",
+      "name": "Ossiano, the underwater restaurant at Atlantis",
+      "lat": 18.35804,
+      "lng": 109.73966,
+      "usd": "250",
+      "sig": "A seafood set menu beside a floor-to-ceiling aquarium wall",
+      "note": "Pork-free on request, not halal. Book 2–3 weeks ahead on Trip.com or atlantissanya.com and ask for seafood-only, no alcohol. Ten minutes from the EDITION.",
+      "drive": {
+        "edition": [
+          10,
+          15
+        ]
+      }
+    }
+  ],
+  "scripts": {
+    "arrive-pek": {
+      "kind": "transfer",
+      "title": "Hello, Beijing",
+      "img": "photo-1750076927804-cd27491761f0",
+      "vibe": "A long flight, a short drive, and a balcony over the capital's main avenue.",
+      "flow": [
+        [
+          "After landing",
+          "Passport control, bags, then your driver's name board in arrivals. Three cases means the van you booked, not the taxi queue."
+        ],
+        [
+          "{mins}",
+          "Along the airport expressway into the city, past the Third Ring Road towers."
+        ],
+        [
+          "Check-in",
+          "Ask NUO for a high floor on the Chang'an Avenue side. Unpack fully: you are here for six nights."
+        ],
+        [
+          "Evening",
+          "A walk up Wangfujing to stretch your legs, an early dinner nearby, and bed."
+        ]
+      ],
+      "tip": "Stay awake until 21:00 local time and the jet lag is mostly gone by day three."
+    },
+    "bj-lakes": {
+      "kind": "rest",
+      "title": "Willows and rowing boats",
+      "img": "photo-1661951440818-83a009fa3249",
+      "vibe": "The first full day is for sleeping in and getting your bearings.",
+      "flow": [
+        [
+          "Late morning",
+          "Long breakfast, then a slow walk along the Forbidden City moat and the tree-lined lane of Nanchizi."
+        ],
+        [
+          "Afternoon",
+          "Back to the room through the hottest hours."
+        ],
+        [
+          "16:30",
+          "Beihai Park: cross to Jade Flower Island and take a rowing boat out under the White Dagoba."
+        ],
+        [
+          "18:30",
+          "Out of the North Gate onto Qianhai lake as the lanterns come on."
+        ]
+      ],
+      "tip": "Set up Alipay and WeChat Pay today with your cards, and do a ¥10 test payment at a shop."
+    },
+    "bj-palace": {
+      "kind": "active",
+      "title": "The Forbidden City",
+      "img": "photo-1768137533466-afefbea1a602",
+      "vibe": "Red walls and golden roofs in the morning; the whole palace at your feet at sunset.",
+      "flow": [
+        [
+          "08:00",
+          "Walk to the Meridian Gate (15 minutes) with your passports: they are your tickets."
+        ],
+        [
+          "08:30",
+          "In at opening. Through the three great halls, then the quieter eastern courtyards and the Treasure Gallery."
+        ],
+        [
+          "12:30",
+          "Out by the north gate. Lunch, then back to the hotel through the heat."
+        ],
+        [
+          "18:45",
+          "Jingshan Park, opposite the north gate. Up the gentle east path to Wanchun Pavilion."
+        ],
+        [
+          "19:40",
+          "Sunset over the palace roofs."
+        ]
+      ],
+      "tip": "Tickets are released at 20:00 seven days before (so 20:00 on Thursday 27 May for this day). Set an alarm."
+    },
+    "bj-friday": {
+      "kind": "rest",
+      "title": "Jumu'ah and the hutongs",
+      "img": "photo-1630468713741-e1fc85d0abbe",
+      "vibe": "A quiet Friday, well away from Tiananmen Square.",
+      "flow": [
+        [
+          "Morning",
+          "Lie in. Breakfast in the room."
+        ],
+        [
+          "12:30",
+          "Taxi to the Dongsi Mosque (10 minutes) for Friday prayer. Women: bring a scarf."
+        ],
+        [
+          "14:30",
+          "Back for a nap through the heat."
+        ],
+        [
+          "16:30",
+          "Rickshaw through the Shichahai hutongs with a courtyard tea stop."
+        ],
+        [
+          "19:00",
+          "Walk the Houhai lakeshore as the lights come on."
+        ]
+      ],
+      "tip": "4 June is the Tiananmen anniversary. In past years the square closed to bookings and checkpoints appeared, so this day stays north and east."
+    },
+    "bj-wall": {
+      "kind": "active",
+      "title": "The Great Wall",
+      "img": "photo-1571822325911-c01620a65e86",
+      "vibe": "The wall at opening time, before the crowds and the afternoon storms.",
+      "flow": [
+        [
+          "06:15",
+          "Private car from the hotel. Breakfast boxes from the hotel the night before."
+        ],
+        [
+          "07:30",
+          "Mutianyu opens. Shuttle up, then the chairlift to the ridge."
+        ],
+        [
+          "08:00",
+          "Walk east towards towers 20–23, where it empties out. Take the photographs you came for."
+        ],
+        [
+          "11:00",
+          "Toboggan down, before the storms build after lunch."
+        ],
+        [
+          "Afternoon",
+          "Drive back (75–110 minutes), shower and sleep."
+        ]
+      ],
+      "tip": "Each of you: 2 litres of water, a hat and shoes with grip. The steps are steep and uneven."
+    },
+    "bj-sunday": {
+      "kind": "rest",
+      "title": "Last night in Beijing",
+      "img": "photo-1584872589930-e99fe5bf4408",
+      "vibe": "A slow Sunday, then the big Beijing dinner.",
+      "flow": [
+        [
+          "06:00",
+          "Optional: the Temple of Heaven at dawn for the tai chi and fan dancers, then back to bed."
+        ],
+        [
+          "Late morning",
+          "Hand the third suitcase to the front desk for SF Express to the Shanghai hotel (see the bags section)."
+        ],
+        [
+          "Afternoon",
+          "Pool, packing, nap."
+        ],
+        [
+          "19:00",
+          "The Beijing big night."
+        ]
+      ],
+      "tip": "Ask the concierge to write the Shanghai hotel's address in Chinese on the SF form and to text you the tracking number."
+    },
+    "to-yangshuo-a": {
+      "kind": "transfer",
+      "title": "Into the karst",
+      "img": "photo-1779437651162-f1e4d269dd63",
+      "vibe": "A three-hour flight south, and the landscape changes completely.",
+      "flow": [
+        [
+          "08:30",
+          "Van to Beijing Daxing airport (60–75 minutes) with two cases."
+        ],
+        [
+          "10:40",
+          "Air China to Guilin, about three hours. Window seat on the right for the last half hour."
+        ],
+        [
+          "14:00",
+          "Guilin Liangjiang airport. The Sugar House car or your booked van."
+        ],
+        [
+          "14:15",
+          "Van south on the highway, 80–90 minutes; halfway, the peaks start."
+        ],
+        [
+          "Evening",
+          "Check in, find the balcony, watch the light go off the peaks across the Li River (sunset 19:27)."
+        ]
+      ],
+      "tip": "Book the flight with 20 kg checked each and add 10 kg prepaid if the two cases are heavy. Avoid Spring Airlines: no free bag."
+    },
+    "ys-view": {
+      "kind": "rest",
+      "title": "The room with the view",
+      "img": "photo-1788406708449-157667b64fc2",
+      "vibe": "The day you came for. Do almost nothing, facing the most beautiful view in China.",
+      "flow": [
+        [
+          "05:47",
+          "Sunrise. Open the curtains, watch the mist lift off the peaks, go back to sleep."
+        ],
+        [
+          "09:00",
+          "Breakfast by the pool, facing the river."
+        ],
+        [
+          "Midday",
+          "Yoga or tai chi (included), then the room, the bath and the balcony."
+        ],
+        [
+          "16:30",
+          "A bamboo raft from the hotel's own pier on the Li River, if the water is calm."
+        ],
+        [
+          "19:30",
+          "Optional: Impression Liu Sanjie, five minutes away, in the covered seats."
+        ]
+      ],
+      "tip": "If the morning is wet, this is the day to be in the room anyway. Showers usually come in the afternoon and leave the peaks wrapped in mist."
+    },
+    "ys-liriver": {
+      "kind": "active",
+      "title": "The Li River on festival day",
+      "img": "photo-1759268911811-d43d545bcece",
+      "vibe": "The 20-yuan view in the morning, the dragon on the water at night.",
+      "flow": [
+        [
+          "07:00",
+          "Car to Xingping (45–60 minutes)."
+        ],
+        [
+          "08:00",
+          "Raft from Chaobanshan pier to Nine Horses Fresco Hill and back, before the holiday crowds."
+        ],
+        [
+          "10:00",
+          "The 20-yuan note spot, then Xingping old town's stone lanes. Buy zongzi with a date filling."
+        ],
+        [
+          "13:00",
+          "Back to the hotel to rest."
+        ],
+        [
+          "18:30",
+          "If it runs: the Golden Dragon Parade of lit bamboo rafts at Yulong Bridge (35 minutes away) from 19:20."
+        ]
+      ],
+      "tip": "If the river is closed after heavy rain, swap: do the Yulong bamboo raft in the morning instead and keep Xingping for tomorrow morning."
+    },
+    "to-shanghai-a": {
+      "kind": "transfer",
+      "title": "To the Bund",
+      "img": "photo-1627484986972-e544190b8abb",
+      "vibe": "A last slow morning by the river, an evening flight, and Shanghai in lights.",
+      "flow": [
+        [
+          "Morning",
+          "Optional: the Yulong bamboo raft (booked at 20:00 last night), or the balcony."
+        ],
+        [
+          "14:00",
+          "Late check-out (ask when you book)."
+        ],
+        [
+          "17:30",
+          "Car to Guilin airport (80–90 minutes)."
+        ],
+        [
+          "21:10",
+          "China Eastern to Shanghai Pudong, landing 23:30."
+        ],
+        [
+          "00:30",
+          "Pudong Shangri-La. Your third suitcase is waiting at the desk."
+        ]
+      ],
+      "tip": "Look on Trip.com first for a midday Guilin → Shanghai Hongqiao flight; the late Pudong one is the fallback."
+    },
+    "sh-friday-a": {
+      "kind": "rest",
+      "title": "Jumu'ah and lanterns",
+      "img": "photo-1764777447121-b80eee46f829",
+      "vibe": "A late start after a late night, then the Old City.",
+      "flow": [
+        [
+          "Morning",
+          "Sleep. Breakfast with the Bund outside the window."
+        ],
+        [
+          "12:15",
+          "Taxi to Xiaotaoyuan Mosque in the Old City (20 minutes) for Friday prayer, then a halal lunch nearby."
+        ],
+        [
+          "17:00",
+          "Tea at the Huxinting pavilion on the zigzag bridge."
+        ],
+        [
+          "18:30",
+          "Yu Garden's evening lantern tour."
+        ],
+        [
+          "21:00",
+          "Walk the Bund back to the ¥2 ferry."
+        ]
+      ],
+      "tip": "Book the Yu Garden night-tour slot a few days ahead on the 'Shanghai Yuyuan' WeChat account."
+    },
+    "sh-hangzhou": {
+      "kind": "active",
+      "title": "West Lake",
+      "img": "photo-1782585209731-1f7eb422e734",
+      "vibe": "A day trip into the classical China of poems and painted scrolls.",
+      "flow": [
+        [
+          "07:10",
+          "Taxi to Hongqiao station (35–45 minutes) with passports."
+        ],
+        [
+          "08:00",
+          "Bullet train, first class, 50 minutes to Hangzhou East. Metro or taxi to the lake."
+        ],
+        [
+          "10:00",
+          "Boat across West Lake to the Three Pools Mirroring the Moon, then walk the Su Causeway."
+        ],
+        [
+          "13:00",
+          "Halal lunch at Dongyishun (东伊顺) on Gaoyin Street, ten minutes by taxi from the lake: lamb skewers and paomo soup."
+        ],
+        [
+          "15:00",
+          "Dragon Well tea in the terraces of Meijiawu."
+        ],
+        [
+          "17:30",
+          "Train back. Dinner in Shanghai."
+        ]
+      ],
+      "tip": "Book both trains together on Trip.com 15 days ahead. If it drizzles, go anyway: Su Shi wrote that West Lake is lovely in sun or rain."
+    },
+    "sh-sunday": {
+      "kind": "rest",
+      "title": "Plane trees and the river at night",
+      "img": "photo-1668252983508-939de9d13d26",
+      "vibe": "The last day in Shanghai is slow until the evening.",
+      "flow": [
+        [
+          "10:00",
+          "The French Concession: Wukang Mansion, Wukang Road and Anfu Road, coffee on the way."
+        ],
+        [
+          "14:00",
+          "Tuina massage side by side near East Nanjing Road."
+        ],
+        [
+          "16:00",
+          "Back to the room. Pack."
+        ],
+        [
+          "18:30",
+          "Huangpu cruise from Shiliupu, out in golden light and back in the illuminations."
+        ],
+        [
+          "20:00",
+          "The Shanghai big night."
+        ]
+      ],
+      "tip": "Pay the small extra for the cruise's open upper deck."
+    },
+    "depart-pvg": {
+      "kind": "transfer",
+      "title": "Until next time",
+      "img": "photo-1639598003276-8a70fcaaad6c",
+      "vibe": "One more breakfast facing the Bund.",
+      "flow": [
+        [
+          "Morning",
+          "Breakfast, the river, a last walk on the promenade."
+        ],
+        [
+          "12:00",
+          "Check out; bags to the bell desk."
+        ],
+        [
+          "3.5 hours before the flight",
+          "Van to Pudong airport ({mins})."
+        ]
+      ],
+      "tip": "Tell me your flight time and I will set this day around it."
+    },
+    "arrive-pvg": {
+      "kind": "transfer",
+      "title": "Hello, Shanghai",
+      "img": "photo-1614221330834-9399e5631af3",
+      "vibe": "Land, check in, and draw the curtains back on the Bund.",
+      "flow": [
+        [
+          "After landing",
+          "Passport control, bags, then your driver's name board in arrivals."
+        ],
+        [
+          "{mins}",
+          "Into Pudong. The towers of Lujiazui appear first."
+        ],
+        [
+          "Check-in",
+          "River Wing, Bund side: confirm it at the desk. Unpack fully; you are here for six nights."
+        ],
+        [
+          "Evening",
+          "Dinner nearby and an early night, with the Bund lit up outside the window."
+        ]
+      ],
+      "tip": "Stay awake until 21:00 local time and the jet lag is mostly gone by day three."
+    },
+    "sh-first": {
+      "kind": "rest",
+      "title": "The Bund after dark",
+      "img": "photo-1769969899087-45e5b5f05c9b",
+      "vibe": "Sleep in, then the city's most romantic walk.",
+      "flow": [
+        [
+          "Late morning",
+          "Breakfast and the riverside promenade below the hotel."
+        ],
+        [
+          "Afternoon",
+          "Room, pool, nap. Set up Alipay and WeChat Pay and make a ¥10 test payment."
+        ],
+        [
+          "18:30",
+          "The ¥2 ferry across to the Bund."
+        ],
+        [
+          "19:00",
+          "Walk the promenade from Shiliupu north to Waibaidu Bridge as Pudong lights up."
+        ],
+        [
+          "21:30",
+          "The Old Jazz Band at the Peace Hotel (mocktails on the menu), or straight back across the river."
+        ]
+      ],
+      "tip": "Waibaidu Bridge at the north end is the best photo spot, looking back at both banks."
+    },
+    "sh-friday-b": {
+      "kind": "rest",
+      "title": "Jumu'ah and lanterns",
+      "img": "photo-1764777447121-b80eee46f829",
+      "vibe": "The Old City, from the mosque to the Ming garden.",
+      "flow": [
+        [
+          "Morning",
+          "French Concession walk: Wukang Mansion, Wukang Road, Anfu Road."
+        ],
+        [
+          "12:15",
+          "Taxi to Xiaotaoyuan Mosque for Friday prayer, then a halal lunch nearby."
+        ],
+        [
+          "15:00",
+          "Back to the room through the heat."
+        ],
+        [
+          "17:00",
+          "Tea at the Huxinting pavilion on the zigzag bridge."
+        ],
+        [
+          "18:30",
+          "Yu Garden's evening lantern tour."
+        ]
+      ],
+      "tip": "Book the Yu Garden night-tour slot a few days ahead on the 'Shanghai Yuyuan' WeChat account."
+    },
+    "sh-wuzhen": {
+      "kind": "active",
+      "title": "A water town by lantern light",
+      "img": "photo-1719639905634-3542e1e2ec07",
+      "vibe": "Canals, stone bridges and reflections, best after dark.",
+      "flow": [
+        [
+          "12:30",
+          "Private car from the hotel (12 hours, booked on Trip.com)."
+        ],
+        [
+          "15:00",
+          "Wuzhen West: the lanes, the dye workshops, a boat on the canals."
+        ],
+        [
+          "19:00",
+          "The lights come on. A simple dinner by the water: show the phrase card for no pork, lard or wine."
+        ],
+        [
+          "21:00",
+          "Last boat, then the drive back (2–2.5 hours)."
+        ]
+      ],
+      "tip": "Want it easier? Swap for Zhujiajiao, an hour away and free to enter."
+    },
+    "sh-sunday-b": {
+      "kind": "rest",
+      "title": "Last night in Shanghai",
+      "img": "photo-1668252983508-939de9d13d26",
+      "vibe": "A slow Sunday, then the river at night.",
+      "flow": [
+        [
+          "Late morning",
+          "Hand the third suitcase to the front desk for SF Express to the Sanya hotel (see the bags section)."
+        ],
+        [
+          "14:00",
+          "Tuina massage side by side near East Nanjing Road."
+        ],
+        [
+          "18:30",
+          "Huangpu cruise from Shiliupu, out in golden light and back in the illuminations."
+        ],
+        [
+          "20:00",
+          "The Shanghai big night."
+        ]
+      ],
+      "tip": "SF Express to Hainan takes about three days, so it should be waiting in Sanya when you arrive on Thursday."
+    },
+    "to-yangshuo-b": {
+      "kind": "transfer",
+      "title": "Into the karst",
+      "img": "photo-1779437651162-f1e4d269dd63",
+      "vibe": "Fly south in the evening and wake up to the view.",
+      "flow": [
+        [
+          "Daytime",
+          "Slow morning, late check-out, Shanghai Tower or the museum if it rains."
+        ],
+        [
+          "15:30",
+          "Van to Pudong airport (40–60 minutes) with two cases."
+        ],
+        [
+          "18:00",
+          "Air China to Guilin, about 2.5 hours."
+        ],
+        [
+          "20:30",
+          "Guilin airport. The Sugar House car or your booked van, 80–90 minutes."
+        ],
+        [
+          "22:00",
+          "Check in. The view arrives with the dawn tomorrow."
+        ]
+      ],
+      "tip": "The 06:45 Shanghai Airlines flight gets you there by lunchtime, but it means leaving the hotel at 04:30."
+    },
+    "to-sanya": {
+      "kind": "transfer",
+      "title": "To the sea",
+      "img": "photo-1781274647510-33e3fa5fe1c8",
+      "vibe": "A last morning facing the peaks, then 90 minutes south to the tropics.",
+      "flow": [
+        [
+          "Morning",
+          "Optional: the Yulong bamboo raft (booked at 20:00 last night), or the balcony."
+        ],
+        [
+          "13:30",
+          "Car to Guilin airport (80–90 minutes) with two cases."
+        ],
+        [
+          "17:05",
+          "Sichuan Airlines to Sanya, landing 18:35."
+        ],
+        [
+          "18:45",
+          "Van along the coast to Haitang Bay, 45–55 minutes."
+        ],
+        [
+          "Evening",
+          "Check in. The third case is waiting. Dinner at the resort, then the sound of the sea."
+        ]
+      ],
+      "tip": "The route flies about six days a week: check 10 June is on the schedule before booking anything else around it. The fallback is Air Guilin at 20:10."
+    },
+    "sy-friday": {
+      "kind": "rest",
+      "title": "Jumu'ah and a sunset at sea",
+      "img": "photo-1622219969983-45589eae5637",
+      "vibe": "The pool in the morning, the mosque at noon, the sea at sunset.",
+      "flow": [
+        [
+          "Morning",
+          "Breakfast on the balcony, then the pool."
+        ],
+        [
+          "12:00",
+          "Taxi to Huixin village (45–60 minutes) for Friday prayer at the South Mosque, then beef rice noodles nearby."
+        ],
+        [
+          "14:30",
+          "Rest in a café in Sanya Bay through the storm hours."
+        ],
+        [
+          "16:30",
+          "Private yacht from the harbour, out west for the 19:17 sunset."
+        ],
+        [
+          "20:00",
+          "Back to Haitang Bay."
+        ]
+      ],
+      "tip": "Ask the yacht operator for coconuts and juice instead of the usual alcohol, and confirm the slot the day before: it is cancelled in strong wind."
+    },
+    "sy-island": {
+      "kind": "active",
+      "title": "The clearest water in China",
+      "img": "photo-1507525428034-b723cf961d3e",
+      "vibe": "A coral island ten minutes from the hotel.",
+      "flow": [
+        [
+          "08:00",
+          "Taxi to Houhai pier (17–25 minutes)."
+        ],
+        [
+          "08:30",
+          "Boat to Wuzhizhou Island (15 minutes)."
+        ],
+        [
+          "09:00",
+          "Snorkel, or a first guided dive, while the sea is calm."
+        ],
+        [
+          "12:30",
+          "Lunch on the island, then the beach."
+        ],
+        [
+          "15:30",
+          "Boat back before the storms; pool and nap."
+        ]
+      ],
+      "tip": "Reef-safe sunscreen and a rash vest: the UV index is 12 in June."
+    },
+    "sy-sunday": {
+      "kind": "rest",
+      "title": "The last night by the sea",
+      "img": "photo-1745864408618-18078432af21",
+      "vibe": "Nothing until the evening, then dinner beside an aquarium wall.",
+      "flow": [
+        [
+          "Morning",
+          "Pool, sea, breakfast on the balcony."
+        ],
+        [
+          "13:00",
+          "A long spa treatment through the hottest hours."
+        ],
+        [
+          "16:00",
+          "Optional: the CDF duty-free mall, five minutes away (bring passports and flight details)."
+        ],
+        [
+          "19:00",
+          "The Sanya big night."
+        ]
+      ],
+      "tip": "Weigh the cases tonight: the flight home allows 23 kg per bag."
+    },
+    "depart-syx": {
+      "kind": "transfer",
+      "title": "Until next time",
+      "img": "photo-1559494007-9f5847c49d94",
+      "vibe": "An early start, home the same evening.",
+      "flow": [
+        [
+          "05:30",
+          "Van to Sanya airport ({mins}). Ask the hotel for breakfast boxes."
+        ],
+        [
+          "08:00",
+          "China Southern to Guangzhou."
+        ],
+        [
+          "13:25",
+          "Guangzhou to Amsterdam, landing 18:55 the same day. The bags go straight through."
+        ]
+      ],
+      "tip": "These are 2026 timetables. Tell me your flight and I will set this day around it."
+    }
+  },
+  "plans": [
+    {
+      "id": "classic",
+      "label": "A · Palaces and peaks",
+      "short": "Palaces & peaks",
+      "tagline": "Beijing, Yangshuo, Shanghai",
+      "blurb": "The China of the postcards: six nights in Beijing for the Forbidden City and the Great Wall, three nights in the room facing the karst peaks over the Li River, then four nights looking at the Bund.",
+      "facts": [
+        [
+          "3",
+          "hotels"
+        ],
+        [
+          "2",
+          "flights in China"
+        ],
+        [
+          "4",
+          "days out"
+        ],
+        [
+          "3",
+          "big dinners"
+        ]
+      ],
+      "arrive": "pek",
+      "depart": "pvg",
+      "legs": [
+        {
+          "region": "beijing",
+          "stay": "nuo",
+          "days": 6,
+          "nights": 6
+        },
+        {
+          "region": "yangshuo",
+          "stay": "sugar",
+          "days": 3,
+          "nights": 3
+        },
+        {
+          "region": "shanghai",
+          "stay": "pudong-sl",
+          "days": 5,
+          "nights": 4
+        }
+      ],
+      "pins": [
+        {
+          "n": 1,
+          "dinnerId": "donglaishun"
+        },
+        {
+          "n": 2,
+          "dinnerId": "niujie-snacks"
+        },
+        {
+          "n": 3,
+          "activityId": "forbidden-city",
+          "dinnerId": "ziguangyuan"
+        },
+        {
+          "n": 4,
+          "dinnerId": "jubaoyuan"
+        },
+        {
+          "n": 5,
+          "activityId": "mutianyu",
+          "dinnerId": "hantengri"
+        },
+        {
+          "n": 6,
+          "dinnerId": "hongbinlou"
+        },
+        {
+          "n": 7,
+          "dinnerId": "alieya"
+        },
+        {
+          "n": 8,
+          "dinnerId": "sugar-house"
+        },
+        {
+          "n": 9,
+          "activityId": "li-river-xingping",
+          "dinnerId": "lanzhou-pantao"
+        },
+        {
+          "n": 10,
+          "dinnerId": "early-sugar"
+        },
+        {
+          "n": 11,
+          "dinnerId": "qing-mei-ju"
+        },
+        {
+          "n": 12,
+          "activityId": "hangzhou",
+          "dinnerId": "hong-chang-xing"
+        },
+        {
+          "n": 13,
+          "dinnerId": "tajine"
+        },
+        {
+          "n": 14,
+          "dinnerId": "onboard-sh"
+        }
+      ],
+      "script": {
+        "1": "arrive-pek",
+        "2": "bj-lakes",
+        "3": "bj-palace",
+        "4": "bj-friday",
+        "5": "bj-wall",
+        "6": "bj-sunday",
+        "7": "to-yangshuo-a",
+        "8": "ys-view",
+        "9": "ys-liriver",
+        "10": "to-shanghai-a",
+        "11": "sh-friday-a",
+        "12": "sh-hangzhou",
+        "13": "sh-sunday",
+        "14": "depart-pvg"
+      },
+      "vars": {},
+      "transfers": {
+        "1": {
+          "mode": "car",
+          "time": "after landing",
+          "mins": "40–70 min",
+          "km": 28,
+          "stops": [],
+          "price": "about $45–65 for a 7-seat van",
+          "how": "Pre-booked 7-seat van",
+          "message": [
+            "Book on Trip.com → Airport transfers (or ask the hotel), Tuesday 1 June 2027:",
+            "From: Beijing Capital Airport (PEK), arrivals",
+            "To: Beijing Hotel NUO, 33 East Chang'an Avenue",
+            "2 passengers, three large suitcases and 2 cabin bags: choose a 7-seat MPV (Buick GL8 or similar).",
+            "Flight: your KLM flight (add the flight number so the driver tracks delays).",
+            "",
+            "For the driver (Chinese):",
+            "您好！我们是两位乘客，带三个大行李箱和两个登机箱，需要一辆7座商务车（如别克GL8）。",
+            "从 北京首都国际机场 到 北京饭店诺金（东长安街33号）。谢谢！"
+          ]
+        },
+        "7": {
+          "mode": "flight",
+          "time": "08:30",
+          "mins": "about 7 hours door to door",
+          "km": 1845,
+          "stops": [
+            {
+              "id": "pkx",
+              "name": "Beijing Daxing (PKX)",
+              "lat": 39.5098,
+              "lng": 116.4105,
+              "note": "flight"
+            },
+            {
+              "id": "kwl",
+              "name": "Guilin Liangjiang (KWL)",
+              "lat": 25.2181,
+              "lng": 110.0391,
+              "note": "flight"
+            }
+          ],
+          "price": "flight about $170–200 for two (2026 fares), van about $50–85",
+          "how": "Air China Daxing → Guilin, then a 7-seat van",
+          "bags": "Only two cases fly today: the third went to Shanghai by SF Express yesterday. Two cases fit the 20 kg each you get on domestic flights; add 10 kg prepaid if they are heavy.",
+          "messageLabel": "Booking notes for this day",
+          "copyLabel": "Copy the notes",
+          "message": [
+            "Trip.com flight: Beijing Daxing (PKX) → Guilin (KWL), Monday 7 June 2027.",
+            "Air China leaves PKX at 10:40, 11:40 or 12:00 (2026 timetable); China Southern at 08:30.",
+            "Choose a fare that shows 20 kg checked baggage each. Not Spring Airlines (no free bag).",
+            "",
+            "Book on Trip.com → Airport transfers (or ask the hotel), Monday 7 June 2027:",
+            "From: Guilin Liangjiang Airport (KWL), arrivals",
+            "To: Yangshuo Sugar House, Dongling Road",
+            "2 passengers, two large suitcases and 2 cabin bags: choose a 7-seat MPV (Buick GL8 or similar).",
+            "Flight: your Air China flight (add the flight number so the driver tracks delays).",
+            "",
+            "For the driver (Chinese):",
+            "您好！我们是两位乘客，带两个大行李箱和两个登机箱，需要一辆7座商务车（如别克GL8）。",
+            "从 桂林两江国际机场 到 阳朔糖舍酒店。谢谢！"
+          ]
+        },
+        "10": {
+          "mode": "flight",
+          "time": "17:30",
+          "mins": "about 7 hours door to door",
+          "km": 1405,
+          "stops": [
+            {
+              "id": "kwl",
+              "name": "Guilin Liangjiang (KWL)",
+              "lat": 25.2181,
+              "lng": 110.0391,
+              "note": "flight"
+            },
+            {
+              "id": "pvg-stop",
+              "name": "Shanghai Pudong (PVG)",
+              "lat": 31.1443,
+              "lng": 121.8083,
+              "note": "flight"
+            }
+          ],
+          "price": "flight about $130–160 for two (2026 fares), vans about $110",
+          "how": "China Eastern Guilin → Pudong, vans at both ends",
+          "bags": "Two cases again; the third is waiting at the Shanghai hotel.",
+          "messageLabel": "Booking notes for this day",
+          "copyLabel": "Copy the notes",
+          "message": [
+            "Trip.com flight: Guilin (KWL) → Shanghai, Thursday 10 June 2027.",
+            "First look for a midday flight to Hongqiao (SHA). Fallback: China Eastern 21:10 → Pudong (PVG) 23:30.",
+            "Fare with 20 kg checked baggage each.",
+            "",
+            "Car to Guilin airport: ask Sugar House to book its car for 17:30.",
+            "",
+            "Book on Trip.com → Airport transfers (or ask the hotel), Thursday 10 June 2027 (late evening):",
+            "From: Shanghai Pudong Airport (PVG), arrivals",
+            "To: Pudong Shangri-La, River Wing",
+            "2 passengers, two large suitcases and 2 cabin bags: choose a 7-seat MPV (Buick GL8 or similar).",
+            "Flight: your China Eastern flight (add the flight number so the driver tracks delays).",
+            "",
+            "For the driver (Chinese):",
+            "您好！我们是两位乘客，带两个大行李箱和两个登机箱，需要一辆7座商务车（如别克GL8）。",
+            "从 上海浦东国际机场 到 浦东香格里拉大酒店（富城路33号）。谢谢！"
+          ]
+        },
+        "14": {
+          "mode": "car",
+          "time": "3.5 hours before the flight",
+          "mins": "40–60 min",
+          "km": 40,
+          "stops": [],
+          "price": "about $45–60 for a 7-seat van",
+          "how": "Hotel car or a 7-seat van",
+          "message": [
+            "Book on Trip.com → Airport transfers (or ask the hotel), Monday 14 June 2027:",
+            "From: Pudong Shangri-La",
+            "To: Shanghai Pudong Airport (PVG), departures",
+            "2 passengers, three large suitcases and 2 cabin bags: choose a 7-seat MPV (Buick GL8 or similar).",
+            "",
+            "For the driver (Chinese):",
+            "您好！我们是两位乘客，带三个大行李箱和两个登机箱，需要一辆7座商务车（如别克GL8）。",
+            "从 浦东香格里拉大酒店 到 上海浦东国际机场 出发。谢谢！"
+          ]
+        }
+      },
+      "splurgeCount": 3
+    },
+    {
+      "id": "coast",
+      "label": "B · River and sea",
+      "short": "River & sea",
+      "tagline": "Shanghai, Yangshuo, Sanya",
+      "blurb": "Easier and warmer: six nights facing the Bund, with Hangzhou and a water town as day trips, three nights in the room over the Li River, then four nights on the South China Sea.",
+      "facts": [
+        [
+          "3",
+          "hotels"
+        ],
+        [
+          "2",
+          "flights in China"
+        ],
+        [
+          "4",
+          "days out"
+        ],
+        [
+          "3",
+          "big dinners"
+        ]
+      ],
+      "arrive": "pvg",
+      "depart": "syx",
+      "legs": [
+        {
+          "region": "shanghai",
+          "stay": "pudong-sl",
+          "days": 6,
+          "nights": 6
+        },
+        {
+          "region": "yangshuo",
+          "stay": "sugar",
+          "days": 3,
+          "nights": 3
+        },
+        {
+          "region": "sanya",
+          "stay": "edition",
+          "days": 5,
+          "nights": 4
+        }
+      ],
+      "pins": [
+        {
+          "n": 1,
+          "dinnerId": "efes"
+        },
+        {
+          "n": 2,
+          "dinnerId": "hong-chang-xing"
+        },
+        {
+          "n": 3,
+          "activityId": "hangzhou",
+          "dinnerId": "qing-mei-ju"
+        },
+        {
+          "n": 4,
+          "dinnerId": "efes"
+        },
+        {
+          "n": 5,
+          "activityId": "wuzhen",
+          "dinnerId": "wuzhen-dinner"
+        },
+        {
+          "n": 6,
+          "dinnerId": "tajine"
+        },
+        {
+          "n": 7,
+          "dinnerId": "late-supper"
+        },
+        {
+          "n": 8,
+          "dinnerId": "sugar-house"
+        },
+        {
+          "n": 9,
+          "activityId": "li-river-xingping",
+          "dinnerId": "alieya"
+        },
+        {
+          "n": 10,
+          "dinnerId": "edition-dinner"
+        },
+        {
+          "n": 11,
+          "dinnerId": "bu-zai-ke"
+        },
+        {
+          "n": 12,
+          "activityId": "wuzhizhou",
+          "dinnerId": "first-market"
+        },
+        {
+          "n": 13,
+          "dinnerId": "ossiano"
+        },
+        {
+          "n": 14,
+          "dinnerId": "onboard"
+        }
+      ],
+      "script": {
+        "1": "arrive-pvg",
+        "2": "sh-first",
+        "3": "sh-hangzhou",
+        "4": "sh-friday-b",
+        "5": "sh-wuzhen",
+        "6": "sh-sunday-b",
+        "7": "to-yangshuo-b",
+        "8": "ys-view",
+        "9": "ys-liriver",
+        "10": "to-sanya",
+        "11": "sy-friday",
+        "12": "sy-island",
+        "13": "sy-sunday",
+        "14": "depart-syx"
+      },
+      "vars": {},
+      "transfers": {
+        "1": {
+          "mode": "car",
+          "time": "after landing",
+          "mins": "40–60 min",
+          "km": 40,
+          "stops": [],
+          "price": "about $45–60 for a 7-seat van",
+          "how": "Pre-booked 7-seat van",
+          "message": [
+            "Book on Trip.com → Airport transfers (or ask the hotel), Tuesday 1 June 2027:",
+            "From: Shanghai Pudong Airport (PVG), arrivals",
+            "To: Pudong Shangri-La, River Wing",
+            "2 passengers, three large suitcases and 2 cabin bags: choose a 7-seat MPV (Buick GL8 or similar).",
+            "Flight: your flight (add the flight number so the driver tracks delays).",
+            "",
+            "For the driver (Chinese):",
+            "您好！我们是两位乘客，带三个大行李箱和两个登机箱，需要一辆7座商务车（如别克GL8）。",
+            "从 上海浦东国际机场 到 浦东香格里拉大酒店（富城路33号）。谢谢！"
+          ]
+        },
+        "7": {
+          "mode": "flight",
+          "time": "15:30",
+          "mins": "about 6.5 hours door to door",
+          "km": 1405,
+          "stops": [
+            {
+              "id": "pvg-stop",
+              "name": "Shanghai Pudong (PVG)",
+              "lat": 31.1443,
+              "lng": 121.8083,
+              "note": "flight"
+            },
+            {
+              "id": "kwl",
+              "name": "Guilin Liangjiang (KWL)",
+              "lat": 25.2181,
+              "lng": 110.0391,
+              "note": "flight"
+            }
+          ],
+          "price": "flight about $145–165 for two (2026 fares), vans about $110",
+          "how": "Air China Pudong → Guilin, vans at both ends",
+          "bags": "Only two cases fly today: the third went to Sanya by SF Express yesterday. Two cases fit the 20 kg each you get on domestic flights.",
+          "messageLabel": "Booking notes for this day",
+          "copyLabel": "Copy the notes",
+          "message": [
+            "Trip.com flight: Shanghai Pudong (PVG) → Guilin (KWL), Monday 7 June 2027.",
+            "Air China 18:00 (2026 timetable), or Shanghai Airlines 06:45 to arrive for lunch. China Eastern's 21:50 lands after midnight: avoid.",
+            "Fare with 20 kg checked baggage each.",
+            "",
+            "Book on Trip.com → Airport transfers (or ask the hotel), Monday 7 June 2027 (about 20:30):",
+            "From: Guilin Liangjiang Airport (KWL), arrivals",
+            "To: Yangshuo Sugar House, Dongling Road",
+            "2 passengers, two large suitcases and 2 cabin bags: choose a 7-seat MPV (Buick GL8 or similar).",
+            "Flight: your Air China flight (add the flight number so the driver tracks delays).",
+            "",
+            "For the driver (Chinese):",
+            "您好！我们是两位乘客，带两个大行李箱和两个登机箱，需要一辆7座商务车（如别克GL8）。",
+            "从 桂林两江国际机场 到 阳朔糖舍酒店。谢谢！"
+          ]
+        },
+        "10": {
+          "mode": "flight",
+          "time": "13:30",
+          "mins": "about 6.5 hours door to door",
+          "km": 955,
+          "stops": [
+            {
+              "id": "kwl",
+              "name": "Guilin Liangjiang (KWL)",
+              "lat": 25.2181,
+              "lng": 110.0391,
+              "note": "flight"
+            },
+            {
+              "id": "syx-stop",
+              "name": "Sanya Phoenix (SYX)",
+              "lat": 18.3029,
+              "lng": 109.4122,
+              "note": "flight"
+            }
+          ],
+          "price": "flight about $350 for two (2026 fares) plus prepaid kilos, van from $67",
+          "how": "Sichuan Airlines Guilin → Sanya, then a 7-seat van",
+          "bags": "Two cases fly; the third is waiting in Sanya. On this route buy any extra kilos when you book: at the counter it costs 1.5% of the full fare per kg.",
+          "messageLabel": "Booking notes for this day",
+          "copyLabel": "Copy the notes",
+          "message": [
+            "Trip.com flight: Guilin (KWL) → Sanya (SYX), Thursday 10 June 2027.",
+            "Sichuan Airlines 3U6322, 17:05 → 18:35 (2026 timetable, about six days a week). Fallback: Air Guilin GT1101, 20:10 → 21:50 (its cheapest fares carry 10 kg or no bag).",
+            "Fare with 20 kg checked baggage each.",
+            "",
+            "Book on Trip.com → Airport transfers (or ask the hotel), Thursday 10 June 2027 (about 18:45):",
+            "From: Sanya Phoenix Airport (SYX), arrivals",
+            "To: The Sanya EDITION, Haitang Bay",
+            "2 passengers, two large suitcases and 2 cabin bags: choose a 7-seat MPV (Buick GL8 or similar).",
+            "Flight: Sichuan Airlines 3U6322 (add the flight number so the driver tracks delays).",
+            "",
+            "For the driver (Chinese):",
+            "您好！我们是两位乘客，带两个大行李箱和两个登机箱，需要一辆7座商务车（如别克GL8）。",
+            "从 三亚凤凰国际机场 到 三亚海棠湾艾迪逊酒店。谢谢！"
+          ]
+        },
+        "14": {
+          "mode": "car",
+          "time": "05:30",
+          "mins": "45–55 min",
+          "km": 50,
+          "stops": [],
+          "price": "from $67 for a 7-seat van",
+          "how": "7-seat van",
+          "message": [
+            "Book on Trip.com → Airport transfers (or ask the hotel), Monday 14 June 2027, 05:30:",
+            "From: The Sanya EDITION, Haitang Bay",
+            "To: Sanya Phoenix Airport (SYX), departures",
+            "2 passengers, three large suitcases and 2 cabin bags: choose a 7-seat MPV (Buick GL8 or similar).",
+            "",
+            "For the driver (Chinese):",
+            "您好！我们是两位乘客，带三个大行李箱和两个登机箱，需要一辆7座商务车（如别克GL8）。",
+            "从 三亚海棠湾艾迪逊酒店 到 三亚凤凰国际机场 出发。谢谢！"
+          ]
+        }
+      },
+      "splurgeCount": 3
+    }
+  ],
+  "bags": {
+    "intro": "Three large suitcases shape this trip more than anything else. Flights inside China give each of you 20 kg in total, not per bag, and high-speed trains limit bag sizes. So the plan has no train with luggage, only two flights inside China, and one trick that keeps those flights cheap.",
+    "rules": [
+      [
+        "The flights in China",
+        "Economy on Air China, China Eastern, China Southern and Sichuan Airlines allows 20 kg each, all bags together. Two cases fit; three cases (about 60–69 kg) would be 20–29 kg over at 1.5% of the full fare per kg. Buy extra kilos when you book on Trip.com, and avoid Spring Airlines, which includes no checked bag."
+      ],
+      [
+        "The flights home",
+        "On KLM, China Eastern and Air China economy from Europe, each of you gets one 23 kg bag, so buy the third bag when you book (cheaper online). Plan B's China Southern fare home via Guangzhou may include two bags each: pick a fare that shows 2 × 23 kg."
+      ],
+      [
+        "The cars",
+        "Always a 7-seat MPV, in China usually a Buick GL8, booked on Trip.com 'Airport transfers' or through the hotel. An ordinary taxi takes one big case; DiDi's six-seaters take two. Every day with a move has a message ready to copy, in English and Chinese."
+      ],
+      [
+        "The trains",
+        "No train in either plan carries your luggage: the Hangzhou day trip is with day bags only. (This is also why Plan B goes to Sanya: the Guilin–Hong Kong train allows bags of at most 130 cm length + width + height.)"
+      ]
+    ],
+    "list": [
+      {
+        "id": "hers1",
+        "who": "Hers · bag 1",
+        "title": "The everyday bag",
+        "items": [
+          [
+            "Light, breathable dresses and trousers",
+            "31°C in Beijing, humid in Shanghai and Yangshuo"
+          ],
+          [
+            "Modest outfit and a scarf",
+            "For the Dongsi, Xiaotaoyuan and Huixin mosques and the temple halls"
+          ],
+          [
+            "Walking shoes with grip",
+            "The Great Wall steps and wet karst paths"
+          ],
+          [
+            "Swimwear ×3 and a rash vest",
+            "For the pools and Sanya's UV index of 12"
+          ],
+          [
+            "Reef-safe sunscreen SPF 50, a hat",
+            ""
+          ]
+        ]
+      },
+      {
+        "id": "hers2",
+        "who": "Hers · bag 2 · goes by SF Express",
+        "title": "The evenings bag",
+        "items": [
+          [
+            "Two outfits for the big nights",
+            "Smart casual is enough everywhere"
+          ],
+          [
+            "A light cardigan or wrap",
+            "Strong air conditioning in restaurants and on planes"
+          ],
+          [
+            "Spare shoes",
+            ""
+          ],
+          [
+            "Gifts or souvenirs space",
+            "Tea from Hangzhou, silk from Shanghai"
+          ],
+          [
+            "Nothing you need between the two cities",
+            "It leaves one hotel the day before you do"
+          ]
+        ]
+      },
+      {
+        "id": "his",
+        "who": "His · bag",
+        "title": "The practical bag",
+        "items": [
+          [
+            "Linen shirts and light trousers",
+            ""
+          ],
+          [
+            "A compact umbrella each and a rain shell",
+            "June is the wettest month in Yangshuo"
+          ],
+          [
+            "Plug adapter (type A/I) ×2",
+            "Chinese sockets take flat two-pin and angled three-pin plugs"
+          ],
+          [
+            "A power bank with the 3C mark",
+            "Chinese domestic flights refuse power banks without it"
+          ],
+          [
+            "Passports in a dry bag",
+            "Every ticket in China is in your passport name: palace, Wall, rafts, trains"
+          ]
+        ]
+      }
+    ],
+    "cube": "The third suitcase does not fly inside China. On the last morning in the first city, the front desk books SF Express (顺丰) to collect it and deliver it to your next-but-one hotel: Beijing → Shanghai in Plan A, Shanghai → Sanya in Plan B. Expect about ¥150–200 ($21–28) for a 25–30 kg case and 2–3 days in transit (an estimate: get a quote with the real weight). Pack it with what you won't need in Yangshuo."
+  },
+  "ready": {
+    "checklist": [
+      {
+        "when": "Now",
+        "items": [
+          [
+            "passports",
+            "Check both passports are valid until at least December 2027",
+            "EU passports enter visa-free for up to 30 days (extended to 31 Dec 2028). Any other passport needs a tourist (L) visa from the Chinese Visa Application Service Centre in The Hague"
+          ],
+          [
+            "flights",
+            "Book the long-haul as an open jaw on Trip.com 'Multi-city'",
+            "Plan A: Amsterdam → Beijing, Shanghai → Amsterdam. Plan B: Amsterdam → Shanghai, Sanya → Amsterdam. Add the third bag at booking"
+          ],
+          [
+            "view-room",
+            "Book the room with the view at Sugar House",
+            "Floors 4–5 of the main building, river side. Its rate is non-refundable; SYYF and LS Hotel are the refundable alternatives"
+          ],
+          [
+            "hotels",
+            "Book the other hotels on free-cancellation rates",
+            "Ask for the River Wing at the Pudong Shangri-La in writing"
+          ]
+        ]
+      },
+      {
+        "when": "Spring 2027",
+        "items": [
+          [
+            "domestic",
+            "Book the two flights inside China",
+            "Fares that show 20 kg checked baggage each, and add prepaid kilos if needed"
+          ],
+          [
+            "pay",
+            "Install Alipay and WeChat Pay and link your cards",
+            "Payments up to ¥200 are fee-free; about 3% above that. Carry ¥300–500 cash too"
+          ],
+          [
+            "apps",
+            "Install Trip.com, DiDi, Amap (or use Apple Maps), and a translator",
+            "Google Maps is unreliable in China"
+          ],
+          [
+            "esim",
+            "Buy a travel eSIM that routes through Hong Kong or Singapore",
+            "Then WhatsApp, Gmail and Google work without a VPN"
+          ]
+        ]
+      },
+      {
+        "when": "The last two weeks",
+        "items": [
+          [
+            "wall",
+            "Great Wall tickets, 15 days ahead (Plan A)",
+            "Real-name, with the passports you will carry"
+          ],
+          [
+            "trains",
+            "Hangzhou trains, 15 days ahead",
+            "First class both ways on Trip.com"
+          ],
+          [
+            "palace",
+            "Forbidden City tickets at 20:00, seven days ahead (Plan A)",
+            "They sell out in minutes"
+          ],
+          [
+            "tables",
+            "Book the big dinners and say 'no pork, no alcohol'",
+            "Ask for a pork-free, alcohol-free menu in writing"
+          ],
+          [
+            "raft",
+            "Li River raft 3–5 days ahead; Yulong raft at 20:00 the night before",
+            "On the official WeChat mini-programs, with physical passports"
+          ]
+        ]
+      }
+    ],
+    "notes": [
+      [
+        "Halal and alcohol-free",
+        "Pork hides in China's famous dishes: soup dumplings (xiaolongbao), shengjian buns, red-braised pork, Dongpo pork, zhajiangmian sauce, lard in pastries, Shaoxing wine in Shanghai cooking and beer in Yangshuo's beer fish. Look for 清真 (halal) on green signs and Hui or Uyghur restaurants, and show this: 我不吃猪肉，不喝酒，不要猪油 (I don't eat pork, don't drink alcohol, no lard)."
+      ],
+      [
+        "Phrase card",
+        "Screenshot these for waiters and drivers. 我是穆斯林，我不吃猪肉，不喝酒，不要猪油。(I'm Muslim: no pork, no alcohol, no lard.) 这是清真的吗？(Is this halal?) 做菜不要放料酒和啤酒。(Please cook without cooking wine or beer.) 这是什么肉？(What meat is this?) KFC and McDonald's in mainland China are not halal."
+      ],
+      [
+        "Mosques",
+        "Beijing: Dongsi Mosque, 10 minutes from Hotel NUO (Niujie is closed for restoration). Shanghai: Xiaotaoyuan in the Old City is the main Friday mosque; Pudong Mosque on Yuanshen Road is the nearest to the hotel. Yangshuo has none; the nearest is Chongshan Road Mosque in Guilin, 75–90 minutes away. Hangzhou: Phoenix Mosque by West Lake. Sanya: the Huixin village mosques. Use a qibla app for prayers at the hotel."
+      ],
+      [
+        "Passports are tickets",
+        "Almost every ticket in China is booked in your passport name and checked against the physical passport: the palace, the Wall, rafts, trains and flights. Carry them every day."
+      ],
+      [
+        "Paying",
+        "Cash is legal and must be accepted, but almost everyone pays by QR code. Set up Alipay and WeChat Pay before you fly and keep a little cash for markets and noodle shops."
+      ],
+      [
+        "Internet",
+        "Google, WhatsApp and Instagram are blocked on Chinese networks and hotel Wi-Fi. A roaming eSIM from home or a travel eSIM routed abroad gets round it legally."
+      ],
+      [
+        "Rain plan",
+        "June brings afternoon storms, especially in Yangshuo. Big days start early, the river trips have a spare morning, and Shanghai has the museum and the Yu Garden for wet hours."
+      ],
+      [
+        "Water and heat",
+        "Don't drink tap water. Bottled water is everywhere. Carry two litres each on the Great Wall day and take the midday hours indoors."
+      ]
+    ]
+  },
+  "budget": {
+    "classic": {
+      "legs": [
+        {
+          "label": "Beijing · 6 nights",
+          "nights": 6,
+          "options": [
+            {
+              "id": "nuo",
+              "name": "Hotel NUO balcony room",
+              "price": 235
+            },
+            {
+              "id": "manxin",
+              "name": "Manxin Mansion",
+              "price": 188
+            },
+            {
+              "id": "puxuan",
+              "name": "PuXuan, Forbidden City view",
+              "price": 433
+            },
+            {
+              "id": "peninsula-bj",
+              "name": "The Peninsula suite",
+              "price": 487
+            }
+          ]
+        },
+        {
+          "label": "Yangshuo · 3 nights",
+          "nights": 3,
+          "options": [
+            {
+              "id": "sugar",
+              "name": "Sugar House, top-floor river-view room",
+              "price": 350
+            },
+            {
+              "id": "syyf",
+              "name": "SYYF 270° panoramic suite (refundable)",
+              "price": 259
+            },
+            {
+              "id": "ls",
+              "name": "LS Hotel panorama suite",
+              "price": 287
+            },
+            {
+              "id": "soooan",
+              "name": "SOOOAN Moon View room",
+              "price": 252
+            },
+            {
+              "id": "jue",
+              "name": "Jue Hotel river-view suite",
+              "price": 143
+            },
+            {
+              "id": "kayumanis",
+              "name": "Kayumanis private-pool villa",
+              "price": 386
+            }
+          ]
+        },
+        {
+          "label": "Shanghai · 4 nights",
+          "nights": 4,
+          "options": [
+            {
+              "id": "pudong-sl",
+              "name": "Pudong Shangri-La, Bund view",
+              "price": 279
+            },
+            {
+              "id": "indigo",
+              "name": "Indigo on the Bund",
+              "price": 230
+            },
+            {
+              "id": "jinmao",
+              "name": "Grand Hyatt, floors 58–79",
+              "price": 278
+            },
+            {
+              "id": "banyan-bund",
+              "name": "Banyan Tree on the Bund",
+              "price": 366
+            }
+          ]
+        }
+      ],
+      "lines": [
+        {
+          "group": "Getting around",
+          "label": "Two flights in China, extra kilos, SF Express",
+          "usd": 460,
+          "note": "Beijing–Guilin and Guilin–Shanghai for two at 2026 fares, some prepaid kilos, and about $28 to send the third case"
+        },
+        {
+          "group": "Getting around",
+          "label": "Vans, day cars and trains",
+          "usd": 520,
+          "note": "Four airport vans, the Great Wall car, the Xingping car, Hangzhou first class and taxis"
+        },
+        {
+          "group": "Experiences",
+          "label": "Days out and evenings",
+          "usd": 560,
+          "note": "Palace, Wall rides, rickshaw, rafts, Impression Liu Sanjie covered seats, Yu Garden night tour, cruise, massages, Hangzhou boat and tea"
+        },
+        {
+          "group": "Food",
+          "label": "The three big dinners",
+          "usd": 320,
+          "note": "Hongbinlou, Sugar House and Tajine, for two, without alcohol"
+        },
+        {
+          "group": "Food",
+          "label": "Every other meal",
+          "usd": 600,
+          "note": "Halal noodle shops and lunches at about $20 a day, ten dinners at $20–60 for two"
+        },
+        {
+          "group": "Paperwork",
+          "label": "Visas",
+          "usd": 0,
+          "note": "Free for EU passports; budget about €80 if one of you needs an L visa"
+        },
+        {
+          "group": "Cushion",
+          "label": "eSIM, tips, laundry, umbrellas",
+          "usd": 250,
+          "note": ""
+        }
+      ]
+    },
+    "coast": {
+      "legs": [
+        {
+          "label": "Shanghai · 6 nights",
+          "nights": 6,
+          "options": [
+            {
+              "id": "pudong-sl",
+              "name": "Pudong Shangri-La, Bund view",
+              "price": 309
+            },
+            {
+              "id": "indigo",
+              "name": "Indigo on the Bund",
+              "price": 239
+            },
+            {
+              "id": "jinmao",
+              "name": "Grand Hyatt, floors 58–79",
+              "price": 278
+            },
+            {
+              "id": "banyan-bund",
+              "name": "Banyan Tree on the Bund",
+              "price": 362
+            }
+          ]
+        },
+        {
+          "label": "Yangshuo · 3 nights",
+          "nights": 3,
+          "options": [
+            {
+              "id": "sugar",
+              "name": "Sugar House, top-floor river-view room",
+              "price": 350
+            },
+            {
+              "id": "syyf",
+              "name": "SYYF 270° panoramic suite (refundable)",
+              "price": 259
+            },
+            {
+              "id": "ls",
+              "name": "LS Hotel panorama suite",
+              "price": 287
+            },
+            {
+              "id": "soooan",
+              "name": "SOOOAN Moon View room",
+              "price": 252
+            },
+            {
+              "id": "jue",
+              "name": "Jue Hotel river-view suite",
+              "price": 143
+            },
+            {
+              "id": "kayumanis",
+              "name": "Kayumanis private-pool villa",
+              "price": 386
+            }
+          ]
+        },
+        {
+          "label": "Sanya · 4 nights",
+          "nights": 4,
+          "options": [
+            {
+              "id": "edition",
+              "name": "The Sanya EDITION, ocean view",
+              "price": 343
+            },
+            {
+              "id": "sheraton-yalong",
+              "name": "Sheraton Yalong Bay, sea view",
+              "price": 209
+            },
+            {
+              "id": "banyan-sanya",
+              "name": "Banyan Tree pool villa",
+              "price": 438
+            },
+            {
+              "id": "rosewood-sanya",
+              "name": "Rosewood, ocean view",
+              "price": 343
+            }
+          ]
+        }
+      ],
+      "lines": [
+        {
+          "group": "Getting around",
+          "label": "Two flights in China, extra kilos, SF Express",
+          "usd": 580,
+          "note": "Shanghai–Guilin and Guilin–Sanya for two at 2026 fares, prepaid kilos, and about $28 to send the third case"
+        },
+        {
+          "group": "Getting around",
+          "label": "Vans, day cars and trains",
+          "usd": 640,
+          "note": "Four airport vans, the Wuzhen car (12 hours), the Xingping car, Hangzhou first class and taxis"
+        },
+        {
+          "group": "Experiences",
+          "label": "Days out and evenings",
+          "usd": 820,
+          "note": "Hangzhou boat and tea, Wuzhen, Yu Garden night tour, cruise, massages, rafts, Impression Liu Sanjie, the private sunset yacht, Wuzhizhou with a try-dive"
+        },
+        {
+          "group": "Food",
+          "label": "The three big dinners",
+          "usd": 800,
+          "note": "Tajine, Sugar House and Ossiano at Atlantis, for two, without alcohol"
+        },
+        {
+          "group": "Food",
+          "label": "Every other meal",
+          "usd": 600,
+          "note": "Halal noodle shops and lunches at about $20 a day, ten dinners at $20–60 for two"
+        },
+        {
+          "group": "Paperwork",
+          "label": "Visas",
+          "usd": 0,
+          "note": "Free for EU passports; budget about €80 if one of you needs an L visa"
+        },
+        {
+          "group": "Cushion",
+          "label": "eSIM, tips, laundry, umbrellas",
+          "usd": 250,
+          "note": ""
+        }
+      ]
+    }
+  },
+  "social": [
+    {
+      "region": "beijing",
+      "label": "Mutianyu Great Wall guide: tickets, cable car vs stairs",
+      "by": "YouTube",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=XhocCgeDMGc"
+    },
+    {
+      "region": "beijing",
+      "label": "Forbidden City tips from a Beijing tour guide",
+      "by": "YouTube",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=y_NZceFwVUg"
+    },
+    {
+      "region": "yangshuo",
+      "label": "Yangshuo in 3 days: things to do and eat",
+      "by": "YouTube",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=vbAa90dnrfg"
+    },
+    {
+      "region": "yangshuo",
+      "label": "The golden dragon on the Yulong River at night",
+      "by": "YouTube",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=oH_jiB7UdkY"
+    },
+    {
+      "region": "yangshuo",
+      "label": "Xingping, the 20-yuan view and the Li River by scooter",
+      "by": "YouTube",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=77ytCOGTXBk"
+    },
+    {
+      "region": "shanghai",
+      "label": "Shanghai night walk: Yu Garden and the Bund",
+      "by": "YouTube",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=5U0T0Sb6I0Y"
+    },
+    {
+      "region": "shanghai",
+      "label": "Bullet train to Hangzhou's West Lake",
+      "by": "YouTube",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=gACUdcfSVCI"
+    },
+    {
+      "region": "sanya",
+      "label": "Three days in Sanya, China's tropical island",
+      "by": "YouTube",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=_MJb3wDVYtA"
+    },
+    {
+      "region": "sanya",
+      "label": "Inside China's five-star beach resorts",
+      "by": "YouTube",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=jUCSBteCMso"
+    }
+  ]
+}

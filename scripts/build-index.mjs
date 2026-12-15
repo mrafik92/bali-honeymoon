@@ -49,6 +49,11 @@ function extractHeroH1(html) {
   return m ? m[1].replace(/&amp;/g, "&").replace(/&mdash;/g, "—").trim() : "";
 }
 
+function extractLede(html) {
+  const m = html.match(/<p class="lede">([\s\S]*?)<\/p>/);
+  return m ? m[1].trim() : "";
+}
+
 function collectTrips() {
   if (!existsSync(TRIPS_DIR)) return [];
   return readdirSync(TRIPS_DIR, { withFileTypes: true })
@@ -66,19 +71,26 @@ function collectTrips() {
         startDate: td?.startDate || "",
         endDate: td?.endDate || "",
         hero: td?.heroImg || extractHero(html),
+        lede: extractLede(html),
+        plans: td?.plans?.length || 0,
       };
     })
     .filter(Boolean)
     .sort((a, b) => (a.startDate || a.slug).localeCompare(b.startDate || b.slug));
 }
 
-function renderCard(t) {
-  const heroStyle = t.hero ? ` style="background-image:url('${t.hero}')"` : "";
-  return `    <a class="trip-card" href="trips/${t.slug}/">
-      <div class="trip-hero"${heroStyle}></div>
-      <div class="trip-body">
-        <h2>${t.title}</h2>
-        <p>${t.subtitle || ""}</p>
+const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+
+function renderCard(t, i) {
+  const place = t.title.split(",")[0];
+  const rest = t.title.slice(place.length).replace(/^,\s*/, "");
+  return `    <a class="trip" href="trips/${t.slug}/">
+      <div class="trip-img">${t.hero ? `<img src="${esc(t.hero)}" alt="" ${i ? 'loading="lazy" ' : ""}decoding="async">` : ""}
+        <h2>${esc(place)}${rest ? `<em>${esc(rest)}</em>` : ""}</h2></div>
+      <div class="trip-b">
+        <p class="when">${esc(t.subtitle)}${t.plans ? ` · ${t.plans} plans` : ""}</p>
+        ${t.lede ? `<p>${t.lede}</p>` : ""}
+        <span class="go">Open the ${esc(place)} plan <b>→</b></span>
       </div>
     </a>`;
 }
@@ -87,46 +99,64 @@ function renderIndex(trips) {
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Our Trips</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
-  <style>
-    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-    body{font-family:'Inter',sans-serif;font-weight:300;color:#1a1a2e;background:#faf9f7;line-height:1.7;padding:48px 24px;min-height:100vh}
-    h1,h2{font-family:'Playfair Display',serif;font-weight:600}
-    .wrap{max-width:1100px;margin:0 auto}
-    header{text-align:center;margin-bottom:48px}
-    header h1{font-size:clamp(2rem,5vw,3.5rem);margin-bottom:8px}
-    header p{color:#888;letter-spacing:2px;text-transform:uppercase;font-size:.85rem}
-    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px}
-    .trip-card{display:block;text-decoration:none;color:inherit;background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 4px 16px rgba(0,0,0,.06);transition:transform .2s,box-shadow .2s}
-    .trip-card:hover{transform:translateY(-4px);box-shadow:0 8px 24px rgba(0,0,0,.10)}
-    .trip-hero{height:200px;background:#e8e3dd center/cover no-repeat}
-    .trip-body{padding:20px}
-    .trip-body h2{font-size:1.4rem;margin-bottom:6px}
-    .trip-body p{color:#666;font-size:.95rem}
-    footer{text-align:center;margin-top:64px;color:#b8865b;font-size:.9rem}
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Just Married · Choose a honeymoon</title>
+<meta name="description" content="${trips.length} honeymoon plans for June 2027. Pick one to open it.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0d3b47">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,600&family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..500,0..100;1,9..144,400,0..100&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--paper:#fbf6ec;--sea:#0d3b47;--gold:#f3c56f;--lagoon:#7fd0cf;--serif:"Fraunces",Georgia,serif;--sans:"DM Sans",system-ui,-apple-system,sans-serif}
+html{background:#071f27}
+body{min-height:100vh;font-family:var(--sans);color:var(--paper);line-height:1.55;background:radial-gradient(140% 60% at 50% 0%,#164a57 0%,#0d3b47 50%,#071f27 100%) no-repeat;padding:clamp(40px,8vh,90px) clamp(16px,4vw,40px) 60px}
+.wrap{max-width:1100px;margin:0 auto}
+header{text-align:center;margin-bottom:clamp(28px,5vh,52px)}
+.eyebrow{font-size:.76rem;letter-spacing:.2em;text-transform:uppercase;font-weight:600;color:var(--lagoon)}
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(2.8rem,9vw,5.4rem);line-height:1;letter-spacing:-.03em;margin:12px 0 14px;font-variation-settings:"SOFT" 100,"opsz" 144}
+h1 em{font-style:italic;color:var(--gold)}
+header p.sub{color:rgba(251,246,236,.8);max-width:520px;margin:0 auto;font-size:1.02rem}
+.grid{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
+.trip{display:flex;flex-direction:column;text-decoration:none;color:#10201c;background:var(--paper);border-radius:22px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.35);transition:transform .2s,box-shadow .2s}
+.trip:hover{transform:translateY(-4px);box-shadow:0 26px 60px rgba(0,0,0,.45)}
+.trip-img{position:relative;aspect-ratio:16/10;background:#163f4a}
+.trip-img img{width:100%;height:100%;object-fit:cover;display:block}
+.trip-img h2{position:absolute;left:0;right:0;bottom:0;padding:60px 22px 18px;color:#fff;font:400 clamp(2.2rem,6vw,3rem)/1 var(--serif);letter-spacing:-.02em;background:linear-gradient(180deg,transparent,rgba(4,22,28,.78))}
+.trip-img h2 em{display:block;font-style:italic;font-size:.55em;color:var(--gold);margin-top:6px;letter-spacing:0}
+.trip-b{padding:18px 22px 22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.when{font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:#c5603a}
+.trip-b p{font-size:.95rem;color:#33423b}
+.go{margin-top:auto;align-self:flex-start;display:inline-flex;gap:8px;padding:11px 18px;border-radius:999px;background:#17352d;color:var(--paper);font-weight:600;font-size:.9rem}
+.trip:hover .go b{transform:translateX(3px)}
+.go b{transition:transform .2s}
+footer{text-align:center;margin-top:48px;color:rgba(251,246,236,.55);font:italic 1rem var(--serif)}
+</style>
 </head>
 <body>
-  <div class="wrap">
-    <header>
-      <h1>Our Trips</h1>
-      <p>Honeymoon planning &middot; built with love</p>
-    </header>
-    <div class="grid">
+<div class="wrap">
+  <header>
+    <p class="eyebrow">Just married · June 2027</p>
+    <h1>Where shall we <em>go?</em></h1>
+    <p class="sub">${trips.length === 2 ? "Two" : trips.length} complete honeymoons, every day mapped and every suitcase accounted for. Pick one to open it; you can always come back here.</p>
+  </header>
+  <div class="grid">
 ${trips.map(renderCard).join("\n")}
-    </div>
-    <footer>&hearts; &hearts; &hearts;</footer>
   </div>
+  <footer>Made with love for the two of you</footer>
+</div>
 </body>
 </html>
 `;
 }
 
-const trips = collectTrips();
+// site.json "show" limits the chooser to those trips, in that order; other pages stay online at their own address.
+const show = existsSync(SITE) ? JSON.parse(readFileSync(SITE, "utf8")).show : null;
+const found = collectTrips();
+const trips = Array.isArray(show) ? show.map((s) => found.find((t) => t.slug === s)).filter(Boolean) : found;
 if (trips.length === 0) {
   console.error("no trips found under trips/*/index.html");
   process.exit(1);

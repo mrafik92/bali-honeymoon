@@ -16,6 +16,16 @@ export function loadTrip(dir) {
 
 export const byId = (list) => Object.fromEntries(list.map((x) => [x.id, x]));
 
+// A trip has one airport (trip.airport), or several (trip.airports) when the
+// plans fly in and out of different places; plan.arrive / plan.depart name them.
+export const airportList = (trip) => trip.airports || [trip.airport];
+export function airportOf(trip, id) {
+  if (!id) return airportList(trip)[0];
+  const a = airportList(trip).find((x) => x.id === id);
+  if (!a) throw new Error(`unknown airport "${id}"`);
+  return a;
+}
+
 // Drive times are stored as [low, high] minutes (Google's "typical" range).
 // The scheduler and the validator work with the midpoint.
 export const driveMid = (range) => (Array.isArray(range) ? Math.round((range[0] + range[1]) / 2) : range);
@@ -71,12 +81,13 @@ export function buildPlan(trip, plan) {
     if (d.status === "rest") out.restSuggestion = script.title;
     if (d.status === "transfer") {
       if (!transfer) throw new Error(`${plan.id}: day ${d.n} is a transfer day with no transfers[${d.n}] entry`);
-      const from = i === 0 ? trip.airport : stays[stayOf(days[i - 1])];
-      const to = i === N - 1 ? trip.airport : stay;
+      const from = i === 0 ? airportOf(trip, plan.arrive) : stays[stayOf(days[i - 1])];
+      const to = i === N - 1 ? airportOf(trip, plan.depart) : stay;
       const stops = transfer.stops || [];
       out.from = from; out.to = to; out.stops = stops;
       out.legKey = `leg:${from.id}>${stops.map((s) => s.id).concat(to.id).join(">")}`;
       out.legPoints = [pt(from), ...stops.map(pt), pt(to)];
+      out.legMode = transfer.mode || "car";
     }
     if (activity) {
       out.tripKey = `trip:${stayId}>${activity.id}`;
@@ -90,8 +101,8 @@ export function allRouteRequests(trip) {
   const reqs = {};
   for (const plan of trip.plans) {
     for (const d of buildPlan(trip, plan)) {
-      if (d.legKey) reqs[d.legKey] = { points: d.legPoints };
-      if (d.tripKey) reqs[d.tripKey] = { points: d.tripPoints };
+      if (d.legKey) reqs[d.legKey] = { points: d.legPoints, mode: d.legMode };
+      if (d.tripKey) reqs[d.tripKey] = { points: d.tripPoints, mode: d.activity.mode || "car" };
     }
   }
   return reqs;

@@ -53,7 +53,8 @@ function checkPlan(days, regionHotel, want, label) {
     const hotel = (regionHotel || {})[d.region];
     const act = ((td.activities || {})[d.region] || []).find(a => a.id === d.activityId);
     if (!act) { errors.push(`day ${d.n}: unknown activityId ${d.activityId}`); break; }
-    if ((act.drive || {})[hotel] > 60) { errors.push(`day ${d.n}: drive ${act.drive[hotel]} > 60 from ${hotel}`); break; }
+    const cap = td.driveCapMinutes ?? 60;
+    if ((act.drive || {})[hotel] > cap) { errors.push(`day ${d.n}: drive ${act.drive[hotel]} > ${cap} from ${hotel}`); break; }
   }
 
   // ── Check 6: no activity reuse per region ──────────────────────────────

@@ -17,10 +17,29 @@ const trip = loadTrip(dir);
 const cache = refetch ? {} : { ...trip.routes };
 const reqs = allRouteRequests(trip);
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+// A bowed line through the points, bulging to the left of travel by ~12% of each hop.
+function arc(points, steps = 32) {
+  const out = [];
+  for (let h = 0; h < points.length - 1; h++) {
+    const [ax, ay] = points[h], [bx, by] = points[h + 1];
+    const mx = (ax + bx) / 2 - (by - ay) * 0.12, my = (ay + by) / 2 + (bx - ax) * 0.12;
+    for (let i = h ? 1 : 0; i <= steps; i++) {
+      const t = i / steps, u = 1 - t;
+      out.push([u * u * ax + 2 * u * t * mx + t * t * bx, u * u * ay + 2 * u * t * my + t * t * by]);
+    }
+  }
+  return out;
+}
 
 let fetched = 0;
 for (const [key, req] of Object.entries(reqs)) {
   if (cache[key]) continue;
+  if (req.mode && req.mode !== "car") {
+    // Trains and flights: no road geometry, just a gentle arc between the hops.
+    cache[key] = encodePolyline(arc(req.points));
+    console.error(`✓ ${key} (${req.mode}, drawn as an arc)`);
+    continue;
+  }
   const coords = req.points.map((p) => p.join(",")).join(";");
   const url = `https://router.project-osrm.org/route/v1/driving/${coords}?overview=full&geometries=polyline`;
   let line = null;
