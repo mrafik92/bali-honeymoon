@@ -119,3 +119,15 @@ test("different seed produces different output", () => {
   const b = buildSchedule({ ...spec, seed: 999 });
   assert.notDeepEqual(a, b);
 });
+
+test("a pinned activity right after a transfer needs afterTransfer", () => {
+  const firstTransfer = days.findIndex((d, i) => i > 0 && d.status === "transfer");
+  const n = firstTransfer + 2; // the day after the first mid-trip transfer
+  const region = days[n - 1].region;
+  const act = spec.activities[region][0].id;
+  const base = (spec.pins || []).filter((p) => Math.abs(p.n - n) > 1);
+  assert.throws(() => buildSchedule({ ...spec, pins: [...base, { n, activityId: act }] }), /right after a transfer/);
+  const ok = buildSchedule({ ...spec, pins: [...base, { n, activityId: act, afterTransfer: true }] });
+  assert.equal(ok[n - 1].status, "active");
+  assert.equal(ok[n - 1].activityId, act);
+});

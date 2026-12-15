@@ -41,7 +41,8 @@ function checkPlan(days, regionHotel, want, label) {
       errors.push(`pacing: consecutive active days at ${i + 1} & ${i + 2}`);
       break;
     }
-    if (days[i].status === "transfer" && days[i + 1].status === "active") {
+    // afterTransfer: the content pinned a full day straight after a short move on purpose
+    if (days[i].status === "transfer" && days[i + 1].status === "active" && !days[i + 1].afterTransfer) {
       errors.push(`pacing: active day right after transfer at day ${i + 2}`);
       break;
     }

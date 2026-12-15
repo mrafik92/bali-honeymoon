@@ -88,7 +88,7 @@ function renderCard(t, i) {
       <div class="trip-img">${t.hero ? `<img src="${esc(t.hero)}" alt="" ${i ? 'loading="lazy" ' : ""}decoding="async">` : ""}
         <h2>${esc(place)}${rest ? `<em>${esc(rest)}</em>` : ""}</h2></div>
       <div class="trip-b">
-        <p class="when">${esc(t.subtitle)}${t.plans ? ` · ${t.plans} plans` : ""}</p>
+        <p class="when">${esc(t.subtitle)}${t.plans > 1 ? ` · ${t.plans} plans` : ""}</p>
         ${t.lede ? `<p>${t.lede}</p>` : ""}
         <span class="go">Open the ${esc(place)} plan <b>→</b></span>
       </div>

@@ -7,9 +7,12 @@
 //                         (arrival day included). When every region has it,
 //                         they must sum to the trip length and override the
 //                         proportional split from nightsRange.
-//   pins[]                { n, status?, activityId?, dinnerId? } fixed choices
-//                         the scheduler builds around (e.g. Kecak on a given
-//                         evening, the big splurge on a given night).
+//   pins[]                { n, status?, activityId?, dinnerId?, afterTransfer? }
+//                         fixed choices the scheduler builds around (e.g. Kecak
+//                         on a given evening, the big splurge on a given night).
+//                         afterTransfer: true lets a pinned activity fall on the
+//                         day right after a transfer (a short stop with one
+//                         full day).
 //   restSuggestions       an array (shared) OR { <regionId>: string[] }.
 
 import { readFileSync } from "node:fs";
@@ -118,7 +121,7 @@ export function buildSchedule(spec) {
   }
   for (let i = 0; i < N - 1; i++) {
     if (status[i] === "active" && status[i + 1] === "active") throw new Error(`pins make days ${i + 1} and ${i + 2} both active`);
-    if (status[i] === "transfer" && status[i + 1] === "active") throw new Error(`pins make day ${i + 2} active right after a transfer`);
+    if (status[i] === "transfer" && status[i + 1] === "active" && !pins.get(i + 2)?.afterTransfer) throw new Error(`pins make day ${i + 2} active right after a transfer`);
   }
 
   // Step 3: assign activities per region

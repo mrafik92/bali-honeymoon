@@ -40,16 +40,20 @@ const plans = trip.plans.map((p) => ({ ...p, spec: specFor(trip, p), days: build
 // Each plan gets a colour and a letter (A, B) so days, stays, places and tables can be told apart at a glance.
 const PLAN_COLORS = ["#b8412c", "#1f7a8c", "#7b5ea7"];
 plans.forEach((p, i) => { p.color = p.color || PLAN_COLORS[i % PLAN_COLORS.length]; p.letter = (p.label.match(/^([A-Z])\s*·/) || [])[1] || String.fromCharCode(65 + i); });
+// With a single plan there is nothing to tell apart: no letters, no plan switch.
+const SINGLE = plans.length === 1;
+const ptext = (p, text) => (SINGLE ? text : `${p.letter} · ${text}`);
 const badge = (p, text, soft) => `<span class="pbadge${soft ? " pbadge--soft" : ""}" style="--c:${p.color}">${h(text)}</span>`;
-const planCss = plans.map((p) => `[data-plan="${p.id}"] { --plan: ${p.color}; }\n` +
-  plans.filter((q) => q.id !== p.id).map((q) => `body[data-plan="${p.id}"] .only-${q.id}`).join(", ") + " { display: none !important; }").join("\n");
+const planCss = plans.map((p) => `[data-plan="${p.id}"] { --plan: ${p.color}; }` + (SINGLE ? "" : "\n" +
+  plans.filter((q) => q.id !== p.id).map((q) => `body[data-plan="${p.id}"] .only-${q.id}`).join(", ") + " { display: none !important; }")).join("\n");
 const dayList = (ns) => (ns.length === 1 ? `Day ${ns[0]}` : `Days ${ns.join(", ")}`);
 // Which plan uses this stay / place / table, and on which days
-const stayBadges = (s) => plans.map((p) => { const l = p.legs.find((x) => x.stay === s.id); return l ? badge(p, `${p.letter} · ${l.nights} nights`) : ""; }).join("");
+const stayBadges = (s) => plans.map((p) => { const l = p.legs.find((x) => x.stay === s.id); return l ? badge(p, ptext(p, `${l.nights} nights`)) : ""; }).join("");
 const useBadges = (x, key) => plans.map((p) => {
-  const ns = p.days.filter((d) => d[key] && d[key].id === x.id).map((d) => d.n);
-  if (ns.length) return badge(p, `${p.letter} · ${dayList(ns)}`);
-  return stayIn(p, x.region) ? badge(p, `${p.letter} · if you have time`, true) : "";
+  // A place can also be the point of a travel day (a stop on the way), listed in that day's script.places.
+  const ns = p.days.filter((d) => (d[key] && d[key].id === x.id) || (key === "activity" && ((d.script || {}).places || []).includes(x.id))).map((d) => d.n);
+  if (ns.length) return badge(p, ptext(p, dayList(ns)));
+  return stayIn(p, x.region) ? badge(p, ptext(p, "if you have time"), true) : "";
 }).join("");
 const stayIn = (plan, regionId) => (plan.legs.find((l) => l.region === regionId) || {}).stay || null;
 
@@ -123,7 +127,7 @@ function dayCard(plan, d) {
   }
   return `<section class="chapter only-${plan.id}" data-ch="day" data-plan="${plan.id}" data-day="${d.n}" id="${plan.id}-day-${d.n}">
 <article class="card day">
-<div class="day-top"><span class="day-n">${badge(plan, plan.letter)} Day <b>${d.n}</b> · ${h(dayShort(d.date))}</span><span class="tags">${tags}</span></div>
+<div class="day-top"><span class="day-n">${SINGLE ? "" : badge(plan, plan.letter) + " "}Day <b>${d.n}</b> · ${h(dayShort(d.date))}</span><span class="tags">${tags}</span></div>
 ${skyLine}
 <img class="day-img" src="${img(s.img, 900)}" alt="" loading="lazy" decoding="async">
 <div class="day-body">
@@ -144,7 +148,7 @@ ${swapList(plan, d)}
 const bar = `<header class="bar">
 <a class="home-link" href="../../" aria-label="All honeymoons" title="All honeymoons">‹</a><a class="brand" href="#top"><b>${h(trip.title)}</b><span>June 2027</span></a>
 <nav aria-label="Sections"><a href="#stays">Stays</a><a href="#places">Places</a><a href="#eat">Eat</a><a href="#bags">Bags</a><a href="#ready">Get ready</a><a href="#budget">Budget</a></nav>
-<div class="seg" role="group" aria-label="Choose a plan">${plans.map((p, i) => `<button type="button" data-set-plan="${p.id}" aria-pressed="${i === 0}" style="--c:${p.color}" title="${h(p.label)}"><i class="pdot"></i><span class="seg-long">${h(p.short)}</span><span class="seg-short">${h(p.letter)}</span></button>`).join("")}</div>
+${SINGLE ? "" : `<div class="seg" role="group" aria-label="Choose a plan">${plans.map((p, i) => `<button type="button" data-set-plan="${p.id}" aria-pressed="${i === 0}" style="--c:${p.color}" title="${h(p.label)}"><i class="pdot"></i><span class="seg-long">${h(p.short)}</span><span class="seg-short">${h(p.letter)}</span></button>`).join("")}</div>`}
 <button class="ghost" type="button" data-explore>◎ <span class="lbl">Explore the map</span></button>
 </header>
 <div class="explore-ui">
@@ -170,7 +174,7 @@ const hero = `<section class="chapter chapter--hero" id="top" data-ch="intro">
 const choose = `<section class="chapter" id="choose" data-ch="choose">
 <div class="card choose">
 <p class="eyebrow">${h(trip.datesLong)}</p>
-<h2>Two ways to do it</h2>
+<h2>${h(T_.chooseTitle || (SINGLE ? "The route" : "Two ways to do it"))}</h2>
 <p>${h(T_.choose || "Same island, same last week of sunsets. Pick one and the map, the days and the budget all follow. You can switch at any time from the top bar.")}</p>
 ${plans.map((p, i) => `<button class="opt" type="button" data-set-plan="${p.id}" aria-pressed="${i === 0}" style="--c:${p.color}">
 <h3>${h(p.label)}<small>${h(p.tagline)}</small></h3>
@@ -309,6 +313,7 @@ const clientDay = (plan, d) => {
   const focus = d.activity ? d.tripPoints : [pt(d.stay), ...(onSite(d.dinner) ? [] : [pt(d.dinner)])];
   return {
     n: d.n, date: d.date, region: d.region, status: d.status, activityId: d.activityId, dinnerId: d.dinnerId,
+    ...((plan.pins || []).some((x) => x.n === d.n && x.afterTransfer) ? { afterTransfer: true } : {}),
     title: d.script.title, where: last ? d.to.name : d.stay.name,
     summary: d.script.flow.map(([t, x]) => `${fill(t, { ...(plan.vars || {}), stay: d.stay.short, mins: d.transfer ? d.transfer.mins : "" })}: ${fill(x, { ...(plan.vars || {}), stay: d.stay.short, mins: d.transfer ? d.transfer.mins : "" })}`).join("\n") + (d.dinner ? `\nDinner: ${d.dinner.name}` : ""),
     stayId: d.stayId, focus, leg: d.legKey || null, trip: d.tripKey || null,
@@ -331,7 +336,7 @@ const data = {
   // Validator view of the default plan
   regions: trip.regions.map((r) => ({ id: r.id, name: r.name })),
   regionHotel: plans[0].spec.hotels, activities: {}, restaurants: {},
-  days: plans[0].days.map((d) => ({ n: d.n, date: d.date, region: d.region, status: d.status, activityId: d.activityId, dinnerId: d.dinnerId, restSuggestion: d.restSuggestion })),
+  days: plans[0].days.map((d) => ({ n: d.n, date: d.date, region: d.region, status: d.status, activityId: d.activityId, dinnerId: d.dinnerId, restSuggestion: d.restSuggestion, ...((plans[0].pins || []).some((x) => x.n === d.n && x.afterTransfer) ? { afterTransfer: true } : {}) })),
   // Runtime
   airport: airportData(airportList(trip)[0]),
   ...(trip.airports ? { airports: Object.fromEntries(trip.airports.map((a) => [a.id, airportData(a)])) } : {}),
