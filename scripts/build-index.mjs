@@ -102,7 +102,7 @@ function renderIndex(trips) {
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Just Married · Choose a honeymoon</title>
-<meta name="description" content="${trips.length} honeymoon plans for June 2027. Pick one to open it.">
+<meta name="description" content="${trips.length} honeymoon plans for 2027. Pick one to open it.">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#0d3b47">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -139,7 +139,7 @@ footer{text-align:center;margin-top:48px;color:rgba(251,246,236,.55);font:italic
 <body>
 <div class="wrap">
   <header>
-    <p class="eyebrow">Just married · June 2027</p>
+    <p class="eyebrow">Just married · 2027</p>
     <h1>Where shall we <em>go?</em></h1>
     <p class="sub">${trips.length === 2 ? "Two" : trips.length} complete honeymoons, every day mapped and every suitcase accounted for. Pick one to open it; you can always come back here.</p>
   </header>

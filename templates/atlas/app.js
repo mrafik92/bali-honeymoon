@@ -140,6 +140,7 @@
   function setSource(id, data) { const s = mapReady && map.getSource(id); if (s) s.setData(data); }
 
   function refreshMapForPlan() {
+    if (mapReady && map.getLayer("spots-disc")) map.setPaintProperty("spots-disc", "circle-color", plan.color || "#c5603a");
     if (!mapReady) return;
     const f = planFeatures(currentDay);
     setSource("route-all", f.all); setSource("route-done", f.done);
@@ -184,14 +185,17 @@
     if (!mapReady) return;
     const f = planFeatures(day ? day.n : 0);
     setSource("route-done", f.done);
-    const today = [], trip = [];
+    const today = [], trip = [], spots = [];
     if (day) {
-      if (day.activity) today.push({ type: "Feature", properties: { kind: "do", name: day.activity.name }, geometry: { type: "Point", coordinates: [day.activity.lng, day.activity.lat] } });
-      if (day.dinner && day.dinner.lng) today.push({ type: "Feature", properties: { kind: "eat", name: day.dinner.name }, geometry: { type: "Point", coordinates: [day.dinner.lng, day.dinner.lat] } });
-      for (const s of day.stops || []) today.push({ type: "Feature", properties: { kind: "stop", name: s.name }, geometry: { type: "Point", coordinates: [s.lng, s.lat] } });
+      // The day's numbered stops, as on the card's timeline. A dot that sits under a number is left out.
+      for (const s of day.spots || []) spots.push({ type: "Feature", properties: { n: String(s.n), name: s.name }, geometry: { type: "Point", coordinates: [s.lng, s.lat] } });
+      const taken = (lng, lat) => (day.spots || []).some((s) => Math.abs(s.lng - lng) + Math.abs(s.lat - lat) < 0.002);
+      if (day.activity && !taken(day.activity.lng, day.activity.lat)) today.push({ type: "Feature", properties: { kind: "do", name: day.activity.name }, geometry: { type: "Point", coordinates: [day.activity.lng, day.activity.lat] } });
+      if (day.dinner && day.dinner.lng && !taken(day.dinner.lng, day.dinner.lat)) today.push({ type: "Feature", properties: { kind: "eat", name: day.dinner.name }, geometry: { type: "Point", coordinates: [day.dinner.lng, day.dinner.lat] } });
+      for (const s of day.stops || []) if (!taken(s.lng, s.lat)) today.push({ type: "Feature", properties: { kind: "stop", name: s.name }, geometry: { type: "Point", coordinates: [s.lng, s.lat] } });
       const tr = route(day.trip); if (tr) trip.push(line(tr));
     }
-    setSource("today", fc(today)); setSource("route-trip", fc(trip));
+    setSource("today", fc(today)); setSource("route-trip", fc(trip)); setSource("spots", fc(spots));
     for (const [id, m] of Object.entries(markers.stays)) m.getElement().classList.toggle("is-here", !!day && day.stayId === id);
     moveBags(day);
   }
@@ -241,7 +245,7 @@
       mapReady = true;
       if (!LITE) try { map.setTerrain({ source: "dem", exaggeration: 1.45 }); } catch { /* flat is fine */ }
       const empty = fc([]);
-      for (const id of ["route-all", "route-done", "route-trip", "today", "pois"]) map.addSource(id, { type: "geojson", data: empty });
+      for (const id of ["route-all", "route-done", "route-trip", "today", "pois", "spots"]) map.addSource(id, { type: "geojson", data: empty });
       map.addLayer({ id: "route-ghost", type: "line", source: "route-all", layout: { "line-cap": "round", "line-join": "round" }, paint: { "line-color": "#ffffff", "line-width": 2.2, "line-opacity": 0.7, "line-dasharray": [0.6, 2.2] } });
       map.addLayer({ id: "route-glow", type: "line", source: "route-done", layout: { "line-cap": "round", "line-join": "round" }, paint: { "line-color": "#e6a23c", "line-width": 11, "line-opacity": 0.32, "line-blur": 5 } });
       map.addLayer({ id: "route-line", type: "line", source: "route-done", layout: { "line-cap": "round", "line-join": "round" }, paint: { "line-color": plan.color || "#c5603a", "line-width": 3.6 } });
@@ -256,6 +260,10 @@
       dot("today-eat", "today", ["==", ["get", "kind"], "eat"], "#e6a23c", 6.5);
       dot("today-stop", "today", ["==", ["get", "kind"], "stop"], "#0d3b47", 6);
       label("today-label", "today", ["has", "name"], 12.5);
+      // Numbered stops of the day: a plan-coloured disc with its number, the name beside it.
+      map.addLayer({ id: "spots-disc", type: "circle", source: "spots", paint: { "circle-radius": 11, "circle-color": plan.color || "#c5603a", "circle-stroke-color": "#fff", "circle-stroke-width": 2.5 } });
+      map.addLayer({ id: "spots-n", type: "symbol", source: "spots", layout: { "text-field": ["get", "n"], "text-font": ["Noto Sans Bold"], "text-size": 12, "text-allow-overlap": true, "text-ignore-placement": true }, paint: { "text-color": "#fff" } });
+      map.addLayer({ id: "spots-label", type: "symbol", source: "spots", layout: { "text-field": ["get", "name"], "text-font": ["Noto Sans Bold"], "text-size": 12, "text-offset": [1.2, 0], "text-anchor": "left", "text-max-width": 10, "text-optional": true }, paint: { "text-color": "#10201c", "text-halo-color": "rgba(251,246,236,0.95)", "text-halo-width": 1.6 } });
       map.getSource("pois").setData(fc(T.pois.map((p, i) => ({ type: "Feature", properties: { kind: p.kind, name: p.name, i }, geometry: { type: "Point", coordinates: [p.lng, p.lat] } }))));
       for (const l of ["pois-do", "pois-eat"]) {
         map.on("click", l, (e) => { const p = T.pois[e.features[0].properties.i]; openPopup([p.lng, p.lat], p); });
@@ -491,7 +499,7 @@
 
   // ── wiring ─────────────────────────────────────────────────────────────
   document.addEventListener("click", (e) => {
-    const t = e.target.closest("[data-set-plan],[data-play],[data-explore],[data-filter],[data-show],[data-copy],[data-ics],[data-cur],[data-sat],[data-leave-explore],[data-print]");
+    const t = e.target.closest("[data-set-plan],[data-play],[data-explore],[data-filter],[data-show],[data-copy],[data-ics],[data-cur],[data-sat],[data-leave-explore],[data-print],[data-fly]");
     if (!t) return;
     if (t.dataset.setPlan) setPlan(t.dataset.setPlan, { announce: true, keepPlace: true });
     else if ("play" in t.dataset) { if (!playing && currentCh !== "day") gotoDay(1); togglePlay(); }
@@ -504,6 +512,13 @@
     else if ("sat" in t.dataset) { if (mapReady) { const on = map.getLayoutProperty("sat", "visibility") !== "visible"; map.setLayoutProperty("sat", "visibility", on ? "visible" : "none"); for (const l of ["lc-farm", "lc-grass", "lc-wood", "lc-sand", "hills"]) map.setLayoutProperty(l, "visibility", on ? "none" : "visible"); t.setAttribute("aria-pressed", String(on)); } }
     else if ("leaveExplore" in t.dataset) { e.preventDefault(); leaveExplore((t.getAttribute("href") || "").slice(1)); }
     else if ("print" in t.dataset) print();
+    else if (t.dataset.fly && mapReady) {
+      const [lng, lat] = t.dataset.fly.split(",").map(Number);
+      const move = { center: [lng, lat], zoom: 14.6, pitch: 55, bearing: map.getBearing(), padding: camPadding(), essential: true };
+      if (reduceMotion) map.jumpTo(move); else map.flyTo({ ...move, duration: 1800 });
+      $$(".fpin.is-on").forEach((b) => b.classList.toggle("is-on", b === t));
+      t.classList.add("is-on");
+    }
   });
   addEventListener("keydown", (e) => { if (e.key === "Escape") leaveExplore(); });
   const sheets = $(".sheets"), bar = $(".bar"), scrub = $(".scrub");

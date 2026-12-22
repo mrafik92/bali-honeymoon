@@ -30,10 +30,37 @@ const stays = byId(trip.stays), places = byId(trip.places), eats = byId(trip.eat
 const cap = trip.driveCapMinutes ?? 60;
 // Destination wording. Everything defaults to the Bali page's original text.
 const PLACE = trip.place || "Bali";
+const MONTH = trip.monthLabel || "June 2027";
 const T_ = trip.text || {};
 const MODE_ICON = { car: "🚗", train: "🚄", flight: "✈️", ferry: "⛴" };
 const TIER = { cheap: "Cheap", mid: "Mid-range", splurge: "Big night" };
 const STATUS = { active: "Day out", rest: "Rest day", transfer: "Travel day" };
+// What a step of the day is, shown as the bubble on the timeline (flow steps may carry { k, at }).
+const KIND = { train: "🚄", car: "🚗", flight: "✈️", walk: "🚶", boat: "🛶", sight: "🏯", nature: "⛰️", fun: "🎢", food: "🍜", prayer: "🕌", rest: "🛏️", spa: "💆", shop: "🛍️", show: "🎭", craft: "🏺", beach: "🏖️", photo: "📷", hotel: "🛎️", night: "🌙", sun: "🌅", pack: "🧳" };
+const spotsById = byId(trip.spots || []);
+// A step's place: an id from places, eats, stays, spots, airports or the day's transfer stops, or an inline { name, lat, lng }.
+function placeOf(at, d) {
+  if (!at) return null;
+  if (typeof at === "object") return { id: at.id || `${at.lat},${at.lng}`, name: at.name, lat: at.lat, lng: at.lng };
+  const x = places[at] || eats[at] || stays[at] || spotsById[at] || airportList(trip).find((a) => a.id === at) || ((d.transfer || {}).stops || []).find((s) => s.id === at);
+  if (!x) throw new Error(`day ${d.n}: flow step points at unknown place "${at}"`);
+  return { id: at, name: x.short || x.name, lat: x.lat, lng: x.lng, anchor: places[at] ? `place-${at}` : eats[at] ? `eat-${at}` : stays[at] ? `stay-${at}` : null };
+}
+// The day's steps with their numbered map pins. The hotel itself never gets a number (it has its own marker).
+function daySteps(plan, d) {
+  const vars = { ...(plan.vars || {}), stay: d.stay.short, mins: d.transfer ? d.transfer.mins : "" };
+  const pins = [];
+  const steps = d.script.flow.map(([t, x, m = {}]) => {
+    const at = placeOf(m.at, d);
+    let pin = null;
+    if (at && at.id !== d.stayId) {
+      pin = pins.find((p) => p.id === at.id);
+      if (!pin) { pin = { ...at, n: pins.length + 1, k: m.k || null }; pins.push(pin); }
+    }
+    return { t: fill(t, vars), x: fill(x, vars), k: m.k || null, at, pin, home: at && at.id === d.stayId };
+  });
+  return { steps, pins };
+}
 const ROLE = { "yours-top": ["Top of your shortlist", " ribbon--villa"], yours: ["Your shortlist", " ribbon--alt"], pick: ["The pick", ""], villa: ["Villa Week pick", " ribbon--villa"], alt: ["Alternative", " ribbon--alt"], budget: ["Saves money", " ribbon--alt"], dream: ["Dream upgrade", " ribbon--dream"] };
 
 const plans = trip.plans.map((p) => ({ ...p, spec: specFor(trip, p), days: buildPlan(trip, p) }));
@@ -102,9 +129,16 @@ function dayCard(plan, d) {
   const s = d.script, sky = skyOf(d);
   const vars = { ...(plan.vars || {}), stay: d.stay.short, mins: d.transfer ? d.transfer.mins : "" };
   const region = regions[d.region];
-  const tags = `<span class="tag tag--${d.status}">${STATUS[d.status]}</span><span class="tag">${h(d.n === plan.days.length ? "Homeward" : region.name)}</span>`;
+  const tags = `<span class="tag tag--${d.status}">${h(s.tag || STATUS[d.status])}</span><span class="tag">${h(d.n === plan.days.length ? "Homeward" : region.name)}</span>`;
   const skyLine = `<div class="sky"><span>☀ <b>${sky.sunrise}</b> to <b>${sky.sunset}</b></span><span>${moonSvg(sky.m, 14)} ${h(sky.m.name)}</span>${sky.event ? `<span>◆ <b>${h(sky.event.label)}</b></span>` : ""}</div>`;
-  const flow = `<ol class="flow">${s.flow.map(([t, x]) => `<li><b>${h(fill(t, vars))}</b>${h(fill(x, vars))}</li>`).join("")}</ol>`;
+  const { steps } = daySteps(plan, d);
+  const anyKind = steps.some((x) => x.k);
+  const flow = `<ol class="flow${anyKind ? " flow--k" : ""}">${steps.map((x) => {
+    const icon = x.k ? `<i class="fk" aria-hidden="true">${KIND[x.k] || "•"}</i>` : "";
+    const where = x.pin ? `<button class="fpin" type="button" data-fly="${x.pin.lng},${x.pin.lat}" data-fly-name="${h(x.pin.name)}" title="Show ${h(x.pin.name)} on the map"><span>${x.pin.n}</span>${h(x.pin.name)}</button>` : "";
+    return `<li${x.k ? ` data-k="${x.k}"` : ""}>${icon}<b>${h(x.t)}</b><span class="fx">${h(x.x)}</span>${where}</li>`;
+  }).join("")}</ol>`;
+  const glance = s.glance ? `<div class="glance">${s.glance.map(([when, what, k]) => `<div><small>${k && KIND[k] ? KIND[k] + " " : ""}${h(when)}</small><span>${h(what)}</span></div>`).join("")}</div>` : "";
   const chips = [`<span class="chip">🛏 ${h(d.n === plan.days.length ? "Flying home" : d.stay.short)}</span>`];
   if (d.activity) {
     const a = d.activity;
@@ -133,6 +167,8 @@ ${skyLine}
 <div class="day-body">
 <h3>${h(s.title)}</h3>
 <p class="vibe">${h(s.vibe)}</p>
+${glance}
+${s.glance ? `<h4 class="flow-h">Hour by hour</h4>` : ""}
 ${flow}
 <div class="meta">${chips.join("")}</div>
 ${dinner}
@@ -146,7 +182,7 @@ ${swapList(plan, d)}
 
 // ── story ────────────────────────────────────────────────────────────────
 const bar = `<header class="bar">
-<a class="home-link" href="../../" aria-label="All honeymoons" title="All honeymoons">‹</a><a class="brand" href="#top"><b>${h(trip.title)}</b><span>June 2027</span></a>
+<a class="home-link" href="../../" aria-label="All honeymoons" title="All honeymoons">‹</a><a class="brand" href="#top"><b>${h(trip.title)}</b><span>${h(MONTH)}</span></a>
 <nav aria-label="Sections"><a href="#stays">Stays</a><a href="#places">Places</a><a href="#eat">Eat</a><a href="#bags">Bags</a><a href="#ready">Get ready</a><a href="#budget">Budget</a></nav>
 ${SINGLE ? "" : `<div class="seg" role="group" aria-label="Choose a plan">${plans.map((p, i) => `<button type="button" data-set-plan="${p.id}" aria-pressed="${i === 0}" style="--c:${p.color}" title="${h(p.label)}"><i class="pdot"></i><span class="seg-long">${h(p.short)}</span><span class="seg-short">${h(p.letter)}</span></button>`).join("")}</div>`}
 <button class="ghost" type="button" data-explore>◎ <span class="lbl">Explore the map</span></button>
@@ -179,17 +215,19 @@ function overview(p) {
   const rows = [];
   const lastN = p.days.length;
   p.days.forEach((d, i) => {
-    if (d.status === "transfer" && d.transfer) {
-      const t = d.transfer, icon = d.n === 1 || d.n === lastN ? "✈️" : MODE_ICON[t.mode || "car"];
-      rows.push(`<li class="ov-move"><a href="#${p.id}-day-${d.n}"><span class="ov-d">${h(ovShort(ovDate(d.date)))}</span><span class="ov-i" aria-hidden="true">${icon}</span><span class="ov-t">${h(t.overview || t.how)}</span></a></li>`);
-    }
     const leg = p.legs.find((l) => l.region === d.region);
-    if (d.n === lastN || (i > 0 && p.days[i - 1].region === d.region)) return;
-    const a = ovDate(d.date), b = ovDate(d.date, leg.nights);
-    const range = a.getUTCMonth() === b.getUTCMonth() ? `${a.getUTCDate()}–${b.getUTCDate()} ${MON[b.getUTCMonth()].slice(0, 3)}` : `${a.getUTCDate()} ${MON[a.getUTCMonth()].slice(0, 3)} – ${b.getUTCDate()} ${MON[b.getUTCMonth()].slice(0, 3)}`;
-    rows.push(`<li class="ov-stay"><a href="#${p.id}-day-${d.n}"><span class="ov-d">${h(range)}</span><span class="ov-t"><b>${h(regions[d.region].name)}</b><small>${h(stays[leg.stay].short)}</small></span><span class="ov-n">${leg.nights} night${leg.nights === 1 ? "" : "s"}</span></a></li>`);
+    const firstOfStay = d.n !== lastN && !(i > 0 && p.days[i - 1].region === d.region);
+    if (firstOfStay) {
+      const a = ovDate(d.date), b = ovDate(d.date, leg.nights);
+      const range = a.getUTCMonth() === b.getUTCMonth() ? `${a.getUTCDate()}–${b.getUTCDate()} ${MON[b.getUTCMonth()].slice(0, 3)}` : `${a.getUTCDate()} ${MON[a.getUTCMonth()].slice(0, 3)} – ${b.getUTCDate()} ${MON[b.getUTCMonth()].slice(0, 3)}`;
+      rows.push(`<li class="ov-stay"><a href="#${p.id}-day-${d.n}"><span class="ov-d">${h(range)}</span><span class="ov-t"><b>${h(regions[d.region].name)}</b><small>${h(stays[leg.stay].short)}</small></span><span class="ov-n">${leg.nights} night${leg.nights === 1 ? "" : "s"}</span></a></li>`);
+    }
+    const s = d.script, t = d.transfer;
+    const icon = d.status === "transfer" ? (d.n === 1 || d.n === lastN ? "✈️" : MODE_ICON[(t || {}).mode || "car"]) : s.icon || (d.status === "active" ? "◆" : "◇");
+    const line = s.glance ? s.glance.map((g) => g[1]).join(" · ") : t ? t.overview || t.how : s.vibe;
+    rows.push(`<li class="ov-day ov-day--${d.status}"><a href="#${p.id}-day-${d.n}"><span class="ov-d">${h(ovShort(ovDate(d.date)))}</span><span class="ov-i" aria-hidden="true">${icon}</span><span class="ov-t"><b>${h(s.title)}</b><small>${h(line)}</small></span></a></li>`);
   });
-  return `<div class="ov only-${p.id}"><h4>Day by day</h4><ol>${rows.join("")}</ol></div>`;
+  return `<div class="ov only-${p.id}"><h4>Day by day <span>· tap a day to jump to it</span></h4><ol>${rows.join("")}</ol></div>`;
 }
 
 const choose = `<section class="chapter" id="choose" data-ch="choose">
@@ -246,7 +284,7 @@ const staysSheet = `<section class="sheet" id="stays">
 <p>${h(T_.stays || "Every stay here has a car to the door and people to carry bags. Prices are per night for two in 2026 money; June 2027 rates are only now being published. Photos are illustrative, not of the property.")}</p></header>
 ${trip.regions.map((r) => `${regionHead(r)}
 <div class="banner"><img src="${img(r.img, 1400)}" alt="" loading="lazy" decoding="async"><blockquote>“${h(r.quote.text)}”<cite>${h(r.quote.source)}</cite></blockquote></div>
-<div class="grid g2" style="margin-bottom:18px"><div class="panel panel--sand"><p>${h(r.intro)}</p></div><div class="panel panel--sand"><p><b>June weather.</b> ${h(r.weather)}</p></div></div>
+<div class="grid g2" style="margin-bottom:18px"><div class="panel panel--sand"><p>${h(r.intro)}</p></div><div class="panel panel--sand"><p><b>${h(MONTH.split(" ")[0])} weather.</b> ${h(r.weather)}</p></div></div>
 <div class="grid g3">${trip.stays.filter((s) => s.region === r.id).map(stayCard).join("\n")}</div>`).join("\n")}
 </section>`;
 
@@ -332,7 +370,9 @@ const pt = (x) => [x.lng, x.lat];
 const clientDay = (plan, d) => {
   const last = d.n === plan.days.length;
   const onSite = (e) => !e || ((e.drive || {})[d.stayId] || [1, 1])[1] === 0;
-  const focus = d.activity ? d.tripPoints : [pt(d.stay), ...(onSite(d.dinner) ? [] : [pt(d.dinner)])];
+  const { pins } = daySteps(plan, d);
+  const near = (x) => Math.abs(x.lat - d.stay.lat) + Math.abs(x.lng - d.stay.lng) < 1.2; // day-trip scale, not a train ride away
+  const focus = [...(d.activity ? d.tripPoints : [pt(d.stay), ...(onSite(d.dinner) ? [] : [pt(d.dinner)])]), ...(d.status === "transfer" ? [] : pins.filter(near).map(pt))];
   return {
     n: d.n, date: d.date, region: d.region, status: d.status, activityId: d.activityId, dinnerId: d.dinnerId,
     ...((plan.pins || []).some((x) => x.n === d.n && x.afterTransfer) ? { afterTransfer: true } : {}),
@@ -345,6 +385,7 @@ const clientDay = (plan, d) => {
     activity: d.activity ? { name: d.activity.short || d.activity.name, lng: d.activity.lng, lat: d.activity.lat } : null,
     dinner: d.dinner && !onSite(d.dinner) ? { name: d.dinner.name, lng: d.dinner.lng, lat: d.dinner.lat } : null,
     stops: (d.stops || []).map((s) => ({ name: s.name, lng: s.lng, lat: s.lat })),
+    spots: pins.map((x) => ({ n: x.n, name: x.name, lng: x.lng, lat: x.lat })),
   };
 };
 const usedRoutes = {};
@@ -385,7 +426,7 @@ const css = readFileSync(join(ROOT, "templates/atlas/style.css"), "utf8");
 const js = readFileSync(join(ROOT, "templates/atlas/app.js"), "utf8");
 const json = JSON.stringify(data).replace(/</g, "\\u003c");
 const parts = {
-  TITLE: h(`${trip.title} · A honeymoon atlas, June 2027`),
+  TITLE: h(`${trip.title} · A honeymoon atlas, ${MONTH}`),
   DESCRIPTION: h(`${trip.datesLong}. ${T_.description || `${SINGLE ? "One route" : "Two plans"}, every day mapped, three suitcases accounted for.`}`),
   OG_IMAGE: img(trip.heroImg, 1200), DEFAULT_PLAN: plans[0].id, CSS: css + "\n/* Plans (generated) */\n" + planCss, BODY: body, TRIP_DATA_JSON: json, JS: js,
 };
