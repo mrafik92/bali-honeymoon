@@ -265,7 +265,7 @@ function stayCard(s) {
 <div class="stay-b">
 <h4>${h(s.name)}</h4>
 <div class="where">${h(s.area)}</div>
-<div class="price">$${s.price[0]}–${s.price[1]} <small>a night · ${h(s.priceFor)}</small></div>
+<div class="price">$${[...new Set(s.price)].join("–")} <small>a night · ${h(s.priceFor)}</small></div>
 <div class="rate">${h(s.rating)}</div>
 <div class="feats">${s.feats.map((f) => `<span${/infinity pool|private (heated )?pool/i.test(f) ? ' class="hl"' : ""}>${h(f)}</span>`).join("")}</div>
 <p>${h(s.desc)}</p>

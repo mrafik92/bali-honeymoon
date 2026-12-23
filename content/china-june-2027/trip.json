@@ -30,8 +30,8 @@
   "EUR": 0.927,
   "CNY": 7.1
  },
- "fxNote": "Rates used: about ¥7.1 per US dollar and €0.93 per dollar (December 2026). Shanghai, Yangshuo and Sanya hotel prices are real Trip.com totals for June 2027 nights, read on 15 Dec 2026; Jingdezhen and Zhangjiajie are 2026 estimates.",
- "driveNote": "Times are door to door by taxi or private car from the hotel in each place, worked out from the road distance with a city-traffic margin. Train and flight days give the timetable instead. Hotel prices for Shanghai, Yangshuo and Sanya are Trip.com totals for June 2027 (check them for May); Jingdezhen and Zhangjiajie are estimates from 2026, so treat them as about right.",
+ "fxNote": "Rates used: about ¥7.1 per US dollar and €0.93 per dollar (December 2026). Hotel prices are Trip.com totals for your nights in May 2027, read on 23 Dec 2026.",
+ "driveNote": "Times are door to door by taxi or private car from the hotel in each place, worked out from the road distance with a city-traffic margin. Train and flight days give the timetable instead.",
  "carLine": "We are 2 passengers with 2 large suitcases and 2 backpacks, so we need a car with a big boot (an SUV or a 7-seat MPV gives room to spare).",
  "footer": {
   "title": "新婚快乐 · Xīnhūn kuàilè",
@@ -40,7 +40,7 @@
  "text": {
   "choose": "Five stops in fourteen days, with the suitcases sent ahead by courier for the four nights of trains. Every day below has its plan hour by hour; tap a numbered place to see it on the map.",
   "outro": "Below: every hotel and why it made the cut, the places, the halal tables, the two suitcases, the paperwork and a budget you can play with.",
-  "stays": "Every hotel here has a car to the door or staff to carry bags. Shanghai, Yangshuo and Sanya prices are Trip.com rates read in December 2026 for June 2027, so check them for your May dates; Jingdezhen and Zhangjiajie are 2026 estimates. Photos are illustrative, not of the property.",
+  "stays": "Every hotel here has a car to the door or staff to carry bags. Prices are Trip.com rates for your exact nights in May 2027, read on 23 December 2026, and every link opens on those dates. Photos are illustrative, not of the property.",
   "places": "The rule I held to: a slow day after most moves, never two days out in a row, and nothing far from the hotel. Zhangjiajie bends it: the hike is the day after the train, because it is the reason to be there.",
   "socialNoun": "videos to watch first",
   "eatTitle": "Halal and pork-free",
@@ -194,8 +194,8 @@
    "lat": 31.23577,
    "lng": 121.49935,
    "price": [
-    279,
-    309
+    323,
+    340
    ],
    "priceFor": "River Wing Deluxe Bund King: a full view across the Huangpu to the Bund",
    "rating": "Trip.com 9.4 from 13,317 reviews",
@@ -207,7 +207,7 @@
    ],
    "img": "photo-1614221330834-9399e5631af3",
    "desc": "A big, reliable riverfront hotel whose River Wing looks straight across the water at the whole Bund. At night the room is the light show.",
-   "why": "A second room with a view, about $309 a night (the Trip.com rate read for June 2027; check it for May), with free cancellation.",
+   "why": "A second room with a view: $970 for the three nights, free to cancel until 15 May.",
    "lug": "Big driveway, bell service, lifts. Pudong airport is 40–60 minutes.",
    "watch": "Ask for the River Wing in writing: the Tower Wing rooms do not face the Bund. Facilities are ageing; breakfast is $38 each extra.",
    "url": "https://us.trip.com/hotels/detail/?hotelId=373052&checkIn=2027-05-16&checkOut=2027-05-19&adult=2&children=0&crn=1&curr=USD"
@@ -223,8 +223,8 @@
    "lat": 31.22643,
    "lng": 121.49994,
    "price": [
-    230,
-    239
+    242,
+    253
    ],
    "priceFor": "Indigo River-view Queen: the Lujiazui skyline across the river, floors 8–28",
    "rating": "Trip.com 9.2 from 4,933 reviews",
@@ -252,8 +252,8 @@
    "lat": 31.23515,
    "lng": 121.50608,
    "price": [
-    278,
-    278
+    275,
+    313
    ],
    "priceFor": "Grand River-view King on floors 58–79",
    "rating": "Trip.com 9.4 from 19,341 reviews",
@@ -265,7 +265,7 @@
    ],
    "img": "photo-1535356795203-50b2eb73f96c",
    "desc": "Sleep above the clouds, sometimes literally, with the river and the Bund far below.",
-   "why": "The same price as the Shangri-La, but the view is from the sky rather than the riverbank.",
+   "why": "A little less than the Shangri-La, and the view is from the sky rather than the riverbank. $939 for three nights with free cancellation until 14 May.",
    "lug": "Porte-cochère; a bellman escorts you to the express lift to the 54th-floor lobby.",
    "watch": "Check-in can be slow; on a low-cloud day the view disappears.",
    "url": "https://us.trip.com/hotels/detail/?hotelId=346403&checkIn=2027-05-16&checkOut=2027-05-19&adult=2&children=0&crn=1&curr=USD"
@@ -281,8 +281,8 @@
    "lat": 31.24986,
    "lng": 121.50665,
    "price": [
-    362,
-    366
+    355,
+    376
    ],
    "priceFor": "Deluxe Riverside King, 645 ft², with breakfast",
    "rating": "Trip.com 9.3 from 5,215 reviews",
@@ -294,7 +294,7 @@
    ],
    "img": "photo-1698215191113-6f879dc1b538",
    "desc": "A calm spa hotel on the North Bund with big riverside rooms.",
-   "why": "The upgrade if you want space, breakfast and a spa: $1,098 for three nights.",
+   "why": "The upgrade if you want space, breakfast and a spa: $1,064 for three nights, free to cancel until 9 May.",
    "lug": "Hotel driveway; 645 ft² rooms swallow the luggage.",
    "watch": "Reviews mention outdated facilities and leaks.",
    "url": "https://us.trip.com/hotels/detail/?hotelId=374910&checkIn=2027-05-16&checkOut=2027-05-19&adult=2&children=0&crn=1&curr=USD"
@@ -310,10 +310,10 @@
    "lat": 29.2998,
    "lng": 117.2316,
    "price": [
-    230,
-    290
+    222,
+    252
    ],
-   "priceFor": "A balcony double for each of two nights (2026 'from' rate; May 2027 not out yet)",
+   "priceFor": "Double room with breakfast, free to cancel until 19 May",
    "rating": "Trip.com 9.6 from 1,913 reviews",
    "feats": [
     "Inside the district",
@@ -339,10 +339,10 @@
    "lat": 29.3003,
    "lng": 117.2332,
    "price": [
-    200,
-    330
+    210,
+    246
    ],
-   "priceFor": "A 45 m² balcony king (2026 rates)",
+   "priceFor": "Courtyard-view king with a balcony, 45 m²; the higher price includes breakfast",
    "rating": "Trip.com 9.5 from 5,885 reviews",
    "feats": [
     "David Chipperfield building",
@@ -368,10 +368,10 @@
    "lat": 29.3143,
    "lng": 117.2423,
    "price": [
-    70,
-    150
+    83,
+    104
    ],
-   "priceFor": "A courtyard double (2026 rates)",
+   "priceFor": "Garden-view double; the higher price includes breakfast",
    "rating": "Trip.com 9.7 from 3,729 reviews",
    "feats": [
     "Garden courtyard with old kiln ruins",
@@ -396,10 +396,10 @@
    "lat": 29.249,
    "lng": 117.262,
    "price": [
-    110,
-    230
+    134,
+    136
    ],
-   "priceFor": "A mountain-view room with a soaking tub (estimate; listed prices vary)",
+   "priceFor": "Mountain-view double with a bathtub and breakfast",
    "rating": "Trip.com 9.7 from 2,129 reviews",
    "feats": [
     "Mountain views",
@@ -425,10 +425,10 @@
    "lat": 29.3188,
    "lng": 110.4756,
    "price": [
-    120,
-    160
+    96,
+    112
    ],
-   "priceFor": "Mountain-view double, one of two nights (estimate)",
+   "priceFor": "Mountain-view double with breakfast, free to cancel until 21 May",
    "rating": "Trip.com 9.7 from 792 reviews",
    "feats": [
     "Mountain-view rooms",
@@ -441,7 +441,7 @@
    "why": "The best-rated place to sleep with the mountains outside the window, and close enough to be at the gate when it opens at 07:20.",
    "lug": "One free station transfer per room and luggage storage; with backpacks only, nothing to worry about.",
    "watch": "Price and map pin are approximate: the 2026 listing showed about MYR 588 a night, and May 2027 rates are not out yet. Ask for a room facing the peaks when you book.",
-   "url": "https://www.trip.com/hotels/detail/?hotelId=52669351"
+   "url": "https://us.trip.com/hotels/detail/?hotelId=52669351&checkIn=2027-05-21&checkOut=2027-05-23&adult=2&children=0&crn=1&curr=USD"
   },
   {
    "id": "tianchong",
@@ -454,10 +454,10 @@
    "lat": 29.35122,
    "lng": 110.53827,
    "price": [
-    100,
-    140
+    41,
+    50
    ],
-   "priceFor": "Mountain-view twin (estimate)",
+   "priceFor": "Mountain-view twin with breakfast",
    "rating": "Trip.com 9.5 from 3,897 reviews",
    "feats": [
     "Mountain-view rooms",
@@ -469,8 +469,8 @@
    "desc": "A bigger resort hotel in Wulingyuan town, a walk from the main gate and the town's restaurants.",
    "why": "The practical choice: walk to the gate, walk to dinner at the halal restaurant on Wuling Road.",
    "lug": "A proper hotel with luggage storage and staff.",
-   "watch": "From about $101 a night in 2026; the views are of the hills around town rather than the famous pillars.",
-   "url": "https://www.trip.com/hotels/zhangjiajie-hotel-detail-1204339/tian-chong-yun-hai-du-jia-jiu-dian/"
+   "watch": "The views are of the hills around town rather than the famous pillars.",
+   "url": "https://us.trip.com/hotels/detail/?hotelId=1204339&checkIn=2027-05-21&checkOut=2027-05-23&adult=2&children=0&crn=1&curr=USD"
   },
   {
    "id": "pullman-zjj",
@@ -483,10 +483,10 @@
    "lat": 29.34702,
    "lng": 110.53626,
    "price": [
-    55,
-    85
+    69,
+    113
    ],
-   "priceFor": "Room with a balcony (estimate)",
+   "priceFor": "Superior twin (lowest) to Premium king with breakfast and free cancellation",
    "rating": "Trip.com 9.2 from 1,383 reviews",
    "feats": [
     "Five-star chain",
@@ -498,8 +498,8 @@
    "desc": "A five-star international hotel at a three-star price, on the edge of Wulingyuan town.",
    "why": "Saves money without giving up comfort.",
    "lug": "Big hotel, porters and storage.",
-   "watch": "From about £40–64 a night in 2026. Rooms look at the town hills, not the pillars.",
-   "url": "https://www.trip.com/hotels/detail/?hotelId=430198"
+   "watch": "Rooms look at the town hills, not the pillars.",
+   "url": "https://us.trip.com/hotels/detail/?hotelId=430198&checkIn=2027-05-21&checkOut=2027-05-23&adult=2&children=0&crn=1&curr=USD"
   },
   {
    "id": "ls",
@@ -512,8 +512,8 @@
    "lat": 24.72936,
    "lng": 110.49782,
    "price": [
-    188,
-    287
+    240,
+    339
    ],
    "priceFor": "Peninsula Panorama Suite with balcony, Building 8, river view, 947 ft²",
    "rating": "Trip.com 9.6 from 4,176 reviews",
@@ -525,7 +525,7 @@
    ],
    "img": "photo-1551650045-fc958c7b0452",
    "desc": "A whole peninsula of glass-walled rooms on a bend of the Yulong, famous on Chinese social media for its panoramic suites.",
-   "why": "On the Yulong, the quiet, rural river: rice fields, bamboo rafts poled by hand and karst peaks all round, with a panorama suite to watch it from. About $575 for two nights with breakfast and afternoon tea, refundable (June 2027 rate read in December).",
+   "why": "On the Yulong, the quiet, rural river: rice fields, bamboo rafts poled by hand and karst peaks all round, with a panorama suite to watch it from. $677 for the two nights with breakfast, free to cancel until 22 May. The 270° river-view room in the same building is $479.",
    "lug": "Lift, parking and a shuttle; a group with 'lots of luggage' reported no trouble.",
    "watch": "Big windows mean little privacy, and some rooms allow smoking. Service is uneven.",
    "url": "https://us.trip.com/hotels/detail/?hotelId=67310293&checkIn=2027-05-23&checkOut=2027-05-25&adult=2&children=0&crn=1&curr=USD"
@@ -541,8 +541,8 @@
    "lat": 24.78164,
    "lng": 110.5186,
    "price": [
-    321,
-    350
+    341,
+    372
    ],
    "priceFor": "Sugar House Deluxe Retreat King, floors 4–5: balcony and bathtub facing the peaks across the Li River",
    "rating": "Trip.com 9.6 from 1,808 reviews",
@@ -570,7 +570,7 @@
    "lat": 24.7356,
    "lng": 110.48528,
    "price": [
-    150,
+    123,
     259
    ],
    "priceFor": "270° Panoramic Suite King with Yulong River view, balcony and bathtub, floors 4–5",
@@ -583,7 +583,7 @@
    ],
    "img": "photo-1563336832-316dd7cb7df6",
    "desc": "Floor-to-ceiling glass on three sides over the quieter Yulong valley, with tea brought to the room in the afternoon.",
-   "why": "The flexible version of the scenic room: about $517 for two nights with breakfast, free to cancel until the day before (check for your dates).",
+   "why": "The flexible version of the scenic room: about $517 for two nights with breakfast, free to cancel until 23 May.",
    "lug": "Lift, a step-free entrance, parking and airport pick-up.",
    "watch": "A few guests say the photos oversell it; service can be uneven.",
    "url": "https://us.trip.com/hotels/detail/?hotelId=117009174&checkIn=2027-05-23&checkOut=2027-05-25&adult=2&children=0&crn=1&curr=USD"
@@ -612,7 +612,7 @@
    ],
    "img": "photo-1650098602264-7fcc4e5ec721",
    "desc": "Opened in 2025: a rooftop over the Yulong, a big lawn and pool, and rooms with their own hot spring tub.",
-   "why": "The highest-rated stay in Yangshuo, and 'the view room looked exactly like the pictures'. about $504 for two nights with breakfast.",
+   "why": "The highest-rated stay in Yangshuo, and 'the view room looked exactly like the pictures'. About $504 for two nights with breakfast.",
    "lug": "Lift, parking, airport pick-up and one free transfer within 6 km.",
    "watch": "Non-refundable rate. Families come for the deer feeding, so it can be lively.",
    "url": "https://us.trip.com/hotels/detail/?hotelId=129929716&checkIn=2027-05-23&checkOut=2027-05-25&adult=2&children=0&crn=1&curr=USD"
@@ -628,10 +628,10 @@
    "lat": 24.73125,
    "lng": 110.49172,
    "price": [
-    143,
-    263
+    91,
+    104
    ],
-   "priceFor": "Yueye 180° Scenic Suite, Ten-Mile Gallery and Yulong River view, floor 5",
+   "priceFor": "Double by the Yulong River with panoramic windows, 645 ft²",
    "rating": "Trip.com 9.8 from 2,153 reviews",
    "feats": [
     "180° river view suite",
@@ -641,7 +641,7 @@
    ],
    "img": "photo-1593132012394-05a248857b8c",
    "desc": "A new smart hotel by Gongnong Bridge with a rooftop 'sky mirror' terrace.",
-   "why": "Saves money: about $287 for two nights in a river-view suite, with breakfast and free cancellation.",
+   "why": "Saves money: about $208 for two nights in a river-view room, free to cancel until 22 May. The bigger 180° river-view suite was not on sale for these dates in December.",
    "lug": "Lift, step-free entrance, parking and a shuttle.",
    "watch": "Book a room with 'river view' in its name: one guest's 'mountain view' room faced the courtyard.",
    "url": "https://us.trip.com/hotels/detail/?hotelId=123352169&checkIn=2027-05-23&checkOut=2027-05-25&adult=2&children=0&crn=1&curr=USD"
@@ -699,7 +699,7 @@
    ],
    "img": "photo-1745864408618-18078432af21",
    "desc": "A design-led resort of white terraces and pools on Haitang Bay, with balconies big enough for breakfast facing the sea.",
-   "why": "The beach finale and a third room with a view: $1,371 for four nights with breakfast, refundable (check the deadline for May). Wuzhizhou Island is 10–20 minutes away and Atlantis, for the big night, is next door.",
+   "why": "The beach finale and a third room with a view: $1,371 for four nights with breakfast, free to cancel until 25 April. Wuzhizhou Island is 10–20 minutes away and Atlantis, for the big night, is next door.",
    "lug": "Resort driveway and bell service, lifts to every floor.",
    "watch": "Haitang Bay has strong surf: swim in the pools, or take a taxi to calm Yalong Bay (30 minutes). Some reviews mention a slow front desk.",
    "url": "https://us.trip.com/hotels/detail/?hotelId=6007926&checkIn=2027-05-25&checkOut=2027-05-29&adult=2&children=0&crn=1&curr=USD"
@@ -715,10 +715,10 @@
    "lat": 18.22771,
    "lng": 109.63299,
    "price": [
-    209,
-    209
+    201,
+    206
    ],
-   "priceFor": "Deluxe Sea-view King with balcony, breakfast and one dinner included",
+   "priceFor": "Garden or lagoon-view room with breakfast and one dinner",
    "rating": "Trip.com 9.5 from 24,691 reviews",
    "feats": [
     "Calm swimming beach",
@@ -728,7 +728,7 @@
    ],
    "img": "photo-1774686163891-3fba12a6c63a",
    "desc": "A big, well-loved resort on Yalong Bay, Sanya's calmest swimming beach.",
-   "why": "Saves money and has the best sea for swimming: $835 for four nights with breakfast and a dinner.",
+   "why": "Saves money and has the best sea for swimming: about $823 for four nights with breakfast and a dinner, free to cancel until 18 May. No sea-view room was on sale for these dates in December, so check again.",
    "lug": "Classic resort driveway, a few steps from the beach.",
    "watch": "Ageing rooms; some 'sea view' rooms look sideways. Ask for a full sea view.",
    "url": "https://us.trip.com/hotels/detail/?hotelId=345080&checkIn=2027-05-25&checkOut=2027-05-29&adult=2&children=0&crn=1&curr=USD"
@@ -744,10 +744,10 @@
    "lat": 18.21839,
    "lng": 109.49772,
    "price": [
-    409,
-    438
+    368,
+    408
    ],
-   "priceFor": "Lagoon Pool Villa with private pool, breakfast and sunset drinks",
+   "priceFor": "Lagoon-side villa with a private pool and breakfast",
    "rating": "Trip.com 9.7 from 2,380 reviews",
    "feats": [
     "Private pool villa",
@@ -757,9 +757,9 @@
    ],
    "img": "photo-1613977257365-aaae5a9817ff",
    "desc": "An all-villa resort in tropical gardens on its own calm bay, facing west for the sunset.",
-   "why": "The honeymoon villa: $1,753 for four nights with breakfast and free cancellation.",
+   "why": "The honeymoon villa: $1,470 for four nights with breakfast, free to cancel until 18 May.",
    "lug": "Free parking and buggies; ground-floor villas, no stairs.",
-   "watch": "The villa faces the lagoon, not the sea; the sea-view pool villas are $1,164 a night.",
+   "watch": "The villa faces the lagoon, not the sea; the sea-view pool villas are about $1,070 a night.",
    "url": "https://us.trip.com/hotels/detail/?hotelId=346772&checkIn=2027-05-25&checkOut=2027-05-29&adult=2&children=0&crn=1&curr=USD"
   },
   {
@@ -788,7 +788,7 @@
    "desc": "Quiet luxury on Haitang Bay with an infinity pool that runs into the horizon.",
    "why": "Same price as the EDITION, calmer in style.",
    "lug": "Resort driveway and an easy flat walk to the beach.",
-   "watch": "No free-cancellation rate for these dates, and the breakfast may cover one person only: check before booking.",
+   "watch": "Free cancellation ends on 25 April, and the breakfast may cover one person only: check before booking.",
    "url": "https://us.trip.com/hotels/detail/?hotelId=8627044&checkIn=2027-05-25&checkOut=2027-05-29&adult=2&children=0&crn=1&curr=USD"
   }
  ],
@@ -3696,22 +3696,22 @@
       {
        "id": "pudong-sl",
        "name": "Pudong Shangri-La, Bund view",
-       "price": 309
+       "price": 323
       },
       {
        "id": "indigo",
        "name": "Indigo on the Bund",
-       "price": 239
+       "price": 253
       },
       {
        "id": "jinmao",
        "name": "Grand Hyatt, floors 58–79",
-       "price": 278
+       "price": 313
       },
       {
        "id": "banyan-bund",
        "name": "Banyan Tree on the Bund",
-       "price": 362
+       "price": 355
       }
      ]
     },
@@ -3721,23 +3721,23 @@
      "options": [
       {
        "id": "txc-csx",
-       "name": "Taoxichuan Hotel, in the district (estimate)",
-       "price": 250
+       "name": "Taoxichuan Hotel, in the district",
+       "price": 222
       },
       {
        "id": "txc-hyatt",
-       "name": "Hyatt Taoxichuan, with pool (estimate)",
-       "price": 260
+       "name": "Hyatt Taoxichuan, with pool",
+       "price": 246
       },
       {
        "id": "manxin-jdz",
-       "name": "Manxin Mansion (estimate)",
-       "price": 110
+       "name": "Manxin Mansion",
+       "price": 94
       },
       {
        "id": "xingshan-sanbao",
-       "name": "Sanbao valley retreat (estimate)",
-       "price": 170
+       "name": "Sanbao valley retreat",
+       "price": 134
       }
      ]
     },
@@ -3747,18 +3747,18 @@
      "options": [
       {
        "id": "floral-lux",
-       "name": "Avatar Hilltop, mountain view (estimate)",
-       "price": 135
+       "name": "Avatar Hilltop, mountain view",
+       "price": 112
       },
       {
        "id": "tianchong",
-       "name": "Tianchong Yunhai Resort (estimate)",
-       "price": 101
+       "name": "Tianchong Yunhai Resort",
+       "price": 50
       },
       {
        "id": "pullman-zjj",
-       "name": "Pullman Zhangjiajie (estimate)",
-       "price": 70
+       "name": "Pullman Zhangjiajie",
+       "price": 101
       }
      ]
     },
@@ -3769,12 +3769,12 @@
       {
        "id": "ls",
        "name": "LS Hotel panorama suite",
-       "price": 287
+       "price": 339
       },
       {
        "id": "sugar",
        "name": "Sugar House, top-floor river-view room",
-       "price": 350
+       "price": 372
       },
       {
        "id": "syyf",
@@ -3788,8 +3788,8 @@
       },
       {
        "id": "jue",
-       "name": "Jue Hotel river-view suite",
-       "price": 143
+       "name": "Jue Hotel river-view room",
+       "price": 104
       },
       {
        "id": "kayumanis",
@@ -3809,13 +3809,13 @@
       },
       {
        "id": "sheraton-yalong",
-       "name": "Sheraton Yalong Bay, sea view",
-       "price": 209
+       "name": "Sheraton Yalong Bay, lagoon view",
+       "price": 206
       },
       {
        "id": "banyan-sanya",
        "name": "Banyan Tree pool villa",
-       "price": 438
+       "price": 368
       },
       {
        "id": "rosewood-sanya",
